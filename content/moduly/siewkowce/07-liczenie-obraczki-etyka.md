@@ -1,4 +1,4 @@
-# Lekcja 7: Liczyć, czytać obrączki, nie płoszyć
+# Lekcja 10: Liczyć, czytać obrączki, nie płoszyć
 
 Rozpoznać biegusa to dopiero połowa obserwacji: druga połowa to odpowiedź na pytania „ile ich było?”, „skąd przyleciał ten jeden z kolorowymi obrączkami?” i „czy przeze mnie nie odleciały?”. W tej lekcji uczymy się trzech rzemiosł terenowych, które zamieniają spacer nad wodą w dane dla nauki: liczenia stada, odczytywania obrączek i obserwowania noclegowisk tak, żeby ptaki nawet nie podniosły głowy.
 
@@ -195,7 +195,7 @@ Krótko, do zapamiętania przed każdym wyjściem nad wodę:
 2. **Trzymaj się ścieżek, grobli i stałych punktów obserwacyjnych.** Ptaki przyzwyczajają się do ludzi tam, gdzie ludzie zawsze stoją.
 3. **Na wysoką wodę przychodź wcześniej.** Ustaw się, zanim ptaki przylecą na noclegowisko, a nie podchodź do tych, które już stoją.
 4. **Pies na krótkiej smyczy**, a na plażach z lęgami sieweczek najlepiej w ogóle bez psa.
-5. **Nie płosz ptaków dla zdjęcia w locie ani dla obrączki.** Rysunek skrzydła poznasz z planszy w [lekcji 5](05-trudne-pary-male.md) i [lekcji 6](06-trudne-pary-duze.md), a obrączki odczytasz, gdy ptak sam przejdzie na płyciznę.
+5. **Nie płosz ptaków dla zdjęcia w locie ani dla obrączki.** Rysunek skrzydła poznasz z planszy w [lekcji 8](05-trudne-pary-male.md) i [lekcji 9](06-trudne-pary-duze.md), a obrączki odczytasz, gdy ptak sam przejdzie na płyciznę.
 6. **Szanuj wygrodzenia.** Płotek na plaży znaczy, że w środku są gniazda, nawet jeśli ich nie widać.
 7. **Zapisz, co płoszyło ptaki**, gdy liczysz: to też dane.
 

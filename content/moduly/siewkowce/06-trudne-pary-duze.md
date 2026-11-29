@@ -1,10 +1,10 @@
-# Lekcja 6: Trudne pary: brodźce, szlamniki, kuliki i bekasy
+# Lekcja 9: Trudne pary: brodźce, szlamniki, kuliki i bekasy
 
-Duże siewkowce wydają się łatwe, dopóki nie stoją dwa obok siebie: krwawodziób i brodziec śniady, rycyk i szlamnik, kulik wielki i kulik mniejszy. Każda z tych par ma jedną cechę, która rozstrzyga sprawę, i zwykle widać ją dopiero w locie albo słychać, gdy ptak się zrywa. Ta lekcja uczy, gdzie jej szukać i co zrobić, kiedy jej nie widać.
+Duże siewkowce wydają się łatwe, dopóki nie stoją dwa obok siebie: krwawodziób i brodziec śniady, rycyk i szlamnik, kulik wielki i kulik mniejszy. Każda z tych par ma jedną cechę, która rozstrzyga sprawę, i zwykle widać ją dopiero w locie albo słychać, gdy ptak się zrywa. Ta lekcja uczy, gdzie jej szukać i co zrobić, kiedy jej nie widać. Na końcu dubelt, rzadki krewny kszyka.
 
 ## Kolejność patrzenia
 
-Metoda jest ta sama co w [lekcji 5](05-trudne-pary-male.md): najpierw kształt i zachowanie, potem wzór w locie, potem głos, a na końcu upierzenie. U dużych siewkowców ta kolejność ma szczególny sens, bo ich upierzenie zmienia się w ciągu roku bardziej niż proporcje. Rycyk w kwietniu jest rdzawy, a w styczniu gładko szary, ale jego nogi i dziób są przez cały rok takie same. O tym, jak młode ptaki i ptaki w pierzeniu zmieniają obraz, była [lekcja 4](04-wiek-i-pierzenie.md).
+Metoda jest ta sama co w [lekcji 8](05-trudne-pary-male.md): najpierw kształt i zachowanie, potem wzór w locie, potem głos, a na końcu upierzenie. U dużych siewkowców ta kolejność ma szczególny sens, bo ich upierzenie zmienia się w ciągu roku bardziej niż proporcje. Rycyk w kwietniu jest rdzawy, a w styczniu gładko szary, ale jego nogi i dziób są przez cały rok takie same. O tym, jak młode ptaki i ptaki w pierzeniu zmieniają obraz, była [lekcja 4](04-wiek-i-pierzenie.md).
 
 <margines>
 
@@ -147,7 +147,7 @@ Nieco krępszy od rycyka, z krótszą szyją i zwykle krótszymi nogami. Dziób 
 
 </margines>
 
-**Rycyki z obrączkami.** Jeśli zimą albo wczesną wiosną zobaczysz rycyka na polach ryżowych Andaluzji albo Estremadury, przyjrzyj się jego nogom. Rycyki z zachodniej Europy, zwłaszcza holenderskie, w drodze z Afryki Zachodniej na lęgowiska zatrzymują się na Półwyspie Iberyjskim w trzech głównych miejscach: w Doñanie, na polach ryżowych Estremadury i na polach ryżowych wokół ujść Tagu i Sado koło Lizbony. Odlatują z zimowisk już od połowy grudnia, a w Iberii zatrzymują się zwykle od stycznia do marca. Badacze z Uniwersytetu w Groningen od lat znakują je kolorowymi obrączkami, a obserwatorzy w Iberii co roku odczytują wiele z nich. Te odczyty pozwalają odróżnić ptaka, który zmienił miejsce lęgów, od ptaka, który zginął, a więc policzyć przeżywalność i śledzić liczebność całej populacji. Ptaki z nadajnikami złapane w Estremadurze pod koniec stycznia zostawały tam średnio ok. 35 dni, a złapane pod koniec lutego ok. 8 dni, a same pola ryżowe Estremadury utrzymywały co najmniej 14% zachodnioeuropejskiej populacji. Jak odczytać kod obrączek, gdzie go zgłosić i co z odczytów policzono w Portugalii, pokazuje [lekcja 7](07-liczenie-obraczki-etyka.md).
+**Rycyki z obrączkami.** Jeśli zimą albo wczesną wiosną zobaczysz rycyka na polach ryżowych Andaluzji albo Estremadury, przyjrzyj się jego nogom. Rycyki z zachodniej Europy, zwłaszcza holenderskie, w drodze z Afryki Zachodniej na lęgowiska zatrzymują się na Półwyspie Iberyjskim w trzech głównych miejscach: w Doñanie, na polach ryżowych Estremadury i na polach ryżowych wokół ujść Tagu i Sado koło Lizbony. Odlatują z zimowisk już od połowy grudnia, a w Iberii zatrzymują się zwykle od stycznia do marca. Badacze z Uniwersytetu w Groningen od lat znakują je kolorowymi obrączkami, a obserwatorzy w Iberii co roku odczytują wiele z nich. Te odczyty pozwalają odróżnić ptaka, który zmienił miejsce lęgów, od ptaka, który zginął, a więc policzyć przeżywalność i śledzić liczebność całej populacji. Ptaki z nadajnikami złapane w Estremadurze pod koniec stycznia zostawały tam średnio ok. 35 dni, a złapane pod koniec lutego ok. 8 dni, a same pola ryżowe Estremadury utrzymywały co najmniej 14% zachodnioeuropejskiej populacji. Jak odczytać kod obrączek, gdzie go zgłosić i co z odczytów policzono w Portugalii, pokazuje [lekcja 10](07-liczenie-obraczki-etyka.md).
 
 <galeria>
 
@@ -199,7 +199,7 @@ Wyraźnie mniejszy, mniej więcej wielkości rycyka, ciemniejszy i chłodniejszy
 
 ## Kszyk, bekasik i słonka
 
-Trzy bekasy z długimi dziobami i upierzeniem w kolorze suchej trawy i liści. Wszystkie trzy najczęściej widzisz przez sekundę, kiedy zrywają się spod nóg, więc tu najważniejsze jest **zachowanie przy płoszeniu**, a nie upierzenie. Pamiętaj przy tym o zasadzie z [lekcji 7](07-liczenie-obraczki-etyka.md): nie chodzimy po mokradłach po to, żeby ptaki zrywać.
+Trzy bekasy z długimi dziobami i upierzeniem w kolorze suchej trawy i liści. Wszystkie trzy najczęściej widzisz przez sekundę, kiedy zrywają się spod nóg, więc tu najważniejsze jest **zachowanie przy płoszeniu**, a nie upierzenie. Pamiętaj przy tym o zasadzie z [lekcji 10](07-liczenie-obraczki-etyka.md): nie chodzimy po mokradłach po to, żeby ptaki zrywać.
 
 ### Kszyk — *Gallinago gallinago* (ang. Common Snipe)
 
@@ -232,6 +232,25 @@ Ptak lasu, nie błota. Dużo większa i krępsza od kszyka, mniej więcej wielko
 
 </galeria>
 
+## Dubelt i kszyk
+
+Kszyka znasz z poprzedniej sekcji. Dubelt to jego większy, rzadszy krewny, którego w Polsce szuka się prawie tylko w jednym miejscu i o jednej porze: wiosną, nocą, na tokowisku.
+
+### Dubelt — *Gallinago media* (ang. Great Snipe)
+
+Nieco większy i wyraźnie cięższy od kszyka, beczułkowaty, z krótszym i grubszym u nasady dziobem. Spód ma gęsto prążkowany aż po brzuch (kszyk ma brzuch biały), a na złożonym skrzydle rzędy białych plamek na końcach pokryw. W Polsce gniazduje nielicznie, głównie w dolinach Biebrzy i Narwi, na wilgotnych łąkach i turzycowiskach. Na Czerwonej Liście IUCN ma kategorię bliski zagrożenia.
+
+Samce tokują nocą w grupach, w stałych miejscach, z których korzystają latami. Tok jest cichy: bulgot, trzaski i świergot, które słychać tylko z bliska, i podskoki z rozłożonym, białym na bokach ogonem. Tokowisk się nie odwiedza na własną rękę; jeśli chcesz usłyszeć dubelty, wybierz się z przewodnikiem albo z wycieczką organizowaną przez park narodowy i zostań na wyznaczonej ścieżce.
+
+Dubelt jest też rekordzistą przelotu. Ptaki ze Szwecji, wyposażone w geolokatory, leciały do Afryki bez lądowania nawet ok. 6–7 tys. km, w dwa, trzy dni (Klaassen i in., 2011). Jak na ptaka, który nie szybuje, to wyjątkowa prędkość.
+
+### Jak go odróżnić od kszyka
+
+1. **Zerwanie się.** Kszyk zrywa się z daleka, krzyczy „kszek” i odlatuje wysoko zygzakiem. Dubelt zrywa się ciężko, zwykle w milczeniu, leci nisko i prosto i szybko siada.
+2. **Lot.** Dubelt ma ciemne skrzydło z cienkimi białymi pasami wzdłuż pokryw, dużo bieli na bokach ogona i nie ma białego tylnego brzegu skrzydła, który ma kszyk.
+3. **Brzuch i dziób.** Prążkowany brzuch i krótszy, grubszy dziób to dubelt. Biały brzuch i dłuższy dziób to kszyk.
+4. **Pora i miejsce.** Bekas na suchszej łące w sierpniu i wrześniu, który odlatuje prosto i bez głosu, wart jest drugiego spojrzenia. Ale większość „milczących kszyków” to po prostu kszyki, które nie zawołały.
+
 ## Filmy
 
 - [BTO Bird ID: Common Shanks (krwawodziób, brodziec śniady, kwokacz)](https://www.youtube.com/results?search_query=BTO+Bird+ID+common+shanks)
@@ -240,6 +259,7 @@ Ptak lasu, nie błota. Dużo większa i krępsza od kszyka, mniej więcej wielko
 - [BTO Bird ID: Common and Jack Snipe (kszyk i bekasik)](https://www.youtube.com/results?search_query=BTO+Bird+ID+Common+and+Jack+Snipe)
 
 ## Źródła
+- Klaassen R. H. G. i in. (2011). [Great flights by great snipes: long and fast non-stop migration over benign habitats](https://doi.org/10.1098/rsbl.2011.0343). *Biology Letters* 7.
 - Beuch S., Chodkiewicz T., Przymencki M., Wardecki Ł., Sikora A., Neubauer G., Smyk B., Marchowski D., Ławicki Ł., Meissner W., Chylarecki P. 2024. *Monitoring Ptaków Polski w latach 2021–2024*. Biuletyn Monitoringu Przyrody 28: 1–108. GIOŚ, Warszawa (rycyk: s. 13, 32–33; kulik wielki: s. 41)
 - Chylarecki P., Sikora A., Cenian Z., Chodkiewicz T. (red.) 2015. *Monitoring ptaków lęgowych. Poradnik metodyczny*. Wydanie 2. GIOŚ, Warszawa ([PDF w ResearchGate](https://www.researchgate.net/publication/278672792_Monitoring_ptakow_legowych_Poradnik_metodyczny_Wydanie_2)): status, siedliska i terminy w Polsce
 

@@ -1,4 +1,4 @@
-# Lekcja 8: Ćwiczenia
+# Lekcja 11: Ćwiczenia
 
 Na koniec sprawdzisz cały moduł: quiz zalicza lekcję, a quiz na czas pokaże, czy rozpoznajesz siewkowce tak szybko, jak w terenie trzeba. Potem dwa projekty na najbliższy wyjazd: noclegowisko przy wysokiej wodzie i pierwsza odczytana obrączka.
 
@@ -34,10 +34,20 @@ Na koniec sprawdzisz cały moduł: quiz zalicza lekcję, a quiz na czas pokaże,
     a) od nogi, która jest bliżej ciebie b) **najpierw lewa noga ptaka, na każdej nad stawem, potem pod nim, od góry** c) najpierw obrączka metalowa d) od dołu do góry
 15. Stado siewkowców odpoczywa na noclegowisku przy wysokiej wodzie. Co robisz?
     a) podchodzę, żeby policzyć dokładniej b) **zostaję daleko, na ścieżce albo punkcie widokowym, i odchodzę, gdy ptaki zaczynają się niepokoić** c) puszczam psa, żeby zobaczyć ptaki w locie d) czekam, aż stado się zerwie
+16. Gdzie najpewniej zobaczysz zimą biegusa morskiego?
+    a) na mule w ujściu rzeki b) **na kamieniach i falochronach przy morzu** c) na polach razem z czajkami d) na brzegach stawów rybnych
+17. Jak w locie odróżnisz rycyka od szlamnika?
+    a) **rycyk ma szeroki biały pas na skrzydle i czarny koniec ogona** b) szlamnik ma czarne pachy c) rycyk ma ciemny kuper d) nie da się
+18. Ile sylab ma typowe zawołanie siewnicy?
+    a) jedną b) dwie c) **trzy, z obniżeniem w środku** d) to długi trel
+19. Po czym najłatwiej odróżnisz mornela od siewki złotej?
+    a) po długości nóg b) **po szerokiej białej brwi, która zbiega się na karku** c) po czarnych pachach d) po długim dziobie
+20. Bekas zrywa się ciężko i w milczeniu, leci nisko i prosto i ma prążkowany brzuch. To najpewniej:
+    a) kszyk b) **dubelt** c) słonka d) biegus płaskodzioby
 
 ## 2. Ćwiczenie: quiz na czas
 
-Zdjęcia wszystkich 34 siewkowców z tego modułu, po dziesięć w rundzie. Na każde masz 10 sekund i cztery nazwy do wyboru, a wśród nich zwykle jest sobowtór. Gatunki, które pomylisz, wrócą częściej w następnej rundzie. Jeśli wolisz bez pośpiechu, wyłącz limit czasu: wtedy liczy się tylko trafność.
+Zdjęcia wszystkich 39 siewkowców z tego modułu, po dziesięć w rundzie. Na każde masz 10 sekund i cztery nazwy do wyboru, a wśród nich zwykle jest sobowtór. Gatunki, które pomylisz, wrócą częściej w następnej rundzie. Jeśli wolisz bez pośpiechu, wyłącz limit czasu: wtedy liczy się tylko trafność.
 
 <quiz-na-czas data-gatunki="wszystkie">
 </quiz-na-czas>
@@ -81,7 +91,7 @@ Wybierz miejsce z pływem, na przykład Marismas del Barbate albo Zatokę Kadyks
 1. **Przed wyjściem:** sprawdź godzinę wysokiej wody i wiatr. Weź lornetkę, a jeśli masz, lunetę: na noclegowisko patrzy się z daleka.
 2. **Na miejscu:** stań na ścieżce albo w punkcie widokowym i nie podchodź bliżej. Patrz, jak przypływ spycha ptaki z mułu i jak gromadzą się w jednym miejscu.
 3. **Grupy:** zanim nazwiesz pierwszy gatunek, podziel ptaki na grupy z [lekcji 1](01-ksztalt-przed-kolorem.md): sieweczki, biegusy, brodźce, kuliki.
-4. **Liczenie:** policz stado metodą bloków z [lekcji 7](07-liczenie-obraczki-etyka.md), najpierw najrzadszy gatunek, potem resztę. Zapisz szacunek, a nie liczbę „na oko”.
+4. **Liczenie:** policz stado metodą bloków z [lekcji 10](07-liczenie-obraczki-etyka.md), najpierw najrzadszy gatunek, potem resztę. Zapisz szacunek, a nie liczbę „na oko”.
 5. **Wiek:** przy kilku ptakach z bliska spróbuj ocenić wiek: łuski młodych czy zużyte pióra dorosłych ([lekcja 4](04-wiek-i-pierzenie.md)).
 6. **Zgłoszenie:** wpisz listę do [eBird](https://ebird.org) z liczbami przy każdym gatunku i zaznacz, czy to pełna lista wszystkich ptaków, które widziałaś. Na listę Marismas możesz też odhaczyć gatunki w [checkliście](/checklista?miejsce=marismas-barbate).
 
@@ -93,7 +103,7 @@ Przy każdym stadzie rycyków, szlamników, piaskowców albo biegusów zmiennych
 
 1. Zapisz kod, zanim ptak odejdzie: lewa noga ptaka najpierw, nad stawem, potem pod nim, od góry. Jeśli dolnej części nóg nie widać, bo ptak stoi w wodzie, zapisz to.
 2. Zrób zdjęcie, nawet słabe: często pozwala potem odczytać kod albo napis na fladze.
-3. Znajdź projekt w [cr-birding.org](https://cr-birding.org) i zgłoś obserwację z datą, miejscem i liczbą ptaków w stadzie. Piaskowce zgłasza się przez AnimalTrack, a rycyki koordynatorowi w Wader Study Group (szczegóły w [lekcji 7](07-liczenie-obraczki-etyka.md)).
+3. Znajdź projekt w [cr-birding.org](https://cr-birding.org) i zgłoś obserwację z datą, miejscem i liczbą ptaków w stadzie. Piaskowce zgłasza się przez AnimalTrack, a rycyki koordynatorowi w Wader Study Group (szczegóły w [lekcji 10](07-liczenie-obraczki-etyka.md)).
 4. Czekaj na odpowiedź: często przychodzi historia ptaka, gdzie go zaobrączkowano i gdzie widziano wcześniej.
 
 ## Źródła

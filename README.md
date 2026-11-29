@@ -6,7 +6,7 @@ Kurs online o drapieżnikach dziennych i nocnych, czyli ptakach drapieżnych i s
 
 **Na żywo: [worldofraptors.com](https://www.worldofraptors.com)**
 
-| 45 drapieżników | 55 ptaków mokradeł | 28 modułów | 148 lekcji | 314 pytań w quizach | 502 fiszki | 590 zdjęć |
+| 45 drapieżników | 60 ptaków mokradeł | 28 modułów | 151 lekcji | 319 pytań w quizach | 565 fiszek | 664 zdjęcia |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 ## Niebo o każdej porze
@@ -19,7 +19,7 @@ Strona startowa pokazuje niebo nad Warszawą takie, jakie jest w chwili, gdy ją
 
 ### Lekcje
 
-Dwie ścieżki, dwadzieścia siedem modułów i projekt końcowy, w każdym pięć lub sześć lekcji, w A8 siedem, a w B9 osiem:
+Dwie ścieżki, dwadzieścia siedem modułów i projekt końcowy, w każdym pięć lub sześć lekcji, w A8 siedem, a w B9 jedenaście:
 
 | Ścieżka A: Biologia | Ścieżka B: Rozpoznawanie w terenie |
 | :--- | :--- |
@@ -64,7 +64,7 @@ Moduł A9 ma w każdej lekcji model 3D jastrzębia, pióra albo kości: można g
 
 45 gatunków: 32 drapieżniki dzienne i 13 sów. Atlas pokazuje je na zdjęciach, jako sylwetki w grupach (tych z modułu B1, do tego sowy) albo wszystkie w jednej skali. Gatunki, które widziałam, są oznaczone złotem.
 
-Do tego 79 innych ptaków: 35 z karty terenowej Marismas del Barbate (moduł B6), czyli czaple, siewkowe, mewy, rybitwy, kormoran, ptaki zarośli i ibis grzywiasty, 20 kolejnych siewkowców Polski i Andaluzji z modułu B9 oraz 24 krukowate i małe ptaki z modułów A12 i A13, które mogę odhaczać na checkliście. Wszystkie 34 siewkowce mają, jak drapieżniki, plansze z tabelą cech i sobowtórami, fiszki, wymiary, nagranie głosu (32 z 34: brodziec pławny i żwirowiec nie mają nagrania na wolnej licencji) i własną półkę w „Moim niebie”. Atlas pokazuje je po wybraniu „Inne ptaki” albo miejsca „Marismas del Barbate”, tylko na zdjęciach, bo sylwetki i skala są dla drapieżników. Na checkliście karta terenowa liczy postęp, np. „17 z 43”, także w każdej grupie, a za obserwacje są naszywki w „Moim niebie”.
+Do tego 84 inne ptaki: 35 z karty terenowej Marismas del Barbate (moduł B6), czyli czaple, siewkowe, mewy, rybitwy, kormoran, ptaki zarośli i ibis grzywiasty, 25 kolejnych siewkowców Polski i Andaluzji z modułu B9 oraz 24 krukowate i małe ptaki z modułów A12 i A13, które mogę odhaczać na checkliście. Wszystkie 39 siewkowców ma, jak drapieżniki, plansze z tabelą cech i sobowtórami, fiszki, wymiary, nagranie głosu (32 z 39: brodziec pławny i żwirowiec nie mają nagrania na wolnej licencji, a pięć gatunków dodanych ostatnio jeszcze go nie ma) i własną półkę w „Moim niebie”. Atlas pokazuje je po wybraniu „Inne ptaki” albo miejsca „Marismas del Barbate”, tylko na zdjęciach, bo sylwetki i skala są dla drapieżników. Na checkliście karta terenowa liczy postęp, np. „17 z 43”, także w każdej grupie, a za obserwacje są naszywki w „Moim niebie”.
 
 <img src="docs/readme/gatunek.webp" width="100%" alt="Karta kani rudej: zdjęcie w locie, nazwa polska, łacińska, angielska i hiszpańska, status i obrączki">
 

@@ -11,6 +11,8 @@
   "biegus-krzywodzioby": "cursan",
   "biegus-malutki": "litsti",
   "biegus-maly": "temsti",
+  "biegus-morski": "pursan",
+  "biegus-plaskodzioby": "brbsan",
   "biegus-rdzawy": "redkno",
   "biegus-zmienny": "dunlin",
   "bielik": "whteag",
@@ -28,6 +30,7 @@
   "czapla-zlotawa": "categr1",
   "czarnowron": "carcro1",
   "drzemlik": "merlin",
+  "dubelt": "gresni1",
   "dzierlatka": "crelar1",
   "flaming-rozowy": "grefla3",
   "gadozer": "shteag1",
@@ -59,6 +62,7 @@
   "mewa-cienkodzioba": "slbgul1",
   "mewa-srodziemnomorska": "audgul1",
   "modraszka": "blutit",
+  "mornel": "eurdot",
   "mysikrolik": "goldcr1",
   "myszolow": "combuz1",
   "myszolow-wlochaty": "rolhaw",
@@ -73,6 +77,7 @@
   "ostrygojad": "euroys1",
   "piaskowiec": "sander",
   "pierwiosnek": "comchi1",
+  "platkonog-plaskodzioby": "redpha1",
   "platkonog-szydlodzioby": "renpha",
   "pliszka-siwa": "whiwag",
   "plomykowka": "webowl1",
@@ -1252,14 +1257,6 @@
    "ebird": "pagplo"
   },
   {
-   "id": "mornel",
-   "pl": "mornel",
-   "lat": "Eudromias morinellus",
-   "en": "Eurasian Dotterel",
-   "es": "Chorlito carambolo",
-   "ebird": "eurdot"
-  },
-  {
    "id": "sieweczka-skapopletwa",
    "pl": "sieweczka skąpopłetwa",
    "lat": "Charadrius semipalmatus",
@@ -1340,14 +1337,6 @@
    "ebird": "lobdow"
   },
   {
-   "id": "dubelt",
-   "pl": "dubelt",
-   "lat": "Gallinago media",
-   "en": "Great Snipe",
-   "es": "Agachadiza real",
-   "ebird": "gresni1"
-  },
-  {
    "id": "bekas-amerykanski",
    "pl": "bekas amerykański",
    "lat": "Gallinago delicata",
@@ -1362,14 +1351,6 @@
    "en": "Wilson's Phalarope",
    "es": "Falaropo tricolor",
    "ebird": "wilpha"
-  },
-  {
-   "id": "platkonog-plaskodzioby",
-   "pl": "płatkonóg płaskodzioby",
-   "lat": "Phalaropus fulicarius",
-   "en": "Red Phalarope",
-   "es": "Falaropo picogrueso",
-   "ebird": "redpha1"
   },
   {
    "id": "terekia",
@@ -1412,14 +1393,6 @@
    "ebird": "grekno"
   },
   {
-   "id": "biegus-plaskodzioby",
-   "pl": "biegus płaskodzioby",
-   "lat": "Calidris falcinellus",
-   "en": "Broad-billed Sandpiper",
-   "es": "Correlimos falcinelo",
-   "ebird": "brbsan"
-  },
-  {
    "id": "biegus-ostrosterny",
    "pl": "biegus ostrosterny",
    "lat": "Calidris acuminata",
@@ -1450,14 +1423,6 @@
    "en": "Buff-breasted Sandpiper",
    "es": "Correlimos canelo",
    "ebird": "bubsan"
-  },
-  {
-   "id": "biegus-morski",
-   "pl": "biegus morski",
-   "lat": "Calidris maritima",
-   "en": "Purple Sandpiper",
-   "es": "Correlimos oscuro",
-   "ebird": "pursan"
   },
   {
    "id": "biegus-dlugoskrzydly",

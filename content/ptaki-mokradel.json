@@ -237,7 +237,7 @@
           "lot": "Wąska biała wstęga na skrzydle; kuper biały tylko po bokach, przez środek ciemny pas.",
           "glos": "Szorstkie, chrapliwe „trrii”, zwykle w locie; ostrzejsze niż miękkie „czirrip” biegusa krzywodziobego."
         },
-        "mylona_z": ["biegus-krzywodzioby", "biegus-rdzawy", "piaskowiec"],
+        "mylona_z": ["biegus-krzywodzioby", "biegus-rdzawy", "piaskowiec", "biegus-plaskodzioby"],
         "dlugosc_cm": [16, 20],
         "rozpietosc_cm": [38, 43],
         "regiony": ["polska", "poludnie-hiszpanii", "gibraltar"]
@@ -293,7 +293,7 @@
           "lot": "Bardzo pstry: biała wstęga i biała plama u nasady skrzydła, biały pas wzdłuż grzbietu, biały kuper z ciemną przepaską i czarny pas na końcu ogona.",
           "glos": "Szybkie, terkoczące „tuk-tuk-tuk” lub „tuk-e-tuk”, często przy zrywaniu się."
         },
-        "mylona_z": ["sieweczka-obrozna", "piaskowiec"],
+        "mylona_z": ["sieweczka-obrozna", "piaskowiec", "biegus-morski"],
         "dlugosc_cm": [22, 24],
         "rozpietosc_cm": [50, 57],
         "regiony": ["polska", "poludnie-hiszpanii", "gibraltar"]
@@ -516,7 +516,7 @@
           "lot": "Pachy i spód skrzydła białe; kuper ciemny, bez białej plamy; pasek na skrzydle słaby.",
           "glos": "Krótkie, żałosne, lekko opadające „tiuu”; siewnica gwiżdże trzysylabowe „tli-u-i”."
         },
-        "mylona_z": ["siewnica", "czajka"],
+        "mylona_z": ["siewnica", "czajka", "mornel"],
         "dlugosc_cm": [26, 29],
         "rozpietosc_cm": [67, 76],
         "regiony": ["polska", "poludnie-hiszpanii", "gibraltar"]
@@ -636,6 +636,149 @@
         "regiony": ["polska", "poludnie-hiszpanii"]
       },
       "todo": "Sprawdzić, czy biegus mały jest regularny w rejonie Cieśniny (teraz tylko Polska i południe Hiszpanii)."
+    },
+    {
+      "id": "mornel",
+      "pl": "mornel",
+      "lat": "Charadrius morinellus",
+      "en": "Eurasian Dotterel",
+      "es": "chorlito carambolo",
+      "grupa": "siewkowe",
+      "cechy": [
+        "Krępa, ufna siewka z szeroką białą brwią, która schodzi w „V” na karku, i jasnym paskiem przez pierś.",
+        "Na przelotach w małych stadkach na suchych polach i wierzchowinach gór, rzadko nad wodą."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Mniejszy i drobniejszy od siewki złotej, mniej więcej wielkości kamusznika; okrągłogłowy, krótkoszyi.",
+          "dziob": "Krótki, cienki i czarny, jak u sieweczki.",
+          "nogi": "Żółtawe do zielonkawobrązowych, średniej długości.",
+          "zachowanie": "Bardzo ufny, pozwala podejść blisko. Biega i staje jak sieweczka po suchych polach, ugorach i kamienistych grzbietach gór, rzadko nad wodą. Role są u niego odwrócone: barwniejsza samica zabiega o samca, a jaja wysiaduje i młode prowadzi samiec.",
+          "upierzenie": "Szeroka biała brew zbiega się w „V” na karku, a przez pierś biegnie wąski biały pasek. Latem szara pierś, rdzawy spód i czarny brzuch; jesienią młode są płowe, z łuskowatym grzbietem, ale brew i pasek na piersi zostają.",
+          "lot": "Skrzydło bez białej wstęgi, jednolicie szarobrązowe z wierzchu; biały jest tylko trzon zewnętrznej lotki.",
+          "glos": "Miękkie, toczące się „pjurr” i ciche „pit-pit”, zwykle w locie; na przelocie często milczy."
+        },
+        "mylona_z": ["siewka-zlota"],
+        "dlugosc_cm": [20, 22],
+        "rozpietosc_cm": [57, 64],
+        "regiony": ["polska", "poludnie-hiszpanii"]
+      },
+      "todo": "Sprawdzić, jak regularny jest mornel na przelotach w Andaluzji (wpisany jako południe Hiszpanii) i czy zimuje tam w małej liczbie."
+    },
+    {
+      "id": "dubelt",
+      "pl": "dubelt",
+      "lat": "Gallinago media",
+      "en": "Great Snipe",
+      "es": "agachadiza real",
+      "grupa": "siewkowe",
+      "cechy": [
+        "Cięższy i krótkodzioby krewny kszyka, z brzuchem prążkowanym aż do nóg.",
+        "Spłoszony odlatuje prosto i nisko, zwykle bez głosu."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Nieco większy i wyraźnie cięższy od kszyka, beczułkowaty.",
+          "dziob": "Długi, ale krótszy i grubszy u nasady niż u kszyka.",
+          "nogi": "Krótkie, szarozielone.",
+          "zachowanie": "Wiosną samce tokują nocą w grupach na wilgotnych łąkach i turzycowiskach, np. w dolinie Biebrzy. Spłoszony zrywa się ciężko i odlatuje prosto, nisko, bez zygzaków kszyka, zwykle w milczeniu, i szybko siada.",
+          "upierzenie": "Spód gęsto prążkowany aż po brzuch (kszyk ma biały brzuch); na złożonym skrzydle rzędy białych plamek na końcach pokryw.",
+          "lot": "Ciemne skrzydło z cienkimi białymi pasami wzdłuż pokryw i dużo bieli na zewnętrznych sterówkach; bez białej tylnej krawędzi skrzydła, którą ma kszyk.",
+          "glos": "Na tokowisku cichy bulgot, trzaski i świergot, słyszalne tylko z bliska; spłoszony najczęściej milczy."
+        },
+        "mylona_z": ["kszyk"],
+        "dlugosc_cm": [27, 29],
+        "rozpietosc_cm": [43, 50],
+        "regiony": ["polska"]
+      }
+    },
+    {
+      "id": "biegus-plaskodzioby",
+      "pl": "biegus płaskodzioby",
+      "lat": "Calidris falcinellus",
+      "en": "Broad-billed Sandpiper",
+      "es": "correlimos falcinelo",
+      "grupa": "siewkowe",
+      "cechy": [
+        "Mały, krótkonogi biegus z podwójną białą brwią, jak u bekasika.",
+        "Długi dziób jest płaski u nasady i zagina się w dół dopiero przy samym końcu."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Mniejszy i krótkonogi wobec biegusa zmiennego, przysadzisty.",
+          "dziob": "Długi jak u biegusa zmiennego, płaski i szeroki u nasady, z wyraźnym zagięciem w dół tuż przy końcu.",
+          "nogi": "Krótkie, ciemne, szarozielone.",
+          "zachowanie": "Żeruje powoli, wbijając dziób pionowo w miękki muł, jak mały bekas; zwykle pojedynczo między biegusami zmiennymi.",
+          "upierzenie": "Podwójna biała brew, rozwidlona nad okiem; latem ciemny grzbiet z jasnymi pasami jak u bekasika, zimą szary, z ciemniejszym przednim brzegiem skrzydła.",
+          "lot": "Wąska biała wstęga na skrzydle, ciemny środek kupra i ciemny przedni brzeg skrzydła.",
+          "glos": "Suchy, brzęczący trel „brrriit”, ostrzejszy niż u biegusa zmiennego."
+        },
+        "mylona_z": ["biegus-zmienny", "bekasik"],
+        "dlugosc_cm": [16, 18],
+        "rozpietosc_cm": [34, 37],
+        "regiony": ["polska"]
+      }
+    },
+    {
+      "id": "biegus-morski",
+      "pl": "biegus morski",
+      "lat": "Calidris maritima",
+      "en": "Purple Sandpiper",
+      "es": "correlimos oscuro",
+      "grupa": "siewkowe",
+      "cechy": [
+        "Najciemniejszy z biegusów, z żółtymi nogami i żółtą nasadą dzioba.",
+        "Zimuje na kamieniach i falochronach, często razem z kamusznikami."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Wielkości biegusa zmiennego, ale krępszy i krótkonogi.",
+          "dziob": "Średni, lekko opadający, z żółtą albo pomarańczową nasadą.",
+          "nogi": "Krótkie, żółte do pomarańczowych.",
+          "zachowanie": "Żeruje na kamieniach, falochronach i skałach obmywanych falą, często z kamusznikami; ufny, ustępuje dopiero przed falą.",
+          "upierzenie": "Zimą ciemnoszary z fioletowym połyskiem, z ciemną piersią i jasnym brzuchem; latem brązowy, łuskowaty.",
+          "lot": "Ciemne skrzydło z wąską białą wstęgą; ciemny środek kupra i ogona z białymi bokami.",
+          "glos": "Cichy; w locie krótkie „kwit” albo „wit-wit”."
+        },
+        "mylona_z": ["kamusznik", "biegus-zmienny"],
+        "dlugosc_cm": [20, 22],
+        "rozpietosc_cm": [37, 42],
+        "regiony": ["polska"]
+      },
+      "todo": "Sprawdzić liczebność zimą na polskim wybrzeżu (w tekście: nieliczny, na falochronach)."
+    },
+    {
+      "id": "platkonog-plaskodzioby",
+      "pl": "płatkonóg płaskodzioby",
+      "lat": "Phalaropus fulicarius",
+      "en": "Red Phalarope",
+      "es": "falaropo picogrueso",
+      "grupa": "siewkowe",
+      "cechy": [
+        "Krępy płatkonóg z grubszym, płaskim dziobem; zimą popielaty z czarną plamą za okiem.",
+        "Poza lęgami żyje na otwartym morzu, do brzegu trafia po sztormach."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Wyraźnie większy i krępszy od płatkonoga szydłodziobego, z grubszą szyją.",
+          "dziob": "Krótki, gruby i spłaszczony, często z żółtawą nasadą; u szydłodziobego cienki jak igła.",
+          "nogi": "Krótkie, z płatkowatymi błonami na palcach; na wodzie niewidoczne.",
+          "zachowanie": "Pływa wysoko jak spławik i kręci się w kółko, zbierając drobne zwierzęta z powierzchni. Poza lęgami żyje na otwartym morzu; do brzegu, na zatoki i porty, zanoszą go jesienne sztormy.",
+          "upierzenie": "Zimą jednolicie popielaty grzbiet bez jasnych pasów i czarna plama za okiem; latem samica ceglastoczerwona, barwniejsza od samca.",
+          "lot": "Biała wstęga na skrzydle, jasnoszary grzbiet.",
+          "glos": "Ostre, krótkie „pik” albo „wit”."
+        },
+        "mylona_z": ["platkonog-szydlodzioby", "piaskowiec"],
+        "dlugosc_cm": [20, 22],
+        "rozpietosc_cm": [37, 43],
+        "regiony": ["polska", "gibraltar"]
+      },
+      "todo": "Sprawdzić, jak regularny jest płatkonóg płaskodzioby zimą przy Cieśninie i w Zatoce Kadyksu (wpisany jako cieśnina)."
     },
     {
       "id": "biegus-rdzawy",
@@ -889,7 +1032,7 @@
           "lot": "Szybki, wysoki, zygzakowaty; wąski biały tylny brzeg skrzydła, ogon z rdzawą przepaską; długi dziób wyraźnie sterczy przed ptakiem.",
           "glos": "Przy zrywaniu się ochrypłe, chrapliwe „kszek” lub „ecz” (stąd nazwa); wiosną rytmiczne „tike-tike-tike” i „beczenie” sterówek w locie tokowym. Bekasik zrywa się zwykle bez głosu."
         },
-        "mylona_z": ["bekasik", "slonka"],
+        "mylona_z": ["bekasik", "slonka", "dubelt"],
         "rozpietosc_cm": [44, 47],
         "dlugosc_cm": [25, 27],
         "regiony": ["polska", "poludnie-hiszpanii", "gibraltar"]
@@ -976,7 +1119,7 @@
           "lot": "Wąski biały pasek na skrzydle i białe boki kupra z ciemnym środkiem; lot szybki i rzucający się.",
           "glos": "Krótkie, twarde „kit” lub „kett”, w stadzie świergotliwe; ostrzejsze niż płynne „plit” piaskowca."
         },
-        "mylona_z": ["piaskowiec"],
+        "mylona_z": ["piaskowiec", "platkonog-plaskodzioby"],
         "dlugosc_cm": [17, 20],
         "rozpietosc_cm": [30, 36],
         "regiony": ["polska"]
