@@ -6,7 +6,7 @@ Zanim spojrzysz na dziób, zapytaj, gdzie stoisz i jaki jest miesiąc. Na faloch
 
 W [module B1](../metoda/04-warunki-i-pulapki.md) poznałaś zasadę, której używają doświadczeni obserwatorzy drapieżników: najpierw zapytaj, kto jest tu i teraz prawdopodobny, a dopiero potem dopasuj cechy. Przy siewkowcach działa to jeszcze mocniej. Wiele gatunków wybiera bardzo wąskie siedliska, a kalendarz przelotu (z [lekcji 4](04-wiek-i-pierzenie.md)) mówi, kto w ogóle jest w drodze.
 
-Miejsce i pora roku nie rozpoznają ptaka za Ciebie. Na przelocie siewkowce siadają tam, gdzie mogą, i biegus rdzawy bywa nad stawem rybnym, a samotnik na plaży. Ale jeśli na kamiennym falochronie w Gdyni w lutym widzisz ciemnego, krępego biegusa, to biegus morski jest pierwszą hipotezą, a biegus zmienny drugą. Rzadkość warto udowodnić cechami, a nie odwrotnie.
+Miejsce i pora roku nie rozpoznają ptaka za Ciebie. Na przelocie siewkowce siadają tam, gdzie mogą, i biegus rdzawy bywa nad stawem rybnym, a samotnik na plaży. Ale jeśli na kamiennym falochronie w Gdyni w lutym widzisz ciemnego, krępego biegusa, to biegus morski jest pierwszą hipotezą, a biegus zmienny drugą. Rzadki gatunek przyjmij dopiero wtedy, gdy potwierdzą go cechy.
 
 ## Siedem siedlisk
 
@@ -17,7 +17,7 @@ Miejsce i pora roku nie rozpoznają ptaka za Ciebie. Na przelocie siewkowce siad
 | **Kamienie i falochrony** | kamusznik, biegus morski, ostrygojad | falochrony portów i kamieniste odcinki brzegu | skaliste brzegi i falochrony Kadyksu i Tarify |
 | **Słodka woda: brzegi stawów, osadniki, zalane łąki** | łęczak, samotnik, brodziec piskliwy, batalion, biegus malutki, biegus mały, brodziec śniady, kwokacz | stawy rybne (np. Milicz), osadniki cukrowni, rozlewiska rzek | Doñana, zbiorniki w głębi lądu |
 | **Łąki, pola i góry** | czajka, siewka złota, rycyk, kulik wielki, mornel, kulon | doliny Biebrzy i Narwi, pola zimą (siewka złota), grzbiety gór (mornel) | stepy zbożowe, La Janda, sucha nizina (kulon) |
-| **Bagna i torfowiska** | kszyk, dubelt, bekasik | Biebrza, Narew, torfowiska | rzadko, głównie zimą kszyk i bekasik |
+| **Bagna i torfowiska** | kszyk, dubelt, bekasik | Biebrza, Narew, torfowiska | zimą kszyk (regularnie), rzadziej bekasik |
 | **Otwarte morze** | płatkonogi | do brzegu trafiają po sztormach | przy Cieśninie i na Atlantyku zimą |
 
 Dwa dodatkowe siedliska są typowe dla południa: **saliny**, czyli płytkie baseny do odparowywania soli, gdzie gniazdują szczudłak, szablodziób i sieweczka morska, i **pola ryżowe** wokół Sewilli, na które jesienią i zimą schodzą się rycyki i bataliony. O pływach i salinach Zatoki Kadyksu była [lekcja 3](03-zerowanie-i-plyw.md).
@@ -26,7 +26,7 @@ Dwa dodatkowe siedliska są typowe dla południa: **saliny**, czyli płytkie bas
 
 To siedlisko najbogatsze i najtrudniejsze. Na mule żeruje jednocześnie kilkanaście gatunków, każdy na swojej głębokości: sieweczki na suchym skraju, biegusy na mokrym mule, krwawodzioby i szlamniki w płytkiej wodzie, a kuliki i szablodzioby najdalej. Pozycja w stadzie jest więc wskazówką. Przy wysokiej wodzie wszystkie schodzą się na noclegowisko, a przy niskiej rozpraszają po całej równi.
 
-Bałtyk prawie nie ma pływów, więc w ujściach Redy, Wisły czy Świny mule odsłania i zalewa wiatr. Przy wietrze od lądu woda się cofa i odsłania łachy, przy sztormie od morza łachy znikają.
+Bałtyk prawie nie ma pływów, więc w ujściach Redy, Wisły czy Świny muł odsłania i zalewa wiatr. Przy wietrze od lądu woda się cofa i odsłania łachy, przy sztormie od morza łachy znikają.
 
 ## Piaszczysta plaża
 
@@ -44,7 +44,7 @@ Najciemniejszy z biegusów. Zimą jest ciemnoszary, z lekko fioletowym połyskie
 
 ## Słodka woda
 
-Brzegi stawów, osadniki i zalane łąki to siedlisko brodźców. Łęczak, samotnik i brodziec piskliwy rzadko schodzą na mule morskie, za to na stawach rybnych w sierpniu potrafią być w dziesiątkach. Przy spuszczonych stawach, kiedy odsłania się mulisty brzeg, schodzą się też biegusy malutkie i bataliony.
+Brzegi stawów, osadniki i zalane łąki to siedlisko brodźców. Łęczak, samotnik i brodziec piskliwy rzadko schodzą na morskie muliska, za to na stawach rybnych w sierpniu potrafią być w dziesiątkach. Przy spuszczonych stawach, kiedy odsłania się mulisty brzeg, schodzą się też biegusy malutkie i bataliony.
 
 Samotnik szuka małych, osłoniętych zbiorników: rowów, kałuż w lesie, brzegów strumieni. Łęczak woli otwarte, płytkie rozlewiska z niską roślinnością. Brodziec piskliwy żeruje na samej krawędzi wody, na kamieniach i pniach, kiwając tyłem ciała. To podział, który rozdziela tę trójkę, zanim zobaczysz jej skrzydła.
 
@@ -79,7 +79,7 @@ Polska i Andaluzja leżą na tym samym szlaku, ale pełnią na nim inne role. Po
 | **Lato** | lęgi; od lipca wracają pierwsze dorosłe z tundry | lęgi szczudłaka, szablodzioba, sieweczki morskiej i kulona |
 | **Jesień (VII–X)** | szczyt przelotu: dorosłe w lipcu i sierpniu, młode od sierpnia do października | przylot zimujących i przelot do Afryki |
 
-Pamiętaj o tym przy rzadkościach. Biegus płaskodzioby w maju nad Wisłą jest możliwy, choć nieliczny, bo leci tamtędy ze swoich lęgowisk w Skandynawii. Ten sam ptak w styczniu pod Kadyksem byłby wielką rzadkością i wymagałby bardzo dobrego opisu.
+Pamiętaj o tym przy rzadkościach. Biegus płaskodzioby w maju nad Wisłą jest możliwy, choć nieliczny, bo leci tamtędy na swoje lęgowiska w Skandynawii. Ten sam ptak w styczniu pod Kadyksem byłby wielką rzadkością i wymagałby bardzo dobrego opisu.
 
 ## Filmy
 - [YouTube: biegusy morskie i kamuszniki na falochronie](https://www.youtube.com/results?search_query=purple+sandpiper+turnstone+rocks)

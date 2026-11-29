@@ -33,8 +33,8 @@ export function QuizNaCzas({ gatunki }: { gatunki: GatunekQuizuNaCzas[] }) {
   const [bezCzasu, setBezCzasu] = useState(glosy);
   const [zostalo, setZostalo] = useState(SEKUNDY_NA_ODPOWIEDZ);
   // The clock waits for the photo: network time is not the reader's. A photo that fails is skipped, unscored.
-  // A recording has no load to wait for: the reader starts it.
-  const naStart = glosy ? 'jest' : 'laduje';
+  // For a recording the clock starts once it plays: pressing play and downloading are not the reader's time either.
+  const naStart = 'laduje';
   const [zdjecie, setZdjecie] = useState<'laduje' | 'jest' | 'blad'>(naStart);
   const obszar = useRef<HTMLDivElement>(null);
   const pula = gatunki.map((g) => ({ id: g.id, pl: g.pl, mylona_z: g.mylona_z, zdjecia: glosy ? g.nagrania.length : g.zdjecia.length }));
@@ -76,10 +76,11 @@ export function QuizNaCzas({ gatunki }: { gatunki: GatunekQuizuNaCzas[] }) {
   const krok = etap.nazwa === 'pytanie' ? `${etap.numer}-${etap.odpowiedz ? 'po' : 'przed'}` : etap.nazwa;
   useEffect(() => {
     if (krok === 'start') return;
-    obszar.current?.querySelector<HTMLElement>(krok.endsWith('przed') ? '.snapid__opcje button' : '[data-dalej] button, [tabindex="-1"]')?.focus();
-  }, [krok]);
+    // For a voice, the player first: answering before listening would be a guess.
+    obszar.current?.querySelector<HTMLElement>(krok.endsWith('przed') ? (glosy ? 'audio' : '.snapid__opcje button') : '[data-dalej] button, [tabindex="-1"]')?.focus();
+  }, [krok, glosy]);
 
-  if (!pytania) return <StateBlock state="loading" title="Przygotowuję zdjęcia" scope="inline" />;
+  if (!pytania) return <StateBlock state="loading" title={glosy ? 'Przygotowuję nagrania' : 'Przygotowuję zdjęcia'} scope="inline" />;
 
   const zacznij = (nowe: PytanieQuizu[]) => {
     setPytania(nowe);
@@ -95,7 +96,7 @@ export function QuizNaCzas({ gatunki }: { gatunki: GatunekQuizuNaCzas[] }) {
         <div className="cwiczenie">
           <p className="cwiczenie__polecenie">
             {glosy
-              ? `${pytania.length} nagrań siewkowców. Przy każdym wybierz nazwę: dobra odpowiedź to 100 punktów. Z limitem czasu szybka odpowiedź daje do 50 więcej.`
+              ? `${pytania.length} nagrań siewkowców. Przy każdym wybierz nazwę: dobra odpowiedź to 100 punktów. Z limitem czasu masz ${SEKUNDY_NA_ODPOWIEDZ} sekund od początku odtwarzania, a szybka odpowiedź daje do 50 punktów więcej.`
               : `${pytania.length} zdjęć siewkowców. Przy każdym wybierz nazwę: dobra odpowiedź to 100 punktów, a szybka do 50 więcej. Na odpowiedź masz ${SEKUNDY_NA_ODPOWIEDZ} sekund.`}
           </p>
           <Checkbox label="Bez limitu czasu" checked={bezCzasu} onChange={(e) => setBezCzasu(e.target.checked)} />
@@ -153,6 +154,8 @@ export function QuizNaCzas({ gatunki }: { gatunki: GatunekQuizuNaCzas[] }) {
           opis={o ? n.opis : undefined}
           odkryte={Boolean(o)}
           sonogram={n.sonogram}
+          onOdtworzenie={() => setZdjecie('jest')}
+          onBlad={() => setZdjecie('blad')}
         />
       )}
       {z && (
@@ -176,9 +179,9 @@ export function QuizNaCzas({ gatunki }: { gatunki: GatunekQuizuNaCzas[] }) {
         <StateBlock
           state="error"
           scope="inline"
-          title="Nie udało się wczytać zdjęcia"
+          title={glosy ? 'Nie udało się wczytać nagrania' : 'Nie udało się wczytać zdjęcia'}
           description="To pytanie nie liczy się do wyniku."
-          action={<Button onClick={dalej}>{ostatnie ? 'Zobacz wynik' : 'Pomiń zdjęcie'}</Button>}
+          action={<Button onClick={dalej}>{ostatnie ? 'Zobacz wynik' : glosy ? 'Pomiń nagranie' : 'Pomiń zdjęcie'}</Button>}
         />
       )}
       {!bezCzasu && !o && zdjecie === 'jest' && (

@@ -242,7 +242,7 @@ Nieco większy i wyraźnie cięższy od kszyka, beczułkowaty, z krótszym i gru
 
 Samce tokują nocą w grupach, w stałych miejscach, z których korzystają latami. Tok jest cichy: bulgot, trzaski i świergot, które słychać tylko z bliska, i podskoki z rozłożonym, białym na bokach ogonem. Tokowisk się nie odwiedza na własną rękę; jeśli chcesz usłyszeć dubelty, wybierz się z przewodnikiem albo z wycieczką organizowaną przez park narodowy i zostań na wyznaczonej ścieżce.
 
-Dubelt jest też rekordzistą przelotu. Ptaki ze Szwecji, wyposażone w geolokatory, leciały do Afryki bez lądowania nawet ok. 6–7 tys. km, w dwa, trzy dni (Klaassen i in., 2011). Jak na ptaka, który nie szybuje, to wyjątkowa prędkość.
+Dubelt jest też rekordzistą przelotu. Ptaki ze Szwecji, wyposażone w geolokatory, leciały do Afryki bez lądowania ok. 4–7 tys. km, w dwa do czterech dni (Klaassen i in., 2011). Jak na ptaka, który nie szybuje, to wyjątkowa prędkość.
 
 ### Jak go odróżnić od kszyka
 

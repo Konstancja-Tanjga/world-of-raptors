@@ -56,9 +56,9 @@ Ogon dopowiada resztę. Rycyk ma ogon czarny na końcu, szlamnik drobno prążko
 Długość nóg widać w locie lepiej niż na stojącym ptaku, bo stopy wystają za ogon.
 
 - **Daleko za ogonem:** szczudłak, szablodziób, brodziec pławny, brodziec śniady, rycyk.
-- **Wyraźnie:** łęczak, kwokacz.
-- **Trochę albo ledwie:** krwawodziób, szlamnik, samotnik.
-- **Wcale:** biegusy, sieweczki, siewki, mornel.
+- **Wyraźnie:** łęczak.
+- **Trochę albo ledwie:** kwokacz, krwawodziób, szlamnik, samotnik, biegus krzywodzioby (tylko czubki palców).
+- **Wcale:** pozostałe biegusy, sieweczki, siewki, mornel.
 
 Pary rycyk i szlamnik oraz łęczak i samotnik rozdzielisz po nogach nawet pod światło, kiedy kolory znikają.
 
@@ -100,7 +100,7 @@ Niektóre gatunki rozpoznasz po samym ruchu, zanim zobaczysz jakikolwiek wzór.
 
 ## Ćwiczenie: kto odlatuje?
 
-Quiz pokazuje tylko zdjęcia siewkowców w locie, każde z czterema nazwami do wyboru. Najpierw spróbuj bez limitu czasu i nazwij głośno cztery miejsca: skrzydło, kuper, nogi, spód. Potem włącz zegar. Gatunki bez wolnego zdjęcia w locie (np. sieweczka morska, kulon, nowe gatunki tego modułu) w tym quizie nie występują.
+Quiz pokazuje tylko zdjęcia siewkowców w locie, każde z czterema nazwami do wyboru. Najpierw spróbuj bez limitu czasu i nazwij głośno cztery miejsca: skrzydło, kuper, nogi, spód. Potem włącz zegar. Gatunki bez wolnego zdjęcia w locie (np. sieweczka morska, kulon, mornel, dubelt) w tym quizie nie występują. Część zdjęć znasz już z tej lekcji: to dobra powtórka, ale prawdziwy sprawdzian zrobisz na zdjęciach, których nie widziałaś.
 
 <quiz-na-czas data-gatunki="wszystkie" data-media="lot">
 </quiz-na-czas>

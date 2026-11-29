@@ -106,7 +106,7 @@ Trzy małe sieweczki porównasz na nagraniach w [lekcji 8](05-trudne-pary-male.m
 
 ## Ćwiczenie: kto woła?
 
-Quiz odtwarza nagrania siewkowców, przy każdym cztery nazwy do wyboru. Najpierw odpowiedz sobie na cztery pytania (sylaby, kierunek, barwa, rytm), dopiero potem wybierz nazwę. Opis nagrania i jego źródło pojawią się po odpowiedzi. Gatunki, których nagrań jeszcze nie odsłuchałam i nie zatwierdziłam, w quizie nie występują.
+Quiz odtwarza nagrania siewkowców, przy każdym cztery nazwy do wyboru. Najpierw odpowiedz sobie na cztery pytania (sylaby, kierunek, barwa, rytm), dopiero potem wybierz nazwę. Opis nagrania i jego źródło pojawią się po odpowiedzi. Gatunki bez zatwierdzonego nagrania (takie, których jeszcze nie odsłuchałam, i takie, dla których nie ma nagrania na wolnej licencji) w quizie nie występują.
 
 <quiz-na-czas data-gatunki="wszystkie" data-media="glos">
 </quiz-na-czas>
@@ -116,7 +116,7 @@ Quiz odtwarza nagrania siewkowców, przy każdym cztery nazwy do wyboru. Najpier
 - [YouTube: nocny przelot siewkowców, nagrania](https://www.youtube.com/results?search_query=nocmig+waders+calls)
 
 ## Źródła
-- [xeno-canto](https://xeno-canto.org): nagrania wszystkich gatunków, z którego pochodzi większość nagrań w kursie.
+- [xeno-canto](https://xeno-canto.org): nagrania wszystkich gatunków; z niego pochodzi większość nagrań w kursie.
 - Constantine M., The Sound Approach. *The Sound Approach to Birding*. The Sound Approach, 2006.
 - Svensson L. i in. *Przewodnik Collinsa. Ptaki Europy i obszaru śródziemnomorskiego*. Multico, wyd. 2.
 - [Cornell Lab Bird Academy: Shorebird Identification](https://academy.allaboutbirds.org/product/be-a-better-birder-shorebird-identification/) (lekcja o głosach jako zestaw kilku zawołań na początek)
