@@ -26,6 +26,8 @@ export type GatunekNieba = {
   glos: boolean;
   /** Lessons that teach it ("modul/lekcja"): those with its plate, or, with none, those naming it. */
   lekcje: string[];
+  /** For a bird of marshes taught as a full species, its group (`siewkowe`, `mewy-i-rybitwy`): each group has its own shelf. */
+  grupa?: string;
 };
 
 /** What the rules need to know about a module. */
@@ -50,7 +52,11 @@ export type StrukturaNieba = {
   moduly: ModulNieba[];
   /** The raptors of the atlas: the life list and most patches count these. */
   gatunki: GatunekNieba[];
-  /** Waders taught as full species (B9): rings of their own, a shelf of their own, no part in the life list. */
+  /**
+   * Birds of marshes taught as full species (B9's waders, B12's gulls; the
+   * key predates the gulls): rings of their own, a shelf per group, no part
+   * in the life list.
+   */
   siewkowce: GatunekNieba[];
   /** The bird that draws each of the eight silhouette groups (B1 lesson 1). */
   osiemGrup: string[];

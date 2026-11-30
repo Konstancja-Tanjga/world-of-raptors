@@ -43,8 +43,10 @@ const OCENY: { ocena: Grade; etykieta: string; klawisz: string }[] = [
 
 type Talia = 'wszystkie' | Region;
 type Rodzaj = 'wszystkie' | 'zdjecia' | 'sylwetki' | 'nazwy' | 'glosy' | 'budowa';
-/** Raptors or the waders of B9: the two decks mix otherwise (parts of the bird belong to neither). */
-type Ptaki = 'wszystkie' | 'drapiezne' | 'siewkowce';
+/** Raptors, B9's waders or B12's gulls (parts of the bird belong to none of them). */
+type Ptaki = 'wszystkie' | 'drapiezne' | 'siewkowce' | 'mewy';
+/** The groups of birds of marshes taught as full species, each a choice of the "Ptaki" filter. */
+const GRUPA_PTAKOW: Partial<Record<Ptaki, string>> = { siewkowce: 'siewkowe', mewy: 'mewy-i-rybitwy' };
 
 /** Which filter each kind of card belongs to (a Record, so a new kind cannot be left out). */
 const KATEGORIA: Record<RodzajFiszki | RodzajFiszkiBudowy, Exclude<Rodzaj, 'wszystkie'>> = {
@@ -411,7 +413,8 @@ export function FiszkiView({ talia: cala, gatunki }: { talia: KartaFiszki[]; gat
         ? region === 'wszystkie' && ptaki === 'wszystkie'
         : gatunki[f.gatunek] !== undefined &&
           (region === 'wszystkie' || gatunki[f.gatunek].regiony.includes(region)) &&
-          (ptaki === 'wszystkie' || (gatunki[f.gatunek].kategoria === 'drapiezne') === (ptaki === 'drapiezne'))) &&
+          (ptaki === 'wszystkie' ||
+            (ptaki === 'drapiezne' ? gatunki[f.gatunek].kategoria === 'drapiezne' : gatunki[f.gatunek].grupa === GRUPA_PTAKOW[ptaki]))) &&
       (rodzaj === 'wszystkie' || KATEGORIA[f.rodzaj] === rodzaj),
   );
   const stan = fiszki ? nastepna(talia, fiszki, teraz, dodatkowe) : null;
@@ -482,6 +485,7 @@ export function FiszkiView({ talia: cala, gatunki }: { talia: KartaFiszki[]; gat
     setTeraz(Date.now());
   };
   const saSiewkowce = cala.some((f) => gatunki[f.gatunek]?.kategoria === 'ptaki-mokradel');
+  const saMewy = cala.some((f) => gatunki[f.gatunek]?.grupa === GRUPA_PTAKOW.mewy);
   const saGlosy = cala.some((f) => f.rodzaj === 'glos');
 
   return (
@@ -514,6 +518,7 @@ export function FiszkiView({ talia: cala, gatunki }: { talia: KartaFiszki[]; gat
                 { value: 'wszystkie', label: 'Wszystkie' },
                 { value: 'drapiezne', label: 'Drapieżne' },
                 { value: 'siewkowce', label: 'Siewkowce' },
+                ...(saMewy ? [{ value: 'mewy', label: 'Mewy' }] : []),
               ]}
             />
           </div>

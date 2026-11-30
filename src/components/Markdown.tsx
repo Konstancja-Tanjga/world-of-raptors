@@ -150,7 +150,7 @@ const attr = (props: Attrs, name: string) => {
  *
  * B9's exercises on waders:
  *
- *   <quiz-na-czas data-gatunki="wszystkie" data-media="zdjecia|lot|glos">  timed quiz on photos, flight photos or voices
+ *   <quiz-na-czas data-gatunki="wszystkie" data-media="zdjecia|lot|glos" data-grupa="siewkowe|mewy-i-rybitwy">  timed quiz on photos, flight photos or voices; "wszystkie" is every bird of the group (waders by default)
  *   <liczenie-stada>                                  estimating a flock
  *   <obraczki-kolorowe>                               reading colour rings
  *   <kalendarz-siewkowcow>                            who passes the Baltic coast when, in which plumage
@@ -285,7 +285,7 @@ const lessonTags = {
   },
   'quiz-na-czas': (props: Attrs) => (
     <div className="lekcja-cwiczenie">
-      <QuizNaCzas gatunki={gatunkiQuizuNaCzas(attr(props, 'data-gatunki'), attr(props, 'data-media') || undefined)} />
+      <QuizNaCzas gatunki={gatunkiQuizuNaCzas(attr(props, 'data-gatunki'), attr(props, 'data-media') || undefined, attr(props, 'data-grupa') || undefined)} />
     </div>
   ),
   'ile-ich-jest': (props: Attrs) => (

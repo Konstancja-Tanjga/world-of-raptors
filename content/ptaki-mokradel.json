@@ -1195,7 +1195,23 @@
         "Podobna do śmieszki, ale bez ciemnej plamki za okiem, z dłuższą szyją i dłuższym dziobem.",
         "Pierś bywa lekko różowawa."
       ],
-      "miejsca": ["marismas-barbate"]
+      "miejsca": ["marismas-barbate"],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Wielkości śmieszki, ale z długą szyją, długim dziobem i spadzistym czołem.",
+          "dziob": "Długi, ciemnoczerwony, z daleka prawie czarny.",
+          "nogi": "Ciemnoczerwone, dłuższe niż u śmieszki.",
+          "zachowanie": "Mewa salin i lagun południa: w Zatoce Kadyksu gniazduje i jest przez cały rok. Żeruje, często pływając i zanurzając głowę.",
+          "upierzenie": "Głowa biała przez cały rok, bez kaptura; pierś wiosną często z różowym nalotem. Płaszcz jasnoszary, oko jasne.",
+          "lot": "Wzór skrzydła jak u śmieszki: biały klin na przedniej krawędzi dłoni; długa szyja i dziób wystają daleko przed skrzydła.",
+          "glos": "Niższe i bardziej chropawe niż u śmieszki."
+        },
+        "mylona_z": ["smieszka"],
+        "dlugosc_cm": [37, 42],
+        "rozpietosc_cm": [90, 102],
+        "regiony": ["poludnie-hiszpanii"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
     },
     {
       "id": "mewa-srodziemnomorska",
@@ -1208,7 +1224,23 @@
         "Ciemnoczerwony dziób z czarną przepaską i ciemne, szarozielone nogi.",
         "Smuklejsza od mewy romańskiej, która ma żółte nogi i żółty dziób z czerwoną plamką."
       ],
-      "miejsca": ["marismas-barbate"]
+      "miejsca": ["marismas-barbate"],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Mniejsza i smuklejsza od mewy romańskiej, z długimi skrzydłami i płaskim czołem.",
+          "dziob": "Ciemnoczerwony z czarną przepaską i żółtym końcem; z daleka wygląda na ciemny.",
+          "nogi": "Ciemnoszare do czarnych.",
+          "zachowanie": "Gatunek Morza Śródziemnego, gniazduje głównie w Hiszpanii. Część ptaków zimuje na wybrzeżach Atlantyku, także w Zatoce Kadyksu i przy Cieśninie. Często łowi ryby nocą.",
+          "upierzenie": "Płaszcz bladoszary, głowa biała przez cały rok, oko ciemne.",
+          "lot": "Czarne końce skrzydeł z małymi białymi lusterkami i wąskim białym tylnym brzegiem.",
+          "glos": "Chrapliwe, niskie „gak”."
+        },
+        "mylona_z": ["mewa-romanska"],
+        "dlugosc_cm": [44, 52],
+        "rozpietosc_cm": [117, 128],
+        "regiony": ["poludnie-hiszpanii", "gibraltar"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
     },
     {
       "id": "rybitwa-czubata",
@@ -1235,6 +1267,354 @@
         "Masywny, czerwony dziób widać z daleka."
       ],
       "miejsca": ["marismas-barbate"]
+    },
+    {
+      "id": "smieszka",
+      "pl": "śmieszka",
+      "lat": "Chroicocephalus ridibundus",
+      "en": "Black-headed Gull",
+      "es": "gaviota reidora",
+      "grupa": "mewy-i-rybitwy",
+      "cechy": [
+        "Mała, ruchliwa mewa z czekoladowym (nie czarnym) kapturem latem i ciemną plamką za okiem zimą.",
+        "W locie biały klin na przedniej krawędzi skrzydła."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Mała mewa, wyraźnie mniejsza od mewy siwej; smukła, z cienkim dziobem.",
+          "dziob": "Cienki, ciemnoczerwony; zimą jaśniejszy, czerwony z ciemnym końcem.",
+          "nogi": "Ciemnoczerwone, u młodych pomarańczowawe.",
+          "zachowanie": "Najpospolitsza mewa w głębi lądu: na polach za pługiem, w parkach, nad stawami i w miastach. Gniazduje koloniami na wyspach jezior i stawów. Ruchliwa i hałaśliwa.",
+          "upierzenie": "Latem czekoladowobrązowy kaptur, który kończy się za okiem, z cienką białą obwódką oka; zimą biała głowa z ciemną plamką za okiem. Płaszcz jasnoszary.",
+          "lot": "Biały klin na przedniej krawędzi dłoni, od nadgarstka po koniec skrzydła, z czarnym brzegiem końców lotek; spód dłoni ciemnoszary. Klin widać z daleka w każdej szacie dorosłej.",
+          "glos": "Ostre, skrzeczące „kriar” i krótkie „kek”; kolonia brzmi jak nieustanny wrzask."
+        },
+        "mylona_z": ["mewa-czarnoglowa", "mewa-cienkodzioba", "mewa-mala"],
+        "dlugosc_cm": [34, 37],
+        "rozpietosc_cm": [94, 110],
+        "regiony": ["polska", "gibraltar", "poludnie-hiszpanii"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
+    },
+    {
+      "id": "mewa-czarnoglowa",
+      "pl": "mewa czarnogłowa",
+      "lat": "Ichthyaetus melanocephalus",
+      "en": "Mediterranean Gull",
+      "es": "gaviota cabecinegra",
+      "grupa": "mewy-i-rybitwy",
+      "cechy": [
+        "Krępsza od śmieszki, z grubym czerwonym dziobem i czarnym kapturem latem.",
+        "Dorosła ma skrzydła całe białe, bez czarnych końców."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Trochę większa i krępsza od śmieszki, z grubszą głową i mocniejszym dziobem.",
+          "dziob": "Gruby, tępy, szkarłatnoczerwony, z ciemną przepaską i żółtawym końcem.",
+          "nogi": "Czerwone, nieco dłuższe niż u śmieszki.",
+          "zachowanie": "Często w stadach śmieszek. W Polsce gniazduje nielicznie w ich koloniach; zimą liczna na wybrzeżach Hiszpanii, także w Zatoce Kadyksu.",
+          "upierzenie": "Latem kaptur czarny, nie brązowy, schodzący na kark, z wyraźnymi białymi „powiekami”; zimą biała głowa z ciemną „maską” za okiem. Płaszcz bardzo jasny, jaśniejszy niż u śmieszki.",
+          "lot": "Dorosła ma skrzydła całe białe, bez czerni na końcach: wygląda jak „biała mewa”. Młode w pierwszym roku mają kontrastowy, pstry wzór skrzydła.",
+          "glos": "Nosowe, wznoszące się „ke-au”, wyraźnie inne niż skrzeczenie śmieszki."
+        },
+        "mylona_z": ["smieszka"],
+        "dlugosc_cm": [37, 40],
+        "rozpietosc_cm": [94, 102],
+        "regiony": ["polska", "gibraltar", "poludnie-hiszpanii"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
+    },
+    {
+      "id": "mewa-mala",
+      "pl": "mewa mała",
+      "lat": "Hydrocoloeus minutus",
+      "en": "Little Gull",
+      "es": "gaviota enana",
+      "grupa": "mewy-i-rybitwy",
+      "cechy": [
+        "Najmniejsza mewa, wielkości rybitwy; lata lekko i zwrotnie jak rybitwa.",
+        "Dorosła ma spód skrzydeł prawie czarny."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Najmniejsza mewa świata, wyraźnie mniejsza od śmieszki, wielkości rybitwy.",
+          "dziob": "Krótki, cienki, ciemny; latem ciemnoczerwony.",
+          "nogi": "Krótkie, czerwone.",
+          "zachowanie": "Lata jak rybitwa: lekko i zwrotnie, zbiera pokarm z powierzchni wody w locie, rzadko siada na brzegu. Na przelotach nad jeziorami i Bałtykiem, często w stadkach.",
+          "upierzenie": "Latem czarny kaptur aż na kark, bez białej obwódki oka; zimą biała głowa z ciemną czapeczką i plamką za okiem. Płaszcz jasnoszary.",
+          "lot": "Dorosła ma spód skrzydła prawie czarny, z białym tylnym brzegiem, a końce skrzydeł zaokrąglone i bez czerni z wierzchu. Młoda ma czarny zygzak „W” na wierzchu skrzydeł.",
+          "glos": "Krótkie, twarde „kek-kek”, ciche jak na mewę."
+        },
+        "mylona_z": ["smieszka"],
+        "dlugosc_cm": [25, 27],
+        "rozpietosc_cm": [70, 77],
+        "regiony": ["polska", "gibraltar"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
+    },
+    {
+      "id": "mewa-siwa",
+      "pl": "mewa siwa",
+      "lat": "Larus canus",
+      "en": "Common Gull",
+      "es": "gaviota cana",
+      "grupa": "mewy-i-rybitwy",
+      "cechy": [
+        "Średnia mewa o łagodnym wyrazie: okrągła głowa, ciemne oko, cienki zielonożółty dziób bez czerwonej plamy.",
+        "Czarne końce skrzydeł z dużymi białymi lusterkami."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Średnia: większa od śmieszki, wyraźnie mniejsza od mewy srebrzystej; okrągła głowa i łagodny wyraz.",
+          "dziob": "Cienki, zielonożółty, bez czerwonej plamy; zimą często z ciemną przepaską.",
+          "nogi": "Zielonożółte.",
+          "zachowanie": "Pospolita w Polsce, zwłaszcza zimą na polach, w portach i miastach; gniazduje nad Bałtykiem i na jeziorach północy kraju. Do Andaluzji dociera rzadko.",
+          "upierzenie": "Płaszcz ciemniejszy szary niż u mewy srebrzystej, oko ciemne; zimą głowa nakrapiana brązowawo.",
+          "lot": "Czarne końce skrzydeł z dużymi białymi lusterkami i szeroki biały tylny brzeg skrzydła.",
+          "glos": "Wysokie, piskliwe „kjie”, cieńsze niż u mewy srebrzystej."
+        },
+        "mylona_z": ["mewa-srebrzysta", "mewa-trojpalczasta"],
+        "dlugosc_cm": [40, 46],
+        "rozpietosc_cm": [100, 120],
+        "regiony": ["polska"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
+    },
+    {
+      "id": "mewa-trojpalczasta",
+      "pl": "mewa trójpalczasta",
+      "lat": "Rissa tridactyla",
+      "en": "Black-legged Kittiwake",
+      "es": "gaviota tridáctila",
+      "grupa": "mewy-i-rybitwy",
+      "cechy": [
+        "Morska mewa z czarnymi nogami i czarnymi końcami skrzydeł bez białych lusterek.",
+        "Na lądzie widywana rzadko, zwykle po sztormach."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Wielkości mewy siwej, smukła, krótkonoga, z łagodną głową.",
+          "dziob": "Bladożółty, bez czerwonej plamy.",
+          "nogi": "Krótkie, czarne; wśród dorosłych mew Europy to wyjątek.",
+          "zachowanie": "Mewa morza: gniazduje na klifach, poza lęgami żyje na otwartym oceanie. Na polskim wybrzeżu bywa jesienią i zimą, zwykle po sztormach; przy Cieśninie zimą nad morzem.",
+          "upierzenie": "Płaszcz średnio szary, głowa biała, zimą z ciemną plamą za okiem; oko ciemne.",
+          "lot": "Końce skrzydeł czarne, jakby zanurzone w atramencie, bez białych lusterek; zewnętrzna część skrzydła jaśniejsza od wewnętrznej. Młoda ma czarny zygzak „W” na skrzydłach i czarną półobrożę na karku.",
+          "glos": "Na koloniach nosowe „kitti-wejk”, od którego ma angielską nazwę; poza koloniami zwykle milczy."
+        },
+        "mylona_z": ["mewa-siwa"],
+        "dlugosc_cm": [37, 42],
+        "rozpietosc_cm": [93, 105],
+        "regiony": ["polska", "gibraltar"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
+    },
+    {
+      "id": "mewa-srebrzysta",
+      "pl": "mewa srebrzysta",
+      "lat": "Larus argentatus",
+      "en": "European Herring Gull",
+      "es": "gaviota argéntea",
+      "grupa": "mewy-i-rybitwy",
+      "cechy": [
+        "Duża mewa z jasnoszarym płaszczem, jasnym okiem i różowymi nogami.",
+        "Najpospolitsza duża mewa polskiego wybrzeża."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Duża mewa, krępa, z kanciastą głową i mocnym dziobem.",
+          "dziob": "Żółty z czerwoną plamą na żuchwie.",
+          "nogi": "Różowe: to najprostsza różnica od mewy romańskiej i mewy białogłowej.",
+          "zachowanie": "Pospolita nad Bałtykiem przez cały rok, w portach, na plażach i wysypiskach. W Andaluzji tylko nieliczna zimą.",
+          "upierzenie": "Płaszcz jasnoszary, oko jasnożółte; zimą głowa z brązowawymi kreskami.",
+          "lot": "Czarne końce skrzydeł z białymi lusterkami; mniej czerni niż u mewy romańskiej.",
+          "glos": "Głośny, „śmiejący się” krzyk „kjau-kjau-kjau”, tło dźwiękowe każdego portu."
+        },
+        "mylona_z": ["mewa-romanska", "mewa-bialoglowa", "mewa-siwa"],
+        "dlugosc_cm": [54, 60],
+        "rozpietosc_cm": [123, 148],
+        "regiony": ["polska"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
+    },
+    {
+      "id": "mewa-romanska",
+      "pl": "mewa romańska",
+      "lat": "Larus michahellis",
+      "en": "Yellow-legged Gull",
+      "es": "gaviota patiamarilla",
+      "grupa": "mewy-i-rybitwy",
+      "cechy": [
+        "Duża mewa z żółtymi nogami i płaszczem ciemniejszym niż u mewy srebrzystej.",
+        "Najpospolitsza duża mewa Andaluzji i Cieśniny."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Wielkości mewy srebrzystej, z dłuższymi skrzydłami, kanciastą głową i masywnym dziobem.",
+          "dziob": "Żółty, mocny, z dużą czerwoną plamą.",
+          "nogi": "Żółte.",
+          "zachowanie": "Najpospolitsza duża mewa Andaluzji i Cieśniny, gniazduje także na dachach miast. W Polsce coraz częstsza, zwłaszcza latem i jesienią.",
+          "upierzenie": "Płaszcz ciemniejszy niż u mewy srebrzystej; głowa zimą biała albo z delikatnymi kreskami tylko wokół oka i na karku; czerwona obrączka wokół jasnego oka.",
+          "lot": "Więcej czerni na końcach skrzydeł niż u mewy srebrzystej i mniejsze białe lusterka.",
+          "glos": "Niższe i bardziej nosowe niż u mewy srebrzystej."
+        },
+        "mylona_z": ["mewa-srebrzysta", "mewa-bialoglowa", "mewa-srodziemnomorska"],
+        "dlugosc_cm": [52, 58],
+        "rozpietosc_cm": [120, 140],
+        "regiony": ["polska", "gibraltar", "poludnie-hiszpanii"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
+    },
+    {
+      "id": "mewa-bialoglowa",
+      "pl": "mewa białogłowa",
+      "lat": "Larus cachinnans",
+      "en": "Caspian Gull",
+      "es": "gaviota del Caspio",
+      "grupa": "mewy-i-rybitwy",
+      "cechy": [
+        "Smukła, długonoga duża mewa z małą, śnieżnobiałą głową i małym ciemnym okiem.",
+        "Gniazduje w Polsce, głównie w głębi kraju."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Duża, smukła mewa o długich nogach, długiej szyi i małej, gruszkowatej głowie; często stoi wyprostowana.",
+          "dziob": "Długi i jak na dużą mewę cienki, o równoległych brzegach, z niewielką czerwoną plamą.",
+          "nogi": "Długie, bladożółte do szaroróżowych.",
+          "zachowanie": "Gniazduje w Polsce, m.in. na wyspach Wisły i zbiornikach w głębi kraju, często w koloniach mieszanych z innymi mewami; zimą na wysypiskach i zbiornikach.",
+          "upierzenie": "Głowa śnieżnobiała także zimą; małe, ciemne oko w białej głowie daje łagodny wyraz. Płaszcz nieco ciemniejszy niż u mewy srebrzystej.",
+          "lot": "Długie skrzydła; na końcu najdłuższej lotki duży biały „język” i białe lusterko.",
+          "glos": "Śmiech niższy i bardziej ochrypły niż u mewy srebrzystej; przy nawoływaniu często unosi skrzydła."
+        },
+        "mylona_z": ["mewa-srebrzysta", "mewa-romanska"],
+        "dlugosc_cm": [55, 60],
+        "rozpietosc_cm": [137, 147],
+        "regiony": ["polska"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
+    },
+    {
+      "id": "mewa-zoltonoga",
+      "pl": "mewa żółtonoga",
+      "lat": "Larus fuscus",
+      "en": "Lesser Black-backed Gull",
+      "es": "gaviota sombría",
+      "grupa": "mewy-i-rybitwy",
+      "cechy": [
+        "Duża mewa z ciemnym grzbietem i żółtymi nogami, smuklejsza od mewy srebrzystej.",
+        "Zimą pospolita w Andaluzji, także w głębi lądu."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Nieco mniejsza i smuklejsza od mewy srebrzystej, z długimi skrzydłami wystającymi daleko za ogon.",
+          "dziob": "Żółty z czerwoną plamą.",
+          "nogi": "Żółte.",
+          "zachowanie": "Pospolita zimą w Andaluzji, także w głębi lądu na wysypiskach i polach. W Polsce przelotna, głównie nad Bałtykiem; podgatunek bałtycki z prawie czarnym grzbietem jest dziś nieliczny.",
+          "upierzenie": "Płaszcz od ciemnoszarego (ptaki z zachodu Europy) do prawie czarnego (bałtyckie); oko jasne.",
+          "lot": "Ciemne skrzydła, z czarnymi końcami prawie bez kontrastu; wąski biały tylny brzeg skrzydła.",
+          "glos": "Niższy i bardziej nosowy śmiech niż u mewy srebrzystej."
+        },
+        "mylona_z": ["mewa-siodlata", "mewa-romanska"],
+        "dlugosc_cm": [48, 56],
+        "rozpietosc_cm": [117, 134],
+        "regiony": ["polska", "gibraltar", "poludnie-hiszpanii"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
+    },
+    {
+      "id": "mewa-siodlata",
+      "pl": "mewa siodłata",
+      "lat": "Larus marinus",
+      "en": "Great Black-backed Gull",
+      "es": "gavión atlántico",
+      "grupa": "mewy-i-rybitwy",
+      "cechy": [
+        "Największa mewa: czarny grzbiet, różowe nogi, ogromny dziób.",
+        "Na polskim wybrzeżu głównie zimą."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Największa mewa świata, wyraźnie większa i masywniejsza od mewy srebrzystej; ciężki dziób i głowa.",
+          "dziob": "Bardzo masywny, żółty z czerwoną plamą.",
+          "nogi": "Bladoróżowe, nigdy żółte.",
+          "zachowanie": "Na polskim wybrzeżu nieliczna, głównie zimą; przegania inne mewy i poluje także na ptaki. W Andaluzji rzadka.",
+          "upierzenie": "Płaszcz czarny albo prawie czarny; głowa zimą prawie biała.",
+          "lot": "Czarne skrzydła z dużym białym końcem najdłuższej lotki i szerokim białym tylnym brzegiem; powolne, ciężkie uderzenia skrzydeł.",
+          "glos": "Niski, gardłowy „ouk”."
+        },
+        "mylona_z": ["mewa-zoltonoga"],
+        "dlugosc_cm": [64, 78],
+        "rozpietosc_cm": [150, 165],
+        "regiony": ["polska"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
+    },
+    {
+      "id": "mewa-blada",
+      "pl": "mewa blada",
+      "lat": "Larus hyperboreus",
+      "en": "Glaucous Gull",
+      "es": "gavión hiperbóreo",
+      "grupa": "mewy-i-rybitwy",
+      "cechy": [
+        "Duża, bardzo jasna mewa bez czerni na końcach skrzydeł.",
+        "Arktyczny gość zimowy, w Polsce rzadki."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Duża jak mewa siodłata, ciężka, z masywnym dziobem; końce złożonych skrzydeł wystają za ogon niewiele.",
+          "dziob": "Długi i ciężki; u dorosłej żółty z czerwoną plamą, u młodej różowy z ostro odciętym czarnym końcem.",
+          "nogi": "Różowe.",
+          "zachowanie": "Arktyczna; w Polsce rzadki gość zimowy, zwykle pojedynczo na wybrzeżu, w portach i na wysypiskach.",
+          "upierzenie": "Bardzo jasna: płaszcz bladoszary, końce skrzydeł białe, bez czerni. Młode jednolicie płowokremowe.",
+          "lot": "Skrzydła bez czarnych końców; białe końce lotek prześwitują pod światło.",
+          "glos": "Podobny do mewy srebrzystej, nieco niższy i bardziej chrapliwy."
+        },
+        "mylona_z": ["mewa-polarna", "mewa-srebrzysta"],
+        "dlugosc_cm": [63, 68],
+        "rozpietosc_cm": [150, 165],
+        "regiony": ["polska"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
+    },
+    {
+      "id": "mewa-polarna",
+      "pl": "mewa polarna",
+      "lat": "Larus glaucoides",
+      "en": "Iceland Gull",
+      "es": "gaviota groenlandesa",
+      "grupa": "mewy-i-rybitwy",
+      "cechy": [
+        "Jak mała, delikatna mewa blada: bardzo jasna, z okrągłą głową i krótkim dziobem.",
+        "W Polsce bardzo rzadka, zimą."
+      ],
+      "miejsca": [],
+      "rozpoznawanie": {
+        "klucz": {
+          "wielkosc": "Mniejsza i smuklejsza od mewy bladej, wielkości mewy srebrzystej lub mniejsza; okrągła głowa, złożone skrzydła wystają daleko za ogon.",
+          "dziob": "Krótki i dość delikatny; u młodej ciemny prawie na całej długości.",
+          "nogi": "Różowe.",
+          "zachowanie": "Gniazduje na Grenlandii i w arktycznej Kanadzie; w Polsce bardzo rzadki gość zimowy.",
+          "upierzenie": "Jak mewa blada: bardzo jasna, zwykle bez czerni na końcach skrzydeł; młode kremowobiałe.",
+          "lot": "Długie skrzydła z jasnymi końcami; wygląda lżej i zwinniej niż mewa blada.",
+          "glos": "Podobny do mewy srebrzystej, wyższy."
+        },
+        "mylona_z": ["mewa-blada"],
+        "dlugosc_cm": [52, 60],
+        "rozpietosc_cm": [125, 140],
+        "regiony": ["polska"]
+      },
+      "todo": "Wymiary z pamięci według przewodników; sprawdzić w Collinsie."
     },
     {
       "id": "zimorodek",

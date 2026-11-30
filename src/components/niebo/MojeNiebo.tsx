@@ -25,6 +25,12 @@ import { NazwaPtaka } from '../NazwaPtaka';
 const DATA = new Intl.DateTimeFormat('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' });
 const zDaty = (d: string) => DATA.format(new Date(`${d}T12:00:00`));
 
+/** A shelf for each group of birds of marshes taught as full species, with the module that teaches it. */
+const POLKI_MOKRADEL = [
+  { grupa: 'siewkowe', id: 'siewkowce', modul: 'Moduł B9', tytul: 'Siewkowce' },
+  { grupa: 'mewy-i-rybitwy', id: 'mewy', modul: 'Moduł B12', tytul: 'Mewy' },
+];
+
 /**
  * "Moje niebo": the constellations, my life list with each species' rings,
  * B9's waders on a shelf of their own, and the wall of patches. Constellations, gold stars and patches stay
@@ -94,8 +100,6 @@ export function MojeNiebo({
 
   const lifery = stan.lifery;
   const komplety = struktura.gatunki.filter((g) => komplet(stan.gatunki[g.id])).length;
-  const widzianeSiewkowce = struktura.siewkowce.filter((g) => stan.siewkowce[g.id].widzialam).length;
-  const kompletySiewkowcow = struktura.siewkowce.filter((g) => komplet(stan.siewkowce[g.id])).length;
   const naszywkiZdobyte = NASZYWKI.filter((n) => stan.naszywki[n.id].zdobyta || zdobyte[kluczNaszywki(n.id)]).length;
   // New patches are sewn on one after another, in the wall's order.
   const doPrzyszycia = NASZYWKI.filter((n) => nowe.has(kluczNaszywki(n.id))).map((n) => n.id);
@@ -143,33 +147,39 @@ export function MojeNiebo({
         </ul>
       </section>
 
-      {struktura.siewkowce.length > 0 && (
-        <section className="moje-niebo__sekcja" aria-labelledby="siewkowce">
-          <header className="sekcja sekcja--wiersz">
-            <div>
-              <p className="eyebrow">Moduł B9</p>
-              <h2 id="siewkowce" className="sekcja__tytul">
-                Siewkowce
-              </h2>
-            </div>
-            <dl className="moje-niebo__liczby">
+      {POLKI_MOKRADEL.map((polka) => {
+        const ptaki = struktura.siewkowce.filter((g) => g.grupa === polka.grupa);
+        if (!ptaki.length) return null;
+        const widziane = ptaki.filter((g) => stan.siewkowce[g.id].widzialam).length;
+        const kompletne = ptaki.filter((g) => komplet(stan.siewkowce[g.id])).length;
+        return (
+          <section key={polka.grupa} className="moje-niebo__sekcja" aria-labelledby={polka.id}>
+            <header className="sekcja sekcja--wiersz">
               <div>
-                <dt>{odmiana(widzianeSiewkowce, ['gatunek widziany', 'gatunki widziane', 'gatunków widzianych'])}</dt>
-                <dd>{widzianeSiewkowce}</dd>
+                <p className="eyebrow">{polka.modul}</p>
+                <h2 id={polka.id} className="sekcja__tytul">
+                  {polka.tytul}
+                </h2>
               </div>
-              <div>
-                <dt>{odmiana(kompletySiewkowcow, ['komplet obrączek', 'komplety obrączek', 'kompletów obrączek'])}</dt>
-                <dd>{kompletySiewkowcow}</dd>
-              </div>
-            </dl>
-          </header>
-          <ul className="lista-zyciowa lista-zyciowa--bez-rysunkow">
-            {struktura.siewkowce.map((g) => (
-              <PozycjaListy key={g.id} id={g.id} pl={g.pl} o={stan.siewkowce[g.id]} />
-            ))}
-          </ul>
-        </section>
-      )}
+              <dl className="moje-niebo__liczby">
+                <div>
+                  <dt>{odmiana(widziane, ['gatunek widziany', 'gatunki widziane', 'gatunków widzianych'])}</dt>
+                  <dd>{widziane}</dd>
+                </div>
+                <div>
+                  <dt>{odmiana(kompletne, ['komplet obrączek', 'komplety obrączek', 'kompletów obrączek'])}</dt>
+                  <dd>{kompletne}</dd>
+                </div>
+              </dl>
+            </header>
+            <ul className="lista-zyciowa lista-zyciowa--bez-rysunkow">
+              {ptaki.map((g) => (
+                <PozycjaListy key={g.id} id={g.id} pl={g.pl} o={stan.siewkowce[g.id]} />
+              ))}
+            </ul>
+          </section>
+        );
+      })}
 
       <section className="moje-niebo__sekcja" aria-labelledby="naszywki">
         <header className="sekcja sekcja--wiersz">

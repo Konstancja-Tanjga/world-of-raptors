@@ -2254,7 +2254,18 @@
       "oryginal": [2022, 1348],
       "fokus": [37, 19]
     },
-    "lot": null
+    "lot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Slender-billed_gull_%28Chroicocephalus_genei%29_in_flight_Sfax.jpg/960px-Slender-billed_gull_%28Chroicocephalus_genei%29_in_flight_Sfax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "autor": "Charles J. Sharp",
+      "licencja": "CC BY-SA 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Slender-billed_gull_(Chroicocephalus_genei)_in_flight_Sfax.jpg",
+      "plik": "File:Slender-billed gull (Chroicocephalus genei) in flight Sfax.jpg",
+      "oryginal": [4667, 3111],
+      "fokus": [55, 40]
+    }
   },
   "mewa-srodziemnomorska": {
     "siedzacy": {
@@ -2269,7 +2280,18 @@
       "oryginal": [2048, 1361],
       "fokus": [59, 26]
     },
-    "lot": null
+    "lot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ichthyaetus_audouinii_20091001.jpg/960px-Ichthyaetus_audouinii_20091001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "autor": "Adam Kumiszcza",
+      "licencja": "CC BY-SA 3.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Ichthyaetus_audouinii_20091001.jpg",
+      "plik": "File:Ichthyaetus audouinii 20091001.jpg",
+      "oryginal": [1024, 683],
+      "fokus": [55, 45]
+    }
   },
   "rybitwa-czubata": {
     "siedzacy": {
@@ -3678,5 +3700,305 @@
       "fokus": [40, 27]
     },
     "lot": null
+  },
+  "smieszka": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Chroicocephalus_ridibundus_2022_03_18.jpg/960px-Chroicocephalus_ridibundus_2022_03_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "autor": "Alexis Lours",
+      "licencja": "CC BY 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Chroicocephalus_ridibundus_2022_03_18.jpg",
+      "plik": "File:Chroicocephalus ridibundus 2022 03 18.jpg",
+      "oryginal": [4839, 3226],
+      "fokus": [68, 38]
+    },
+    "lot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Black-Headed_Gull_Chroicocephalus_Ridibundus_Brackley_2025_01.jpg/960px-Black-Headed_Gull_Chroicocephalus_Ridibundus_Brackley_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "autor": "Julian Herzog (Website)",
+      "licencja": "CC BY 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Black-Headed_Gull_Chroicocephalus_Ridibundus_Brackley_2025_01.jpg",
+      "plik": "File:Black-Headed Gull Chroicocephalus Ridibundus Brackley 2025 01.jpg",
+      "oryginal": [4096, 3072],
+      "fokus": [52, 45]
+    }
+  },
+  "mewa-czarnoglowa": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Mediterranean_gull_2025_06_14.jpg/960px-Mediterranean_gull_2025_06_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "autor": "Alexis Lours",
+      "licencja": "CC BY 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Mediterranean_gull_2025_06_14.jpg",
+      "plik": "File:Mediterranean gull 2025 06 14.jpg",
+      "oryginal": [6383, 4255],
+      "fokus": [40, 30]
+    },
+    "lot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Mediterranean_gull_%28Ichthyaetus_melanocephalus%29_non_breeding_in_flight_Vadu.jpg/960px-Mediterranean_gull_%28Ichthyaetus_melanocephalus%29_non_breeding_in_flight_Vadu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "autor": "Charles J. Sharp",
+      "licencja": "CC BY-SA 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Mediterranean_gull_(Ichthyaetus_melanocephalus)_non_breeding_in_flight_Vadu.jpg",
+      "plik": "File:Mediterranean gull (Ichthyaetus melanocephalus) non breeding in flight Vadu.jpg",
+      "oryginal": [2157, 1438],
+      "fokus": [40, 45]
+    }
+  },
+  "mewa-mala": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Dv%C3%A4rgm%C3%A5s_Little_Gull_%2831849049291%29.jpg/960px-Dv%C3%A4rgm%C3%A5s_Little_Gull_%2831849049291%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 533,
+      "autor": "Åsa Berndtsson",
+      "licencja": "CC BY 2.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Dv%C3%A4rgm%C3%A5s_Little_Gull_(31849049291).jpg",
+      "plik": "File:Dvärgmås Little Gull (31849049291).jpg",
+      "oryginal": [1200, 666],
+      "fokus": [47, 42]
+    },
+    "lot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Hydrocoloeus_minutus_Russia_28.jpg/960px-Hydrocoloeus_minutus_Russia_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1280,
+      "autor": "Ekaterina Chernetsova (Papchinskaya) from Saint-Petersburg, Russia",
+      "licencja": "CC BY 2.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Hydrocoloeus_minutus_Russia_28.jpg",
+      "plik": "File:Hydrocoloeus minutus Russia 28.jpg",
+      "oryginal": [1109, 1479],
+      "fokus": [50, 50]
+    }
+  },
+  "mewa-siwa": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Common_gull_%28Larus_canus%29_adult_breeding_Oppdal.jpg/960px-Common_gull_%28Larus_canus%29_adult_breeding_Oppdal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "autor": "Charles J. Sharp",
+      "licencja": "CC BY-SA 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Common_gull_(Larus_canus)_adult_breeding_Oppdal.jpg",
+      "plik": "File:Common gull (Larus canus) adult breeding Oppdal.jpg",
+      "oryginal": [3790, 2526],
+      "fokus": [56, 38]
+    },
+    "lot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Common_gull_%28Larus_canus%29_adult_breeding_in_flight_Oppdal.jpg/960px-Common_gull_%28Larus_canus%29_adult_breeding_in_flight_Oppdal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "autor": "Charles J. Sharp",
+      "licencja": "CC BY-SA 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Common_gull_(Larus_canus)_adult_breeding_in_flight_Oppdal.jpg",
+      "plik": "File:Common gull (Larus canus) adult breeding in flight Oppdal.jpg",
+      "oryginal": [4867, 3245],
+      "fokus": [55, 45]
+    }
+  },
+  "mewa-trojpalczasta": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kittiwake_at_Bempton_Cliffs_-_geograph.org.uk_-_4460813.jpg/960px-Kittiwake_at_Bempton_Cliffs_-_geograph.org.uk_-_4460813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 719,
+      "autor": "Martin Dawes",
+      "licencja": "CC BY-SA 2.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Kittiwake_at_Bempton_Cliffs_-_geograph.org.uk_-_4460813.jpg",
+      "plik": "File:Kittiwake at Bempton Cliffs - geograph.org.uk - 4460813.jpg",
+      "oryginal": [2669, 2000],
+      "fokus": [24, 28]
+    },
+    "lot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Kittiwake_%28Rissa_tridactyla%29_in_flight.jpg/960px-Kittiwake_%28Rissa_tridactyla%29_in_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "autor": "Charles J. Sharp",
+      "licencja": "CC BY-SA 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Kittiwake_(Rissa_tridactyla)_in_flight.jpg",
+      "plik": "File:Kittiwake (Rissa tridactyla) in flight.jpg",
+      "oryginal": [3197, 2132],
+      "fokus": [55, 45]
+    }
+  },
+  "mewa-srebrzysta": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Larus_argentatus_%28adult%29.jpg/960px-Larus_argentatus_%28adult%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 719,
+      "autor": "Hans Hillewaert",
+      "licencja": "CC BY-SA 3.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Larus_argentatus_(adult).jpg",
+      "plik": "File:Larus argentatus (adult).jpg",
+      "oryginal": [3255, 2439],
+      "fokus": [44, 24]
+    },
+    "lot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/European_herring_gull%2C_Seacombe_%28geograph_4555061%29.jpg/960px-European_herring_gull%2C_Seacombe_%28geograph_4555061%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "autor": "El Pollock",
+      "licencja": "CC BY-SA 2.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:European_herring_gull,_Seacombe_(geograph_4555061).jpg",
+      "plik": "File:European herring gull, Seacombe (geograph 4555061).jpg",
+      "oryginal": [1024, 683],
+      "fokus": [55, 45]
+    }
+  },
+  "mewa-romanska": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Larus_michahellis_adult_in_water%2C_S%C3%A8te.jpg/960px-Larus_michahellis_adult_in_water%2C_S%C3%A8te.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 600,
+      "autor": "Christian Ferrer",
+      "licencja": "CC BY 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Larus_michahellis_adult_in_water,_S%C3%A8te.jpg",
+      "plik": "File:Larus michahellis adult in water, Sète.jpg",
+      "oryginal": [2557, 1598],
+      "fokus": [62, 40]
+    },
+    "lot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Larus_michahellis%2C_Airbus_A380.jpg/960px-Larus_michahellis%2C_Airbus_A380.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 444,
+      "autor": "Jörg Hempel",
+      "licencja": "Public domain",
+      "licencjaUrl": "",
+      "strona": "https://commons.wikimedia.org/wiki/File:Larus_michahellis,_Airbus_A380.jpg",
+      "plik": "File:Larus michahellis, Airbus A380.jpg",
+      "oryginal": [2987, 1381],
+      "fokus": [30, 55]
+    }
+  },
+  "mewa-bialoglowa": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Caspian_gull_%28Larus_cachinnans%29_summer_Danube_delta.jpg/960px-Caspian_gull_%28Larus_cachinnans%29_summer_Danube_delta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 960,
+      "autor": "Charles J. Sharp",
+      "licencja": "CC BY-SA 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Caspian_gull_(Larus_cachinnans)_summer_Danube_delta.jpg",
+      "plik": "File:Caspian gull (Larus cachinnans) summer Danube delta.jpg",
+      "oryginal": [2444, 2444],
+      "fokus": [64, 30]
+    },
+    "lot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Caspian_gull_flying.jpg/960px-Caspian_gull_flying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 692,
+      "autor": "Alexis Lours",
+      "licencja": "CC BY 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Caspian_gull_flying.jpg",
+      "plik": "File:Caspian gull flying.jpg",
+      "oryginal": [5134, 3700],
+      "fokus": [45, 45]
+    }
+  },
+  "mewa-zoltonoga": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Larus_fuscus_w.jpg/960px-Larus_fuscus_w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "autor": "Júlio Reis (Tintazul)",
+      "licencja": "CC BY-SA 2.5",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "strona": "https://commons.wikimedia.org/wiki/File:Larus_fuscus_w.jpg",
+      "plik": "File:Larus fuscus w.jpg",
+      "oryginal": [1024, 768],
+      "fokus": [30, 12]
+    },
+    "lot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Larus_fuscus_-_adult_in_flight_-_Stockholm.jpg/960px-Larus_fuscus_-_adult_in_flight_-_Stockholm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "autor": "Henriok, Fredrik Dolk",
+      "licencja": "Public domain",
+      "licencjaUrl": "",
+      "strona": "https://commons.wikimedia.org/wiki/File:Larus_fuscus_-_adult_in_flight_-_Stockholm.jpg",
+      "plik": "File:Larus fuscus - adult in flight - Stockholm.jpg",
+      "oryginal": [1024, 768],
+      "fokus": [55, 45]
+    }
+  },
+  "mewa-siodlata": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Larus_marinus_-_2.jpg/960px-Larus_marinus_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "autor": "Emőke Dénes",
+      "licencja": "CC BY-SA 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Larus_marinus_-_2.jpg",
+      "plik": "File:Larus marinus - 2.jpg",
+      "oryginal": [3628, 2419],
+      "fokus": [40, 4]
+    },
+    "lot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Great_black-backed_gull_%28Larus_marinus%29_in_flight_Moher.jpg/960px-Great_black-backed_gull_%28Larus_marinus%29_in_flight_Moher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "autor": "Charles J. Sharp",
+      "licencja": "CC BY-SA 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Great_black-backed_gull_(Larus_marinus)_in_flight_Moher.jpg",
+      "plik": "File:Great black-backed gull (Larus marinus) in flight Moher.jpg",
+      "oryginal": [2735, 1824],
+      "fokus": [55, 50]
+    }
+  },
+  "mewa-blada": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Larus_hyperboreus-USFWS.jpg/960px-Larus_hyperboreus-USFWS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 662,
+      "autor": "Sowls, Art",
+      "licencja": "Public domain",
+      "licencjaUrl": "",
+      "strona": "https://commons.wikimedia.org/wiki/File:Larus_hyperboreus-USFWS.jpg",
+      "plik": "File:Larus hyperboreus-USFWS.jpg",
+      "oryginal": [3828, 2641],
+      "fokus": [55, 20]
+    },
+    "lot": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Juvenile_Glaucous_Gull_%28Larus_hyperboreus%29%2C_Skaw_-_geograph.org.uk_-_5247878.jpg/960px-Juvenile_Glaucous_Gull_%28Larus_hyperboreus%29%2C_Skaw_-_geograph.org.uk_-_5247878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 641,
+      "autor": "Mike Pennington",
+      "licencja": "CC BY-SA 2.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Juvenile_Glaucous_Gull_(Larus_hyperboreus),_Skaw_-_geograph.org.uk_-_5247878.jpg",
+      "plik": "File:Juvenile Glaucous Gull (Larus hyperboreus), Skaw - geograph.org.uk - 5247878.jpg",
+      "oryginal": [1024, 684],
+      "fokus": [45, 40]
+    }
+  },
+  "mewa-polarna": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Iceland_gull_immature_%2882200%29.jpg/960px-Iceland_gull_immature_%2882200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 675,
+      "autor": "Rhododendrites",
+      "licencja": "CC BY-SA 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Iceland_gull_immature_(82200).jpg",
+      "plik": "File:Iceland gull immature (82200).jpg",
+      "oryginal": [5132, 3609],
+      "fokus": [46, 26]
+    }
   }
 }
