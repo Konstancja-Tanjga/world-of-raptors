@@ -841,5 +841,157 @@
       "khz": 8,
       "zrodlo": "/nagrania/limosa-lapponica-xc1107762.mp3"
     }
+  },
+  "mewa-czarnoglowa/glos": {
+    "gatunek": "mewa-czarnoglowa",
+    "opis": "Zawołania w locie, Zatoka Sommy (Francja), marzec 2026",
+    "src": "/nagrania/ichthyaetus-melanocephalus-xc1091846.mp3",
+    "autor": "Noé Ferrari",
+    "licencja": "CC BY 4.0",
+    "licencjaUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "strona": "https://xeno-canto.org/1091846",
+    "xc": 1091846,
+    "ocena": "A",
+    "sekundy": 52,
+    "zatwierdzone": false,
+    "sonogram": {
+      "khz": 4,
+      "zrodlo": "/nagrania/ichthyaetus-melanocephalus-xc1091846.mp3"
+    }
+  },
+  "mewa-siwa/glos": {
+    "gatunek": "mewa-siwa",
+    "opis": "Zawołania w locie, Olandia (Szwecja), kwiecień 2024",
+    "src": "/nagrania/larus-canus-xc898207.mp3",
+    "autor": "Jochem Verweij",
+    "licencja": "CC BY-SA 4.0",
+    "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "strona": "https://xeno-canto.org/898207",
+    "xc": 898207,
+    "ocena": "A",
+    "sekundy": 17,
+    "zatwierdzone": false,
+    "sonogram": {
+      "khz": 4,
+      "zrodlo": "/nagrania/larus-canus-xc898207.mp3"
+    }
+  },
+  "mewa-trojpalczasta/glos": {
+    "gatunek": "mewa-trojpalczasta",
+    "opis": "Kolonia na klifie: głosy par, Fréhel (Bretania), maj 2026",
+    "src": "/nagrania/rissa-tridactyla-xc1143440.mp3",
+    "autor": "Sonothèque ADVL",
+    "licencja": "CC0",
+    "licencjaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "strona": "https://xeno-canto.org/1143440",
+    "xc": 1143440,
+    "ocena": "B",
+    "sekundy": 26,
+    "zatwierdzone": false,
+    "sonogram": {
+      "khz": 4,
+      "zrodlo": "/nagrania/rissa-tridactyla-xc1143440.mp3"
+    }
+  },
+  "mewa-srebrzysta/glos": {
+    "gatunek": "mewa-srebrzysta",
+    "opis": "Długi głos i zawołania, Brest (Bretania), luty 2025",
+    "src": "/nagrania/larus-argentatus-xc976583.mp3",
+    "autor": "Tanguy Loïs",
+    "licencja": "CC BY-SA 4.0",
+    "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "strona": "https://xeno-canto.org/976583",
+    "xc": 976583,
+    "ocena": "A",
+    "sekundy": 144,
+    "zatwierdzone": false,
+    "sonogram": {
+      "khz": 4,
+      "zrodlo": "/nagrania/larus-argentatus-xc976583.mp3"
+    }
+  },
+  "mewa-romanska/glos": {
+    "gatunek": "mewa-romanska",
+    "opis": "Zawołania dorosłego ptaka, Livorno (Toskania), luty 2021",
+    "src": "/nagrania/larus-michahellis-xc624044.mp3",
+    "autor": "Giovanni Francesco Tartarelli",
+    "licencja": "CC BY 4.0",
+    "licencjaUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "strona": "https://xeno-canto.org/624044",
+    "xc": 624044,
+    "ocena": "C",
+    "sekundy": 40,
+    "zatwierdzone": false,
+    "sonogram": {
+      "khz": 4,
+      "zrodlo": "/nagrania/larus-michahellis-xc624044.mp3"
+    }
+  },
+  "mewa-bialoglowa/glos": {
+    "gatunek": "mewa-bialoglowa",
+    "opis": "Zawołania młodego ptaka, Normandia, marzec 2023",
+    "src": "/nagrania/larus-cachinnans-xc815471.mp3",
+    "autor": "Sonothèque ADVL",
+    "licencja": "CC0",
+    "licencjaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "strona": "https://xeno-canto.org/815471",
+    "xc": 815471,
+    "ocena": "B",
+    "sekundy": 9,
+    "zatwierdzone": false,
+    "sonogram": {
+      "khz": 4,
+      "zrodlo": "/nagrania/larus-cachinnans-xc815471.mp3"
+    }
+  },
+  "mewa-zoltonoga/glos": {
+    "gatunek": "mewa-zoltonoga",
+    "opis": "Długi głos dorosłego ptaka, Mont-Saint-Michel, czerwiec 2022",
+    "src": "/nagrania/larus-fuscus-xc776691.mp3",
+    "autor": "Sonothèque ADVL",
+    "licencja": "CC0",
+    "licencjaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "strona": "https://xeno-canto.org/776691",
+    "xc": 776691,
+    "ocena": "B",
+    "sekundy": 12,
+    "zatwierdzone": false,
+    "sonogram": {
+      "khz": 4,
+      "zrodlo": "/nagrania/larus-fuscus-xc776691.mp3"
+    }
+  },
+  "mewa-siodlata/glos": {
+    "gatunek": "mewa-siodlata",
+    "opis": "Zawołania, Tombelaine (Normandia), marzec 2022",
+    "src": "/nagrania/larus-marinus-xc730806.mp3",
+    "autor": "Sonothèque ADVL",
+    "licencja": "CC0",
+    "licencjaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "strona": "https://xeno-canto.org/730806",
+    "xc": 730806,
+    "ocena": "A",
+    "sekundy": 55,
+    "zatwierdzone": false,
+    "sonogram": {
+      "khz": 4,
+      "zrodlo": "/nagrania/larus-marinus-xc730806.mp3"
+    }
+  },
+  "smieszka/glos": {
+    "gatunek": "smieszka",
+    "opis": "Zawołania, także agresywne, Arnhem (Holandia), marzec 2018",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Chroicocephalus_ridibundus_-_Black-headed_Gull_XC432995.mp3",
+    "autor": "Joost van Bruggen",
+    "licencja": "CC BY-SA 4.0",
+    "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "strona": "https://commons.wikimedia.org/wiki/File:Chroicocephalus_ridibundus_-_Black-headed_Gull_XC432995.mp3",
+    "xc": 432995,
+    "sekundy": 97,
+    "zatwierdzone": false,
+    "sonogram": {
+      "khz": 4,
+      "zrodlo": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Chroicocephalus_ridibundus_-_Black-headed_Gull_XC432995.mp3"
+    }
   }
 }

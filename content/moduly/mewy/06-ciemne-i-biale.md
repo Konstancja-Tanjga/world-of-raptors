@@ -15,9 +15,15 @@ Dwie duże mewy mają grzbiet ciemny jak łupek albo czarny, dwie inne nie mają
 
 Nieco mniejsza i smuklejsza od mewy srebrzystej, z długimi skrzydłami, które u stojącego ptaka wystają daleko za ogon. Ma **żółte nogi**, żółty dziób z czerwoną plamą i jasne oko. Odcień płaszcza zależy od pochodzenia: ptaki z zachodu Europy, które zimują masowo w Andaluzji, są ciemnoszare, a bałtyckie, gniazdujące m.in. w Szwecji i Finlandii, prawie czarne. Bałtycki podgatunek jest dziś nieliczny i wędruje inaczej niż zachodnie, przez wschodnią część Morza Śródziemnego do Afryki Wschodniej. W Polsce mewa żółtonoga jest głównie przelotna, nad Bałtykiem i na zbiornikach. Zimą w Andaluzji jest jedną z najpospolitszych mew, także w głębi lądu, na wysypiskach i polach.
 
+<glos data-id="mewa-zoltonoga/glos">
+</glos>
+
 ### Mewa siodłata — *Larus marinus* (ang. Great Black-backed Gull)
 
 Największa mewa świata, wyraźnie większa i cięższa od srebrzystej, z ogromnym dziobem i ciężką głową. Ma płaszcz czarny albo prawie czarny, ale **nogi bladoróżowe**, nigdy żółte. W locie widać szeroki biały tylny brzeg skrzydła i duży biały koniec najdłuższej lotki; uderzenia skrzydeł są powolne i ciężkie. Poluje także na ptaki i odbiera zdobycz innym mewom. Na polskim wybrzeżu jest nieliczna, głównie zimą; w Andaluzji rzadka.
+
+<glos data-id="mewa-siodlata/glos">
+</glos>
 
 ### Jak je rozdzielić
 

@@ -3807,16 +3807,16 @@
   },
   "mewa-trojpalczasta": {
     "siedzacy": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kittiwake_at_Bempton_Cliffs_-_geograph.org.uk_-_4460813.jpg/960px-Kittiwake_at_Bempton_Cliffs_-_geograph.org.uk_-_4460813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Rissa_tridactyla_%28Vard%C3%B8%2C_2012%29.jpg/960px-Rissa_tridactyla_%28Vard%C3%B8%2C_2012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "width": 960,
-      "height": 719,
-      "autor": "Martin Dawes",
-      "licencja": "CC BY-SA 2.0",
-      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "strona": "https://commons.wikimedia.org/wiki/File:Kittiwake_at_Bempton_Cliffs_-_geograph.org.uk_-_4460813.jpg",
-      "plik": "File:Kittiwake at Bempton Cliffs - geograph.org.uk - 4460813.jpg",
-      "oryginal": [2669, 2000],
-      "fokus": [24, 28]
+      "height": 640,
+      "autor": "Yathin S Krishnappa",
+      "licencja": "CC BY-SA 3.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Rissa_tridactyla_(Vard%C3%B8,_2012).jpg",
+      "plik": "File:Rissa tridactyla (Vardø, 2012).jpg",
+      "oryginal": [1941, 1294],
+      "fokus": [34, 30]
     },
     "lot": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Kittiwake_%28Rissa_tridactyla%29_in_flight.jpg/960px-Kittiwake_%28Rissa_tridactyla%29_in_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3989,16 +3989,16 @@
   },
   "mewa-polarna": {
     "siedzacy": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Iceland_gull_immature_%2882200%29.jpg/960px-Iceland_gull_immature_%2882200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Iceland_Gull_%28Larus_glaucoides%29%2C_Baltasound_-_geograph.org.uk_-_4355494.jpg/960px-Iceland_Gull_%28Larus_glaucoides%29%2C_Baltasound_-_geograph.org.uk_-_4355494.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "width": 960,
-      "height": 675,
-      "autor": "Rhododendrites",
-      "licencja": "CC BY-SA 4.0",
-      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "strona": "https://commons.wikimedia.org/wiki/File:Iceland_gull_immature_(82200).jpg",
-      "plik": "File:Iceland gull immature (82200).jpg",
-      "oryginal": [5132, 3609],
-      "fokus": [46, 26]
+      "height": 641,
+      "autor": "Mike Pennington",
+      "licencja": "CC BY-SA 2.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Iceland_Gull_(Larus_glaucoides),_Baltasound_-_geograph.org.uk_-_4355494.jpg",
+      "plik": "File:Iceland Gull (Larus glaucoides), Baltasound - geograph.org.uk - 4355494.jpg",
+      "oryginal": [1024, 684],
+      "fokus": [51, 26]
     }
   }
 }

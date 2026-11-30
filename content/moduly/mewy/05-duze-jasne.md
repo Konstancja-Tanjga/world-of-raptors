@@ -19,13 +19,22 @@ W Polsce spotkasz wszystkie trzy. Mewa srebrzysta dominuje na wybrzeżu, mewa bi
 
 Duża, krępa mewa z kanciastą głową, mocnym żółtym dziobem z czerwoną plamą i jasnym, żółtawym okiem. Najprostsza cecha: **różowe nogi**. Płaszcz jasnoszary, a końce skrzydeł czarne, z białymi lusterkami; czerni jest mniej niż u mewy romańskiej. Zimą głowa i kark są gęsto pokreskowane brązowo. Jej głośny, „śmiejący się” krzyk to tło dźwiękowe każdego portu nad Bałtykiem, gdzie jest pospolita przez cały rok. W Andaluzji tylko nieliczna zimą.
 
+<glos data-id="mewa-srebrzysta/glos">
+</glos>
+
 ### Mewa romańska — *Larus michahellis* (ang. Yellow-legged Gull)
 
 Wielkości srebrzystej, ale z dłuższymi skrzydłami, często bardziej kanciastą głową i masywnym dziobem z dużą czerwoną plamą. Ma **żółte nogi**, czerwoną obrączkę wokół jasnego oka i płaszcz wyraźnie ciemniejszy niż srebrzysta. Na końcach skrzydeł jest więcej czerni i mniejsze lusterka. Zimą głowa pozostaje prawie biała, z delikatnymi kreskami wokół oka i na karku. Pierzy się wcześniej niż srebrzysta: pod koniec lata wygląda już świeżo i czysto, kiedy srebrzyste są jeszcze wytarte i pstre. To najpospolitsza duża mewa Andaluzji i Cieśniny, gniazdująca także na dachach nadmorskich miast, m.in. Kadyksu i Algeciras.
 
+<glos data-id="mewa-romanska/glos">
+</glos>
+
 ### Mewa białogłowa — *Larus cachinnans* (ang. Caspian Gull)
 
 Duża, ale smukła mewa o wyjątkowej sylwetce: długie nogi, długa szyja i mała, gruszkowata głowa, często trzymana wysoko. Dziób jest długi i jak na dużą mewę cienki, o równoległych brzegach, z niewielką czerwoną plamą. Głowa śnieżnobiała także zimą, a w niej **małe, ciemne oko**, które daje jej łagodny wyraz. Nogi bladożółte do szaroróżowych, więc kolor nóg sam niczego nie rozstrzyga. Na końcu najdłuższej lotki ma duży biały „język” wchodzący w czerń. Nawołując, często unosi skrzydła wysoko nad grzbiet, w „pozie albatrosa”. W Polsce gniazduje, m.in. na wyspach Wisły i zbiornikach w głębi kraju, często w koloniach mieszanych z innymi dużymi mewami.
+
+<glos data-id="mewa-bialoglowa/glos">
+</glos>
 
 ### Jak je rozdzielić
 

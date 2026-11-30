@@ -23,9 +23,15 @@ Przy średnich mewach pierwszą wskazówką jest wyraz „twarzy”. Duże mewy 
 
 Średnia mewa: większa od śmieszki, wyraźnie mniejsza od mewy srebrzystej. Ma okrągłą głowę, ciemne oko, cienki, zielonożółty dziób bez czerwonej plamy (zimą często z ciemną przepaską) i zielonożółte nogi. Płaszcz jest średnio szary, wyraźnie ciemniejszy niż u mewy srebrzystej. Na złożonym skrzydle widać biały tylny brzeg, a w locie czarne końce skrzydeł z dużymi białymi lusterkami. Zimą głowa jest nakrapiana brązowawo. W Polsce pospolita, zwłaszcza zimą, na polach, w portach, na rzekach i w miastach. Gniazduje nad Bałtykiem i na jeziorach północy kraju, także na dachach. Do Andaluzji dociera rzadko.
 
+<glos data-id="mewa-siwa/glos">
+</glos>
+
 ### Mewa trójpalczasta — *Rissa tridactyla* (ang. Black-legged Kittiwake)
 
 Mewa otwartego morza, wielkości mewy siwej, smukła, z krótkimi czarnymi nogami, bladożółtym dziobem bez plamy i ciemnym okiem. Końce skrzydeł ma czarne, jakby zanurzone w atramencie, bez białych lusterek, a zewnętrzna część skrzydła jest jaśniejsza od wewnętrznej. Polska nazwa pochodzi od palców: tylny palec, który mają inne mewy, jest u niej szczątkowy. Gniazduje koloniami na klifach północnego Atlantyku, poza lęgami żyje na morzu. Na polskim wybrzeżu bywa jesienią i zimą, zwykle po sztormach, przy Cieśninie zimą nad morzem. Młoda ma na wierzchu skrzydeł czarny zygzak „W” i czarną półobrożę na karku.
+
+<glos data-id="mewa-trojpalczasta/glos">
+</glos>
 
 ### Mewa śródziemnomorska — *Ichthyaetus audouinii* (ang. Audouin's Gull)
 

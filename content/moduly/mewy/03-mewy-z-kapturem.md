@@ -30,9 +30,15 @@ Wszystkie cztery są małe, mają czerwone albo ciemne nogi i często stoją raz
 
 Najpospolitsza mewa w głębi lądu: na polach za pługiem, nad stawami, w parkach i w miastach, a jej kolonie na wyspach jezior i stawów liczą setki par. Latem ma kaptur czekoladowobrązowy, nie czarny, który kończy się za okiem, z cienką białą obwódką oka. Zimą głowa jest biała, z ciemną plamką za okiem. Nogi i dziób ciemnoczerwone. Jej znakiem w każdej porze roku jest biały klin na przedniej krawędzi skrzydła, od nadgarstka po koniec, z czarnym brzegiem na końcach lotek. Jej angielska nazwa, Black-headed Gull, znaczy „mewa czarnogłowa”, ale czarnego kaptura śmieszka nie ma: ten ma gatunek, który po polsku tak się nazywa.
 
+<glos data-id="smieszka/glos">
+</glos>
+
 ### Mewa czarnogłowa — *Ichthyaetus melanocephalus* (ang. Mediterranean Gull)
 
 Trochę większa i krępsza od śmieszki, z grubszym, tępym, szkarłatnym dziobem i dłuższymi nogami. Latem ma kaptur naprawdę czarny, schodzący na kark, i wyraźne białe „powieki” nad i pod okiem. Zimą zostaje jej ciemna „maska” za okiem, jak ślad po okularach. Dorosła ma skrzydła całe białe, bez czerni na końcach, i w stadzie śmieszek wygląda jak biała, jaśniejsza mewa. W Polsce gniazduje nielicznie, w koloniach śmieszek. Zimą jest liczna na wybrzeżach Hiszpanii, także w Zatoce Kadyksu, gdzie w portach i na plażach bywają jej stada.
+
+<glos data-id="mewa-czarnoglowa/glos">
+</glos>
 
 ### Mewa mała — *Hydrocoloeus minutus* (ang. Little Gull)
 

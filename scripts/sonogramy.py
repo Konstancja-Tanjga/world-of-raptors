@@ -29,8 +29,9 @@ SEKUNDY = 12
 NISKIE = {'puchacz', 'puszczyk-uralski', 'puszczyk-mszarny', 'uszatka-blotna'}
 NISKIE_NAGRANIA = {'uszatka/samiec'}
 # Waders taught as full species (B9): their calls run from about 2 to 7 kHz.
+# Gulls (B12) call lower, so they keep the default 4 kHz.
 with open('content/ptaki-mokradel.json', encoding='utf-8') as fh:
-    WYSOKIE = {p['id'] for p in json.load(fh)['ptaki'] if p.get('rozpoznawanie')}
+    WYSOKIE = {p['id'] for p in json.load(fh)['ptaki'] if p.get('rozpoznawanie') and p['grupa'] == 'siewkowe'}
 
 def pobierz(url):
     """GET with polite retries: Wikimedia answers 429 when asked too often."""
