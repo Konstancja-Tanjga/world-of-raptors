@@ -113,10 +113,19 @@ for (const g of gatunki) {
   }
 }
 
-/** Birds of marshes taught as full species (B9's waders): flashcards, look-alikes, rings. */
-export const siewkowce = ptakiMokradel.filter((p): p is PtakMokradel & { rozpoznawanie: RozpoznawanieMokradel } => Boolean(p.rozpoznawanie));
-for (const p of siewkowce) {
-  if (p.grupa !== 'siewkowe') throw new Error(`ptaki-mokradel.json: ${p.id}: rozpoznawanie mają na razie tylko siewkowe, a to „${p.grupa}”`);
+/**
+ * The module that teaches each group of birds of marshes as full species:
+ * B9 the waders, B12 the gulls. A bird of another group cannot have
+ * `rozpoznawanie` (no module would teach it).
+ */
+export const MODUL_GRUPY: Partial<Record<PtakMokradel['grupa'], string>> = { siewkowe: 'siewkowce', 'mewy-i-rybitwy': 'mewy' };
+
+/** Birds of marshes taught as full species (B9's waders, B12's gulls): flashcards, look-alikes, rings. */
+export const pelneMokradla = ptakiMokradel.filter((p): p is PtakMokradel & { rozpoznawanie: RozpoznawanieMokradel } => Boolean(p.rozpoznawanie));
+/** B9's waders among them (the calendar and the default timed quiz are theirs). */
+export const siewkowce = pelneMokradla.filter((p) => p.grupa === 'siewkowe');
+for (const p of pelneMokradla) {
+  if (!MODUL_GRUPY[p.grupa]) throw new Error(`ptaki-mokradel.json: ${p.id}: rozpoznawanie mają tylko grupy ${Object.keys(MODUL_GRUPY).join(', ')}, a to „${p.grupa}”`);
   const klucze = Object.keys(p.rozpoznawanie.klucz ?? {});
   const dozwolone: readonly string[] = KLUCZE_SIEWKOWE;
   const zle = klucze.filter((k) => !dozwolone.includes(k));
@@ -407,13 +416,11 @@ export function modulyGatunku(g: Gatunek) {
   return gotoweModuly.filter((m) => slugi.has(m.slug));
 }
 
-/** B9, the waders: every wader taught as a full species links to it. */
-export const MODUL_SIEWKOWCOW = 'siewkowce';
-
-/** The modules a bird of marshes links to: its sites' field modules, the modules that name it, and B9 for a wader taught as a full species. */
+/** The modules a bird of marshes links to: its sites' field modules, the modules that name it, and the module that teaches its group (`MODUL_GRUPY`) when it is taught as a full species. */
 export function modulyPtakaMokradel(p: PtakMokradel) {
   const slugi = new Set([...p.miejsca.map((m) => MODUL_MIEJSCA[m]), ...(p.moduly ?? [])]);
-  if (p.rozpoznawanie) slugi.add(MODUL_SIEWKOWCOW);
+  const modulGrupy = MODUL_GRUPY[p.grupa];
+  if (p.rozpoznawanie && modulGrupy) slugi.add(modulGrupy);
   return gotoweModuly.filter((m) => slugi.has(m.slug));
 }
 
@@ -468,7 +475,7 @@ export function taliaFiszek(): Fiszka[] {
       return karty(g.id, g.aktywnosc === 'dzienny', ilustracja);
     }),
     // A wader is usually seen standing.
-    ...siewkowce.flatMap((p) => karty(p.id, false, zdjecia[p.id]?.siedzacy ?? zdjecia[p.id]?.lot ?? null)),
+    ...pelneMokradla.flatMap((p) => karty(p.id, false, zdjecia[p.id]?.siedzacy ?? zdjecia[p.id]?.lot ?? null)),
   ];
 }
 
@@ -487,7 +494,7 @@ export function gatunkiFiszek(): Record<string, GatunekFiszki> {
       });
       return [id, { id, pl, lat, en, es, grupa, cechy, regiony, kategoria: 'drapiezne' as const, ...sylwetkaGatunku(g), podobne }];
     }),
-    ...siewkowce.map((p) => {
+    ...pelneMokradla.map((p) => {
       const { id, lat, en, es, grupa, cechy } = p;
       const podobne = p.rozpoznawanie.mylona_z.flatMap((m) => {
         const x = znajdzPtakaMokradel(m);
@@ -543,7 +550,7 @@ export function ptakiDoMiarki(ptaki: string, miara: string) {
   if (!Object.hasOwn(POLE_MIARY, miara)) throw new Error(`<ptasia-miarka>: data-miara ma być „rozpietosc” albo „dlugosc”, jest „${miara}”`);
   const m = miara as Miara;
   const wynik = listaId(ptaki).map((id) => {
-    const s = siewkowce.find((x) => x.id === id);
+    const s = pelneMokradla.find((x) => x.id === id);
     const p = znajdzGatunek(id) ?? ptakiMiarki.find((x) => x.id === id) ?? (s && { pl: wielkaLitera(s.pl), ...s.rozpoznawanie });
     if (!p) throw new Error(`<ptasia-miarka>: „${id}” nie jest gatunkiem z atlasu, siewkowcem z B9 ani ptakiem z miarka.json`);
     return { id, pl: p.pl, zakres: p[POLE_MIARY[m]], drapieznik: gatunki.some((g) => g.id === id) };
@@ -601,17 +608,18 @@ export type MediaQuizu = (typeof MEDIA_QUIZU)[number];
  * unknown or repeated id, or fewer than four birds (the quiz offers four
  * names), stops the build.
  */
-export function gatunkiQuizuNaCzas(ids: string, media = 'zdjecia') {
+export function gatunkiQuizuNaCzas(ids: string, media = 'zdjecia', grupa = 'siewkowe') {
+  if (!MODUL_GRUPY[grupa as PtakMokradel['grupa']]) throw new Error(`<quiz-na-czas>: data-grupa „${grupa}” ma być jedną z: ${Object.keys(MODUL_GRUPY).join(', ')}`);
   if (!MEDIA_QUIZU.includes(media as MediaQuizu)) throw new Error(`<quiz-na-czas>: data-media „${media}” ma być jednym z: ${MEDIA_QUIZU.join(', ')}`);
   const m = media as MediaQuizu;
   const wszystkie = ids.trim() === 'wszystkie';
   const ma = (id: string) => (m === 'glos' ? NAGRANIA_FISZEK.has(id) : m === 'lot' ? Boolean(zdjecia[id]?.lot) : true);
-  const lista = wszystkie ? siewkowce.map((p) => p.id).filter(ma) : listaId(ids);
+  const lista = wszystkie ? pelneMokradla.filter((p) => p.grupa === grupa).map((p) => p.id).filter(ma) : listaId(ids);
   if (new Set(lista).size !== lista.length) throw new Error(`<quiz-na-czas>: gatunek powtarza się w „${ids}”`);
   if (lista.length < 4) throw new Error(`<quiz-na-czas>: potrzeba co najmniej czterech siewkowców, a jest ${lista.length}`);
   return lista.map((id) => {
-    const p = siewkowce.find((x) => x.id === id);
-    if (!p) throw new Error(`<quiz-na-czas>: „${id}” nie jest siewkowcem z „rozpoznawanie”`);
+    const p = pelneMokradla.find((x) => x.id === id);
+    if (!p) throw new Error(`<quiz-na-czas>: „${id}” nie jest ptakiem z „rozpoznawanie”`);
     if (!ma(id)) throw new Error(`<quiz-na-czas>: „${id}” nie ma ${m === 'glos' ? 'zatwierdzonego nagrania do fiszki' : 'zdjęcia w locie'}`);
     // A hand-picked list keeps every look-alike, or the hard pairs the quiz is for would turn easy.
     const brakujace = wszystkie ? [] : p.rozpoznawanie.mylona_z.filter((x) => !lista.includes(x));
@@ -1006,9 +1014,10 @@ const STRUKTURA_NIEBA = ((): StrukturaNieba => {
       glos: NAGRANIA_FISZEK.has(g.id),
       lekcje: lekcjeZPlansza.get(g.id) ?? lekcjeZNazwa.get(g.id) ?? [],
     })),
-    siewkowce: siewkowce.map((p) => ({
+    siewkowce: pelneMokradla.map((p) => ({
       id: p.id,
       pl: wielkaLitera(p.pl),
+      grupa: p.grupa,
       dzienny: false,
       zdjecia: (['lot', 'siedzacy'] as const).filter((r) => zdjecia[p.id]?.[r]),
       glos: NAGRANIA_FISZEK.has(p.id),
@@ -1136,6 +1145,7 @@ const OTWARCIA_MODULOW: Record<string, { gatunek: string; zdjecie: 'lot' | 'sied
   'projekt-koncowy': { gatunek: 'orzel-przedni', zdjecie: 'lot' },
   siewkowce: { gatunek: 'biegus-zmienny', zdjecie: 'lot' },
   rewiry: { gatunek: 'orlik-krzykliwy', zdjecie: 'lot' },
+  mewy: { gatunek: 'mewa-siodlata', zdjecie: 'lot' },
 };
 
 /** The photo and species that open a module (every ready module has one; the build checks). */
@@ -1346,7 +1356,8 @@ function sprawdzSpojnosc() {
     }
   }
   const idSiewkowcow = new Set(siewkowce.map((p) => p.id));
-  for (const p of siewkowce) {
+  const idPelnych = new Set(pelneMokradla.map((p) => p.id));
+  for (const p of pelneMokradla) {
     const r = p.rozpoznawanie;
     if (!para(r.rozpietosc_cm, (n) => n > 0) || r.rozpietosc_cm[0] > r.rozpietosc_cm[1]) bledy.push(`ptaki-mokradel.json: ${p.id}: rozpoznawanie.rozpietosc_cm ma być [od, do] w centymetrach`);
     if (!para(r.dlugosc_cm, (n) => n > 0) || r.dlugosc_cm[0] > r.dlugosc_cm[1] || r.dlugosc_cm[1] >= r.rozpietosc_cm[0]) {
@@ -1354,7 +1365,7 @@ function sprawdzSpojnosc() {
     }
     if (!r.regiony?.length || !r.regiony.every((x) => regiony.has(x))) bledy.push(`ptaki-mokradel.json: ${p.id}: rozpoznawanie.regiony ma być niepustą listą z ${[...regiony].join(', ')}`);
     for (const m of r.mylona_z ?? []) {
-      if (m === p.id || !idSiewkowcow.has(m)) bledy.push(`ptaki-mokradel.json: ${p.id}: mylona_z wskazuje „${m}”, a ma wskazywać innego ptaka z „rozpoznawanie”`);
+      if (m === p.id || !idPelnych.has(m)) bledy.push(`ptaki-mokradel.json: ${p.id}: mylona_z wskazuje „${m}”, a ma wskazywać innego ptaka z „rozpoznawanie”`);
     }
     // The standing photo opens the plate and is a flashcard; a flight photo is one more card, and
     // Commons has no freely licensed one of a few species (the Kentish Plover, the Stone-curlew).
@@ -1500,7 +1511,7 @@ function sprawdzSpojnosc() {
   }
   const zNiczego = zdobyteWStanie(stanNieba(STRUKTURA_NIEBA, {}, {}, {}));
   if (zNiczego.length) bledy.push(`odznaki.ts: bez żadnego postępu byłoby już zdobyte: ${zNiczego.join(', ')}`);
-  const lacinaGatunku = new Map([...gatunki, ...siewkowce].map((g) => [g.id, g.lat]));
+  const lacinaGatunku = new Map([...gatunki, ...pelneMokradla].map((g) => [g.id, g.lat]));
   const zFiszka = Object.values(nagrania).filter((n) => n.fiszka).map((n) => n.gatunek);
   for (const id of new Set(zFiszka.filter((id, i) => zFiszka.indexOf(id) !== i))) bledy.push(`nagrania.json: ${id} ma więcej niż jedno nagranie z „fiszka”`);
   const wPublic = (src: string) => existsSync(path.join(process.cwd(), 'public', src));
@@ -1513,9 +1524,9 @@ function sprawdzSpojnosc() {
     }
   }
   const gotowe = new Map(gotoweModuly.map((m) => [m.slug, m]));
-  // B9 is linked to once a wader is taught as a full species.
+  // A group's module (B9, B12) is linked to once one of its birds is taught as a full species.
   const linkowane = [MODUL_SOW, MODUL_SWIATA_SOW, ...Object.values(MODUL_REGIONU), ...Object.values(MODUL_MIEJSCA), LEKCJA_GRUP.modul];
-  if (siewkowce.length) linkowane.push(MODUL_SIEWKOWCOW);
+  for (const p of pelneMokradla) linkowane.push(MODUL_GRUPY[p.grupa]!);
   for (const slug of linkowane) {
     if (!gotowe.has(slug)) bledy.push(`content.ts: kod linkuje do modułu „${slug}”, którego nie ma wśród gotowych`);
   }

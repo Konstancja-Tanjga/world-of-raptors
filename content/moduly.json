@@ -865,6 +865,44 @@
       ]
     },
     {
+      "id": "B12",
+      "slug": "mewy",
+      "sciezka": "b",
+      "tytul": "Mewy",
+      "krotko": "Wiek, płaszcz i końce skrzydeł.",
+      "gotowy": true,
+      "lekcje": [
+        {
+          "slug": "01-jak-patrzec-na-mewe",
+          "tytul": "Jak patrzeć na mewę"
+        },
+        {
+          "slug": "02-wiek-i-szaty",
+          "tytul": "Wiek i szaty: mewy dorastają latami"
+        },
+        {
+          "slug": "03-mewy-z-kapturem",
+          "tytul": "Mewy z kapturem: śmieszka i jej sobowtóry"
+        },
+        {
+          "slug": "04-mewy-srednie",
+          "tytul": "Mewa siwa, trójpalczasta i śródziemnomorska"
+        },
+        {
+          "slug": "05-duze-jasne",
+          "tytul": "Duże jasne mewy: srebrzysta, romańska, białogłowa"
+        },
+        {
+          "slug": "06-ciemne-i-biale",
+          "tytul": "Mewy ciemnogrzbiete i białoskrzydłe"
+        },
+        {
+          "slug": "07-cwiczenia",
+          "tytul": "Ćwiczenia i quiz"
+        }
+      ]
+    },
+    {
       "id": "P",
       "slug": "projekt-koncowy",
       "sciezka": "b",

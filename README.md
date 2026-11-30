@@ -19,7 +19,7 @@ Strona startowa pokazuje niebo nad Warszawą takie, jakie jest w chwili, gdy ją
 
 ### Lekcje
 
-Dwie ścieżki, dwadzieścia siedem modułów i projekt końcowy, w każdym pięć lub sześć lekcji, w A8 siedem, a w B9 jedenaście:
+Dwie ścieżki, dwadzieścia osiem modułów i projekt końcowy, w każdym pięć lub sześć lekcji, w A8 siedem, a w B9 jedenaście:
 
 | Ścieżka A: Biologia | Ścieżka B: Rozpoznawanie w terenie |
 | :--- | :--- |
@@ -34,8 +34,8 @@ Dwie ścieżki, dwadzieścia siedem modułów i projekt końcowy, w każdym pię
 | A9&nbsp;[Budowa ptaka](content/moduly/budowa-ptaka/README.md) | B9&nbsp;[Siewkowce](content/moduly/siewkowce/README.md) |
 | A10&nbsp;[Ewolucja ptaków drapieżnych](content/moduly/ewolucja/README.md) | B10&nbsp;[Wiek i upierzenie dużych orłów](content/moduly/wiek-orlow/README.md) |
 | A11&nbsp;[Lot w praktyce](content/moduly/lot/README.md) | B11&nbsp;[Rewiry, toki i gniazda](content/moduly/rewiry/README.md) |
-| A12&nbsp;[Krukowate: sąsiedzi drapieżników](content/moduly/krukowate/README.md) | P&nbsp;[Projekt końcowy](content/moduly/projekt-koncowy/README.md) |
-| A13&nbsp;[Małe ptaki: codzienni sąsiedzi i zdobycz](content/moduly/male-ptaki/README.md) | |
+| A12&nbsp;[Krukowate: sąsiedzi drapieżników](content/moduly/krukowate/README.md) | B12&nbsp;[Mewy](content/moduly/mewy/README.md) |
+| A13&nbsp;[Małe ptaki: codzienni sąsiedzi i zdobycz](content/moduly/male-ptaki/README.md) | P&nbsp;[Projekt końcowy](content/moduly/projekt-koncowy/README.md) |
 | A14&nbsp;[Policzyć niewidzialne: jak liczy się ptaki lęgowe](content/moduly/liczenie-ptakow/README.md) | |
 | A15&nbsp;[Trendy: jak czytać liczby o populacjach](content/moduly/trendy/README.md) | |
 | A16&nbsp;[Drapieżniki świata](content/moduly/drapiezniki-swiata/README.md) | |

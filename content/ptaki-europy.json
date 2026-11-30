@@ -59,8 +59,19 @@
   "kwokacz": "comgre",
   "leczak": "woosan",
   "mazurek": "eutspa",
+  "mewa-bialoglowa": "casgul2",
+  "mewa-blada": "glagul",
   "mewa-cienkodzioba": "slbgul1",
+  "mewa-czarnoglowa": "medgul1",
+  "mewa-mala": "litgul",
+  "mewa-polarna": "y00478",
+  "mewa-romanska": "yelgul1",
+  "mewa-siodlata": "gbbgul",
+  "mewa-siwa": "mewgul",
+  "mewa-srebrzysta": "euhgul1",
   "mewa-srodziemnomorska": "audgul1",
+  "mewa-trojpalczasta": "bklkit",
+  "mewa-zoltonoga": "lbbgul",
   "modraszka": "blutit",
   "mornel": "eurdot",
   "mysikrolik": "goldcr1",
@@ -108,6 +119,7 @@
   "siewnica": "bkbplo",
   "skowronek": "skylar",
   "slonka": "eurwoo",
+  "smieszka": "bkhgul",
   "sojka": "eurjay1",
   "sokol-skalny": "elefal1",
   "sokol-wedrowny": "perfal",
@@ -1577,28 +1589,12 @@
    "ebird": "commur"
   },
   {
-   "id": "mewa-mala",
-   "pl": "mewa mała",
-   "lat": "Hydrocoloeus minutus",
-   "en": "Little Gull",
-   "es": "Gaviota enana",
-   "ebird": "litgul"
-  },
-  {
    "id": "mewa-rozowa",
    "pl": "mewa różowa",
    "lat": "Rhodostethia rosea",
    "en": "Ross's Gull",
    "es": "Gaviota rosada",
    "ebird": "rosgul"
-  },
-  {
-   "id": "mewa-trojpalczasta",
-   "pl": "mewa trójpalczasta",
-   "lat": "Rissa tridactyla",
-   "en": "Black-legged Kittiwake",
-   "es": "Gaviota tridáctila",
-   "ebird": "bklkit"
   },
   {
    "id": "mewa-modrodzioba",
@@ -1625,14 +1621,6 @@
    "ebird": "bongul"
   },
   {
-   "id": "smieszka",
-   "pl": "śmieszka",
-   "lat": "Chroicocephalus ridibundus",
-   "en": "Black-headed Gull",
-   "es": "Gaviota reidora",
-   "ebird": "bkhgul"
-  },
-  {
    "id": "mewa-karaibska",
    "pl": "mewa karaibska",
    "lat": "Leucophaeus atricilla",
@@ -1657,36 +1645,12 @@
    "ebird": "gbhgul2"
   },
   {
-   "id": "mewa-czarnoglowa",
-   "pl": "mewa czarnogłowa",
-   "lat": "Ichthyaetus melanocephalus",
-   "en": "Mediterranean Gull",
-   "es": "Gaviota cabecinegra",
-   "ebird": "medgul1"
-  },
-  {
-   "id": "mewa-siwa",
-   "pl": "mewa siwa",
-   "lat": "Larus canus",
-   "en": "Common Gull",
-   "es": "Gaviota cana",
-   "ebird": "mewgul"
-  },
-  {
    "id": "mewa-delawarska",
    "pl": "mewa delawarska",
    "lat": "Larus delawarensis",
    "en": "Ring-billed Gull",
    "es": "Gaviota de Delaware",
    "ebird": "ribgul"
-  },
-  {
-   "id": "mewa-bialoglowa",
-   "pl": "mewa białogłowa",
-   "lat": "Larus cachinnans",
-   "en": "Caspian Gull",
-   "es": "Gaviota del Caspio",
-   "ebird": "casgul2"
   },
   {
    "id": "mewa-popielata",
@@ -1697,60 +1661,12 @@
    "ebird": "amhgul1"
   },
   {
-   "id": "mewa-srebrzysta",
-   "pl": "mewa srebrzysta",
-   "lat": "Larus argentatus",
-   "en": "European Herring Gull",
-   "es": "Gaviota argéntea europea",
-   "ebird": "euhgul1"
-  },
-  {
-   "id": "mewa-romanska",
-   "pl": "mewa romańska",
-   "lat": "Larus michahellis",
-   "en": "Yellow-legged Gull",
-   "es": "Gaviota patiamarilla",
-   "ebird": "yelgul1"
-  },
-  {
    "id": "mewa-armenska",
    "pl": "mewa armeńska",
    "lat": "Larus armenicus",
    "en": "Armenian Gull",
    "es": "Gaviota armenia",
    "ebird": "armgul1"
-  },
-  {
-   "id": "mewa-siodlata",
-   "pl": "mewa siodłata",
-   "lat": "Larus marinus",
-   "en": "Great Black-backed Gull",
-   "es": "Gavión atlántico",
-   "ebird": "gbbgul"
-  },
-  {
-   "id": "mewa-blada",
-   "pl": "mewa blada",
-   "lat": "Larus hyperboreus",
-   "en": "Glaucous Gull",
-   "es": "Gavión hiperbóreo",
-   "ebird": "glagul"
-  },
-  {
-   "id": "mewa-zoltonoga",
-   "pl": "mewa żółtonoga",
-   "lat": "Larus fuscus",
-   "en": "Lesser Black-backed Gull",
-   "es": "Gaviota sombría",
-   "ebird": "lbbgul"
-  },
-  {
-   "id": "mewa-polarna",
-   "pl": "mewa polarna",
-   "lat": "Larus glaucoides",
-   "en": "Iceland Gull",
-   "es": "Gaviota groenlandesa",
-   "ebird": "y00478"
   },
   {
    "id": "rybitwa-bialoczelna",
