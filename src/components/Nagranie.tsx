@@ -16,12 +16,18 @@ export function Nagranie({
   etykieta,
   odkryte = true,
   sonogram,
+  onOdtworzenie,
+  onBlad,
 }: {
   nagranie: DaneNagrania;
   opis?: string;
   etykieta?: string;
   odkryte?: boolean;
   sonogram?: { src: string; khz: number };
+  /** Called when playback starts (the timed quiz starts its clock then). */
+  onOdtworzenie?: () => void;
+  /** Called when the recording cannot be loaded. */
+  onBlad?: () => void;
 }) {
   const sekundy = Math.min(n.sekundy, SONOGRAM.sekundy);
   const xenoCanto = n.xc ? `https://xeno-canto.org/${n.xc}` : undefined;
@@ -61,6 +67,8 @@ export function Nagranie({
         src={n.src}
         aria-labelledby={opis ? idOpisu : undefined}
         aria-label={opis ? undefined : etykieta}
+        onPlaying={onOdtworzenie}
+        onError={onBlad}
       >
         Ta przeglądarka nie odtwarza nagrań.
       </audio>

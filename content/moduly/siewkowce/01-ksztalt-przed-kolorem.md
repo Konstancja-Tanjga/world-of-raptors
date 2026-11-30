@@ -103,7 +103,7 @@ Patrz też na **kształt i koniec dzioba**: prosty, zagięty w dół równo na c
 
 Patrz, ile nogi widać **pod brzuchem**. Biegusy i sieweczki stoją nisko, brodźce wysoko, a szczudłak *Himantopus himantopus* (ang. Black-winged Stilt) stoi na nogach tak długich, że ciało wydaje się zawieszone w powietrzu. W wodzie ta wskazówka zawodzi, bo ptak zanurza nogi, więc oceniaj je na brzegu.
 
-W locie długie nogi wystają za ogon. U łęczaka *Tringa glareola* (ang. Wood Sandpiper) palce wyraźnie wystają za koniec ogona, u krwawodzioba tylko trochę. Do tej różnicy wrócimy przy trudnych parach w [lekcji 6](06-trudne-pary-duze.md).
+W locie długie nogi wystają za ogon. U łęczaka *Tringa glareola* (ang. Wood Sandpiper) palce wyraźnie wystają za koniec ogona, u krwawodzioba tylko trochę. Do tej różnicy wrócimy przy trudnych parach w [lekcji 9](06-trudne-pary-duze.md).
 
 ### Szyja i ciało
 

@@ -1,6 +1,6 @@
-# Lekcja 5: Trudne pary: sieweczki, siewki i biegusy
+# Lekcja 8: Trudne pary: sieweczki, siewki i biegusy
 
-Na błocie rzadko widzisz jednego ptaka naraz. Zwykle jest ich kilkadziesiąt, a ten jeden „inny” stoi w środku stada, pod światło, w połowie pierzenia. Ta lekcja bierze pięć par i jedną trójkę małych siewkowców, które mylą się najczęściej, i dla każdej układa cechy w kolejności, w jakiej warto je sprawdzać.
+Na błocie rzadko widzisz jednego ptaka naraz. Zwykle jest ich kilkadziesiąt, a ten jeden „inny” stoi w środku stada, pod światło, w połowie pierzenia. Ta lekcja bierze pięć par i jedną trójkę małych siewkowców, które mylą się najczęściej, i dla każdej układa cechy w kolejności, w jakiej warto je sprawdzać. Na końcu dwóch rzadszych gości, których łatwo przeoczyć wśród pospolitych krewnych: mornela i biegusa płaskodziobego.
 
 ## Kolejność patrzenia
 
@@ -101,6 +101,24 @@ Siewka wybrzeży: poza lęgami trzyma się plaż i mulisk pływowych, zwykle poj
 </glos>
 
 **Pułapka: wiosna.** W kwietniu i maju obie siewki mają czarny spód i białe obrzeżenie, więc na pierwszy rzut oka wyglądają bardzo podobnie. Wtedy liczy się wierzch: złoty u siewki złotej, srebrzysto-czarny u siewnicy. A po wierzchu zawsze pachy.
+
+## Mornel: siewka gór i pól
+
+Mornel jest mniejszy i delikatniejszy od siewki złotej, a na przelotach zatrzymuje się tam, gdzie siewek złotych zwykle nie ma: na suchych grzbietach gór, ugorach i świeżo zaoranych polach, często w tych samych miejscach rok po roku. Stadka są małe, a ptaki tak ufne, że pozwalają podejść na kilka metrów.
+
+### Mornel — *Charadrius morinellus* (ang. Eurasian Dotterel)
+
+Krępa, okrągłogłowa siewka z krótkim czarnym dziobem. Jej znakiem jest szeroka biała brew, która zbiega się w „V” na karku, i wąski biały pasek przez pierś. Latem dorosłe mają szarą pierś, rdzawy spód i czarny brzuch. Jesienią, kiedy przelatują przez Polskę, przeważają płowe młode: brew i pasek na piersi są wtedy bledsze, ale wciąż widoczne. Na niektórych listach mornel ma własny rodzaj i nazwę *Eudromias morinellus*.
+
+U mornela role płci są odwrócone. Barwniejsza samica zabiega o samca, a jaja wysiaduje i młode prowadzi samiec; samica potrafi w tym czasie złożyć jaja drugiemu partnerowi. Gniazduje w tundrze i na wysokich płaskowyżach gór północy. W Polsce jest nielicznym ptakiem przelotnym, głównie w sierpniu i wrześniu, a przez Hiszpanię przelatuje do Afryki Północnej, gdzie zimuje.
+
+### Jak go odróżnić od siewki złotej
+
+1. **Miejsce.** Suchy grzbiet góry albo ugór z małym, ufnym stadkiem to najpewniej mornele. Wielkie stado na polu, często z czajkami, to siewki złote.
+2. **Głowa.** Szeroka biała brew zbiegająca się na karku to mornel w każdej szacie. Siewka złota ma twarz jednolicie nakrapianą, bez wyraźnej brwi.
+3. **Pierś.** Biały pasek przez pierś ma tylko mornel.
+4. **Lot.** Mornel nie ma białej wstęgi na skrzydle; biały jest tylko trzon zewnętrznej lotki. Siewka złota ma słaby pasek i białe pachy.
+5. **Głos.** Mornel odzywa się miękkim, toczącym się „pjurr” i cichym „pit-pit”, siewka złota żałosnym „tiuu”. Na przelocie mornel często milczy.
 
 ## Biegus zmienny i biegus krzywodzioby
 
@@ -206,11 +224,28 @@ Duży, przysadzisty biegus, prawie wielkości krwawodzioba *Tringa totanus* (ang
 
 **Pułapka: wiosenny biegus rdzawy i krzywodzioby.** W maju oba mają rdzawy spód i można je pomylić ze sobą, nie z biegusem zmiennym. Biegus rdzawy jest jednak dużo większy, krępy, z prostym, krótkim dziobem, a w locie nie pokazuje białego kupra.
 
+## Biegus płaskodzioby: biegus w przebraniu bekasika
+
+Wśród biegusów zmiennych bywa jeden mniejszy, przysadzisty, który żeruje inaczej: powoli, wbijając dziób pionowo w miękki muł jak mały bekas. Warto się mu przyjrzeć.
+
+### Biegus płaskodzioby — *Calidris falcinellus* (ang. Broad-billed Sandpiper)
+
+Mniejszy od biegusa zmiennego, na krótkich, ciemnych nogach. Jego znakiem jest podwójna, rozwidlona nad okiem biała brew, jak u bekasika, i dziób: długi, płaski i szeroki u nasady, zagięty w dół dopiero tuż przy końcu, jakby złamany. Latem ma ciemny grzbiet z jasnymi pasami, też jak bekasik; zimą jest szary, z ciemniejszym przednim brzegiem skrzydła. Na starszych listach należał do osobnego rodzaju jako *Limicola falcinellus*.
+
+Gniazduje na torfowiskach Skandynawii i północnej Rosji, a zimuje głównie na wybrzeżach Oceanu Indyjskiego. Przez Polskę przelatuje nielicznie, w maju i od lipca do września, zwykle pojedynczo między biegusami zmiennymi na mule. Do Andaluzji dociera wyjątkowo.
+
+### Jak go odróżnić od biegusa zmiennego
+
+1. **Sylwetka i żerowanie.** Biegus płaskodzioby jest mniejszy, krótkonogi i żeruje powoli, „po bekasiemu”. Biegus zmienny jest smuklejszy i dziobie szybko, jak maszyna do szycia.
+2. **Głowa.** Rozwidlona biała brew to biegus płaskodzioby. Biegus zmienny ma brew słabą, pojedynczą.
+3. **Dziób.** U płaskodziobego zagina się dopiero przy samym końcu, u zmiennego łagodnie na całej długości.
+4. **Głos.** Płaskodzioby woła suchym, brzęczącym trelem „brrriit”, ostrzejszym niż „trrii” biegusa zmiennego.
+
 ## Światło, odległość i cierpliwość
 
 Cechy z tej lekcji mają wspólne pułapki. Pod światło znikają kolory nóg i dzioba: każdy ptak ma wtedy czarne nogi. W drżącym powietrzu nad gorącym piaskiem znika wzór na głowie, a zostaje sylwetka i sposób ruchu. Na dużą odległość wielkość oceniasz tylko wobec sąsiadów, dlatego biegus zmienny jest tak ważny: prawie zawsze ktoś taki stoi obok.
 
-Najwięcej daje cierpliwość. Ptak, który teraz śpi z dziobem pod skrzydłem, za kwadrans będzie żerował, przeciągnie się albo poderwie, pokazując skrzydło i kuper. Kiedy pływ podnosi wodę, stado samo podchodzi bliżej (o tym była [lekcja 3](03-zerowanie-i-plyw.md), a dzień i godzinę podpowie [planer wyjazdów](/kiedy-jechac)). Nie płosz ptaków, żeby zobaczyć kuper: w [lekcji 7](07-liczenie-obraczki-etyka.md) zobaczysz, ile ich to kosztuje.
+Najwięcej daje cierpliwość. Ptak, który teraz śpi z dziobem pod skrzydłem, za kwadrans będzie żerował, przeciągnie się albo poderwie, pokazując skrzydło i kuper. Kiedy pływ podnosi wodę, stado samo podchodzi bliżej (o tym była [lekcja 3](03-zerowanie-i-plyw.md), a dzień i godzinę podpowie [planer wyjazdów](/kiedy-jechac)). Nie płosz ptaków, żeby zobaczyć kuper: w [lekcji 10](07-liczenie-obraczki-etyka.md) zobaczysz, ile ich to kosztuje.
 
 ## Filmy
 

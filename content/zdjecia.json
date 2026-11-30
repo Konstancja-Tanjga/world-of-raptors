@@ -2798,6 +2798,76 @@
       "fokus": [40, 51]
     }
   },
+  "mornel": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Charadrius_morinellus_Varanger_2.jpg/960px-Charadrius_morinellus_Varanger_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 652,
+      "autor": "Lutz Lücker",
+      "licencja": "CC BY-SA 3.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Charadrius_morinellus_Varanger_2.jpg",
+      "plik": "File:Charadrius morinellus Varanger 2.jpg",
+      "oryginal": [2297, 1560],
+      "fokus": [38, 32]
+    }
+  },
+  "dubelt": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Gallinago_media%2C_Belarus_1.jpg/960px-Gallinago_media%2C_Belarus_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "autor": "Ron Knight from Seaford, East Sussex, United Kingdom",
+      "licencja": "CC BY 2.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Gallinago_media,_Belarus_1.jpg",
+      "plik": "File:Gallinago media, Belarus 1.jpg",
+      "oryginal": [1419, 946],
+      "fokus": [42, 56]
+    }
+  },
+  "biegus-plaskodzioby": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Broad-bill_sandpiper_2.jpg/960px-Broad-bill_sandpiper_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 718,
+      "autor": "Afsarnayakkan",
+      "licencja": "CC BY-SA 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Broad-bill_sandpiper_2.jpg",
+      "plik": "File:Broad-bill sandpiper 2.jpg",
+      "oryginal": [2803, 2095],
+      "fokus": [33, 40]
+    }
+  },
+  "biegus-morski": {
+    "siedzacy": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2019-08-13_01_Purple_Sandpiper_%28Calidris_maritima%29%2C_Reykjavik_Iceland.jpg/960px-2019-08-13_01_Purple_Sandpiper_%28Calidris_maritima%29%2C_Reykjavik_Iceland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 641,
+      "autor": "Gordon Leggett",
+      "licencja": "CC BY-SA 4.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:2019-08-13_01_Purple_Sandpiper_(Calidris_maritima),_Reykjavik_Iceland.jpg",
+      "plik": "File:2019-08-13 01 Purple Sandpiper (Calidris maritima), Reykjavik Iceland.jpg",
+      "oryginal": [2970, 1983],
+      "fokus": [24, 20]
+    }
+  },
+  "platkonog-plaskodzioby": {
+    "siedzacy": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Grey_Phalarope.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 640,
+      "autor": "Ron Knight",
+      "licencja": "CC BY 2.0",
+      "licencjaUrl": "https://creativecommons.org/licenses/by/2.0",
+      "strona": "https://commons.wikimedia.org/wiki/File:Grey_Phalarope.jpg",
+      "plik": "File:Grey Phalarope.jpg",
+      "oryginal": [960, 640],
+      "fokus": [30, 38]
+    }
+  },
   "biegus-rdzawy": {
     "siedzacy": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Red_knot_%28Calidris_canutus%29_in_Morocco.jpg/960px-Red_knot_%28Calidris_canutus%29_in_Morocco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",

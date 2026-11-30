@@ -87,7 +87,7 @@ W Polsce to rzadki, ale regularny gość na przelotach: na stawach, zalewach i p
 
 Brodziec piskliwy żeruje sam, na kamienistych brzegach rzek i jezior, na nabrzeżach portów i przy ujściach, rzadko na otwartym mule. Szuka zdobyczy wzrokiem i chwyta ją z ziemi albo z płytkiej wody, czasem łapie owady w locie. Jego znakiem jest ruch, który nigdy nie ustaje: tylna część ciała i ogon kiwają się w górę i w dół, a głowa wysuwa się do przodu przy każdym kroku. Nawet gdy stoi, wygląda, jakby nie mógł usiedzieć.
 
-Drugi znak to lot: nisko nad wodą, na sztywnych, drgających skrzydłach, przerywany krótkimi ślizgami, z wysokim „hi-di-di”. Porównanie z łęczakiem *Tringa glareola* (ang. Wood Sandpiper) i samotnikiem *Tringa ochropus* (ang. Green Sandpiper) znajdziesz w [lekcji 6](06-trudne-pary-duze.md).
+Drugi znak to lot: nisko nad wodą, na sztywnych, drgających skrzydłach, przerywany krótkimi ślizgami, z wysokim „hi-di-di”. Porównanie z łęczakiem *Tringa glareola* (ang. Wood Sandpiper) i samotnikiem *Tringa ochropus* (ang. Green Sandpiper) znajdziesz w [lekcji 9](06-trudne-pary-duze.md).
 
 ## Pływ ustawia zegarek
 
@@ -106,7 +106,7 @@ Na wybrzeżu atlantyckim morze podnosi się i opada zwykle dwa razy na dobę, z 
 
 </margines>
 
-**Wysoka woda.** Gdy muł znika, siewkowce nie mają gdzie żerować. Zlatują się na **noclegowisko**: wyższą łachę, wał, wysepkę słonej łąki, plażę albo groblę. Stoją tam ciasno, często na jednej nodze, z dziobem w piórach, i czekają, aż woda zacznie opadać. Na noclegowisku najłatwiej policzyć stado i przeczytać obrączki, ale też najłatwiej ptaki spłoszyć, a każde zerwanie kosztuje je energię, której przy wysokiej wodzie nie mają skąd uzupełnić. O tym, jak obserwować noclegowisko i go nie niszczyć, jest [lekcja 7](07-liczenie-obraczki-etyka.md).
+**Wysoka woda.** Gdy muł znika, siewkowce nie mają gdzie żerować. Zlatują się na **noclegowisko**: wyższą łachę, wał, wysepkę słonej łąki, plażę albo groblę. Stoją tam ciasno, często na jednej nodze, z dziobem w piórach, i czekają, aż woda zacznie opadać. Na noclegowisku najłatwiej policzyć stado i przeczytać obrączki, ale też najłatwiej ptaki spłoszyć, a każde zerwanie kosztuje je energię, której przy wysokiej wodzie nie mają skąd uzupełnić. O tym, jak obserwować noclegowisko i go nie niszczyć, jest [lekcja 10](07-liczenie-obraczki-etyka.md).
 
 Z tego wynika rytm dnia siewkowca: dwa razy na dobę jedzenie, dwa razy odpoczynek, z dnia na dzień trochę później. Dzień i noc mają tu mniejsze znaczenie niż pływ. Wiele siewkowców żeruje także nocą, gdy niska woda wypada po zmroku, a ostrygojad i szczudłak, jak widziałaś wyżej, mają na to swoje sposoby.
 

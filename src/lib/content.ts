@@ -588,29 +588,44 @@ export function pytaniaSylwetek(ids: string) {
   });
 }
 
+/** What B9's timed quiz shows (`data-media`): every photo, only the flight photos, or the voice card's recording. */
+export const MEDIA_QUIZU = ['zdjecia', 'lot', 'glos'] as const;
+export type MediaQuizu = (typeof MEDIA_QUIZU)[number];
+
 /**
- * The waders of B9's timed photo quiz (`<quiz-na-czas data-gatunki="…">`,
- * or "wszystkie" for every wader taught as a full species), each with all
- * its photos and its look-alikes among them. An unknown or repeated id, or
- * fewer than four birds (the quiz offers four names), stops the build.
+ * The waders of B9's timed quiz (`<quiz-na-czas data-gatunki="…">`, or
+ * "wszystkie" for every wader taught as a full species), each with what the
+ * quiz shows (`data-media`: all its photos, its flight photo, or its voice
+ * card's recording) and its look-alikes among them. With "wszystkie" a bird
+ * with nothing to show is left out; a hand-picked one must have it. An
+ * unknown or repeated id, or fewer than four birds (the quiz offers four
+ * names), stops the build.
  */
-export function gatunkiQuizuNaCzas(ids: string) {
-  const lista = ids.trim() === 'wszystkie' ? siewkowce.map((p) => p.id) : listaId(ids);
+export function gatunkiQuizuNaCzas(ids: string, media = 'zdjecia') {
+  if (!MEDIA_QUIZU.includes(media as MediaQuizu)) throw new Error(`<quiz-na-czas>: data-media „${media}” ma być jednym z: ${MEDIA_QUIZU.join(', ')}`);
+  const m = media as MediaQuizu;
+  const wszystkie = ids.trim() === 'wszystkie';
+  const ma = (id: string) => (m === 'glos' ? NAGRANIA_FISZEK.has(id) : m === 'lot' ? Boolean(zdjecia[id]?.lot) : true);
+  const lista = wszystkie ? siewkowce.map((p) => p.id).filter(ma) : listaId(ids);
   if (new Set(lista).size !== lista.length) throw new Error(`<quiz-na-czas>: gatunek powtarza się w „${ids}”`);
   if (lista.length < 4) throw new Error(`<quiz-na-czas>: potrzeba co najmniej czterech siewkowców, a jest ${lista.length}`);
   return lista.map((id) => {
     const p = siewkowce.find((x) => x.id === id);
     if (!p) throw new Error(`<quiz-na-czas>: „${id}” nie jest siewkowcem z „rozpoznawanie”`);
+    if (!ma(id)) throw new Error(`<quiz-na-czas>: „${id}” nie ma ${m === 'glos' ? 'zatwierdzonego nagrania do fiszki' : 'zdjęcia w locie'}`);
     // A hand-picked list keeps every look-alike, or the hard pairs the quiz is for would turn easy.
-    const brakujace = p.rozpoznawanie.mylona_z.filter((m) => !lista.includes(m));
+    const brakujace = wszystkie ? [] : p.rozpoznawanie.mylona_z.filter((x) => !lista.includes(x));
     if (brakujace.length) throw new Error(`<quiz-na-czas>: „${id}” bez swoich sobowtórów w liście: ${brakujace.join(', ')}`);
     const z = zdjecia[id];
+    const glos = m === 'glos' ? NAGRANIA_FISZEK.get(id) : undefined;
+    const s = glos?.nagranie.sonogram;
     return {
       id,
       pl: p.pl,
       lat: p.lat,
       mylona_z: p.rozpoznawanie.mylona_z,
-      zdjecia: [z?.siedzacy, z?.lot, z?.cecha].filter((x): x is Zdjecie => Boolean(x)),
+      zdjecia: m === 'glos' ? [] : (m === 'lot' ? [z?.lot] : [z?.siedzacy, z?.lot, z?.cecha]).filter((x): x is Zdjecie => Boolean(x)),
+      nagrania: glos ? [{ nagranie: glos.nagranie, opis: glos.nagranie.opis, sonogram: s && { src: sciezkaSonogramu(glos.id), khz: s.khz } }] : [],
     };
   });
 }
