@@ -1,6 +1,6 @@
 # Lekcja 4: Mewa siwa, trójpalczasta i śródziemnomorska
 
-Między śmieszką a dużymi mewami jest grupa średnich mew o łagodnym wyrazie: okrągła głowa, ciemne oko, cienki dziób. Mewa siwa jest pospolita w Polsce, trójpalczasta żyje na morzu, a śródziemnomorska prawie tylko na południu Europy. Ta lekcja uczy je rozpoznawać i odróżniać od dużych mew, z którymi najczęściej się mylą.
+Między śmieszką a dużymi mewami jest grupa mew o łagodnym wyrazie, z ciemnym okiem. Mewa siwa jest pospolita w Polsce, trójpalczasta żyje na morzu, a śródziemnomorska prawie tylko na południu Europy. Ta lekcja uczy je rozpoznawać i odróżniać od dużych mew, z którymi najczęściej się mylą.
 
 ## Średnie mewy: łagodny wyraz
 

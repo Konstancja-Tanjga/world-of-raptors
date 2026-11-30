@@ -18,7 +18,7 @@ Na koniec sprawdzisz cały moduł: quiz zalicza lekcję, a quizy na czas pokaż�
    a) mewa srebrzysta b) **mewa siwa** c) mewa trójpalczasta d) mewa romańska
 7. Która mewa ma czarne nogi i końce skrzydeł bez białych lusterek?
    a) mewa siwa b) **mewa trójpalczasta** c) mewa śródziemnomorska d) mewa mała
-8. Duża mewa w porcie w Kadyksie ma ciemne oko, ciemny czerwono-czarny dziób i ciemne nogi. To najpewniej:
+8. Mewa w porcie w Kadyksie, niewiele mniejsza od romańskiej, ma ciemne oko, ciemny czerwono-czarny dziób i ciemne nogi. To najpewniej:
    a) mewa romańska b) **mewa śródziemnomorska** c) mewa srebrzysta d) mewa żółtonoga
 9. Jaki kolor nóg ma dorosła mewa srebrzysta?
    a) żółty b) **różowy** c) czarny d) czerwony

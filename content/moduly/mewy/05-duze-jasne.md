@@ -4,9 +4,9 @@ Trzy duże mewy z jasnoszarym grzbietem i czarnymi końcami skrzydeł to serce p
 
 ## Jeden gatunek, który okazał się trzema
 
-Mewa romańska i mewa białogłowa były dawniej opisywane jako podgatunki mewy srebrzystej. Badania genetyczne, a także różnice w głosie, zachowaniu i ekologii, pokazały, że to osobne gatunki, a ich podobieństwo jest częściowo skutkiem tego, że wciąż czasem się krzyżują. Dla obserwatora wynikają z tego dwie rzeczy: cechy rozdzielające są subtelne i trzeba patrzeć na kilka naraz, a pojedynczy dziwny ptak może być mieszańcem.
+Mewa romańska i mewa białogłowa były dawniej opisywane jako podgatunki mewy srebrzystej. Badania genetyczne, a także różnice w głosie, zachowaniu i ekologii, pokazały, że to osobne gatunki. Są do siebie podobne, bo rozdzieliły się stosunkowo niedawno, i wciąż czasem się krzyżują. Dla obserwatora wynikają z tego dwie rzeczy: cechy rozdzielające są subtelne i trzeba patrzeć na kilka naraz, a pojedynczy dziwny ptak może być mieszańcem.
 
-W Polsce spotkasz wszystkie trzy. Mewa srebrzysta dominuje na wybrzeżu, mewa białogłowa w głębi kraju, a mewa romańska jest coraz częstsza, zwłaszcza latem i jesienią. W Andaluzji i nad Cieśniną prawie każda duża jasna mewa to mewa romańska.
+W Polsce spotkasz wszystkie trzy. Mewa srebrzysta dominuje na wybrzeżu, mewa białogłowa jest częsta w głębi kraju, zwłaszcza wokół swoich kolonii, a mewa romańska pojawia się coraz częściej, głównie latem i jesienią, choć wciąż jest nieliczna. W Andaluzji i nad Cieśniną prawie każda duża jasna mewa to mewa romańska.
 
 <margines>
 
@@ -21,7 +21,7 @@ Duża, krępa mewa z kanciastą głową, mocnym żółtym dziobem z czerwoną pl
 
 ### Mewa romańska — *Larus michahellis* (ang. Yellow-legged Gull)
 
-Wielkości srebrzystej, ale z dłuższymi skrzydłami, często bardziej kanciastą głową i masywnym dziobem z dużą czerwoną plamą. Ma **żółte nogi**, czerwoną obrączkę wokół jasnego oka i płaszcz wyraźnie ciemniejszy niż srebrzysta. Na końcach skrzydeł jest więcej czerni i mniejsze lusterka. Zimą głowa pozostaje prawie biała, z delikatnymi kreskami wokół oka i na karku. Pierzy się wcześniej niż srebrzysta: pod koniec lata wygląda już świeżo i czysto, kiedy srebrzyste są jeszcze wytarte i pstre. To najpospolitsza duża mewa Andaluzji i Cieśniny, gniazdująca także na dachach Kadyksu, Algeciras i Sewilli.
+Wielkości srebrzystej, ale z dłuższymi skrzydłami, często bardziej kanciastą głową i masywnym dziobem z dużą czerwoną plamą. Ma **żółte nogi**, czerwoną obrączkę wokół jasnego oka i płaszcz wyraźnie ciemniejszy niż srebrzysta. Na końcach skrzydeł jest więcej czerni i mniejsze lusterka. Zimą głowa pozostaje prawie biała, z delikatnymi kreskami wokół oka i na karku. Pierzy się wcześniej niż srebrzysta: pod koniec lata wygląda już świeżo i czysto, kiedy srebrzyste są jeszcze wytarte i pstre. To najpospolitsza duża mewa Andaluzji i Cieśniny, gniazdująca także na dachach nadmorskich miast, m.in. Kadyksu i Algeciras.
 
 ### Mewa białogłowa — *Larus cachinnans* (ang. Caspian Gull)
 

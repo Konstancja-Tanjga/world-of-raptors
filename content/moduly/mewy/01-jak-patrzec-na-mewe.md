@@ -48,7 +48,7 @@ Przy pierwszych trzech pytaniach zwykle zostają dwa, trzy gatunki. Czwarte i pi
 | Grupa | Gatunki | Co je łączy |
 |---|---|---|
 | **Małe mewy z kapturem** | śmieszka, mewa czarnogłowa, mewa mała, mewa cienkodzioba | małe, smukłe, z czerwonymi nogami; latem większość ma ciemny kaptur |
-| **Mewy średnie** | mewa siwa, mewa trójpalczasta, mewa śródziemnomorska | między śmieszką a srebrzystą; łagodny wyraz, cienki dziób |
+| **Mewy średnie** | mewa siwa, mewa trójpalczasta, mewa śródziemnomorska | między śmieszką a srebrzystą (śródziemnomorska prawie jak duże); łagodny wyraz i ciemne oko |
 | **Duże jasne mewy** | mewa srebrzysta, mewa romańska, mewa białogłowa | duże, jasnoszary płaszcz, czarne końce skrzydeł |
 | **Duże ciemne mewy** | mewa żółtonoga, mewa siodłata | ciemnoszary do czarnego płaszcz |
 | **Mewy białoskrzydłe** | mewa blada, mewa polarna | arktyczne, bardzo jasne, bez czerni na końcach skrzydeł |

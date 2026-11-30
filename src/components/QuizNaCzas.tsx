@@ -96,8 +96,8 @@ export function QuizNaCzas({ gatunki }: { gatunki: GatunekQuizuNaCzas[] }) {
         <div className="cwiczenie">
           <p className="cwiczenie__polecenie">
             {glosy
-              ? `${pytania.length} nagrań siewkowców. Przy każdym wybierz nazwę: dobra odpowiedź to 100 punktów. Z limitem czasu masz ${SEKUNDY_NA_ODPOWIEDZ} sekund od początku odtwarzania, a szybka odpowiedź daje do 50 punktów więcej.`
-              : `${pytania.length} zdjęć siewkowców. Przy każdym wybierz nazwę: dobra odpowiedź to 100 punktów, a szybka do 50 więcej. Na odpowiedź masz ${SEKUNDY_NA_ODPOWIEDZ} sekund.`}
+              ? `${pytania.length} nagrań ptaków. Przy każdym wybierz nazwę: dobra odpowiedź to 100 punktów. Z limitem czasu masz ${SEKUNDY_NA_ODPOWIEDZ} sekund od początku odtwarzania, a szybka odpowiedź daje do 50 punktów więcej.`
+              : `${pytania.length} zdjęć ptaków. Przy każdym wybierz nazwę: dobra odpowiedź to 100 punktów, a szybka do 50 więcej. Na odpowiedź masz ${SEKUNDY_NA_ODPOWIEDZ} sekund.`}
           </p>
           <Checkbox label="Bez limitu czasu" checked={bezCzasu} onChange={(e) => setBezCzasu(e.target.checked)} />
         </div>
@@ -150,7 +150,7 @@ export function QuizNaCzas({ gatunki }: { gatunki: GatunekQuizuNaCzas[] }) {
         <Nagranie
           key={`${etap.numer}-${n.nagranie.src}`}
           nagranie={n.nagranie}
-          etykieta="Głos siewkowca do rozpoznania"
+          etykieta="Głos ptaka do rozpoznania"
           opis={o ? n.opis : undefined}
           odkryte={Boolean(o)}
           sonogram={n.sonogram}
@@ -169,7 +169,7 @@ export function QuizNaCzas({ gatunki }: { gatunki: GatunekQuizuNaCzas[] }) {
           sizes="(max-width: 900px) 100vw, 40rem"
           width={z.width}
           height={z.height}
-          alt="Siewkowiec do rozpoznania"
+          alt="Ptak do rozpoznania"
           onLoad={() => setZdjecie('jest')}
           onError={() => setZdjecie('blad')}
         />

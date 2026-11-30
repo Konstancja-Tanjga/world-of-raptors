@@ -30,7 +30,7 @@ Po ukończeniu modułu potrafisz:
 | 7 | [Ćwiczenia i quiz](07-cwiczenia.md) | 30 min + projekt |
 
 ## Zanim zaczniesz
-Przyda się [B7 Wielkość i kształt](../wielkosc-i-ksztalt/README.md), bo przy mewach kształt głowy i dzioba mówi więcej niż kolor, i [B10 Wiek dużych orłów](../wiek-orlow/README.md), bo mewy, jak orły, dojrzewają kilka lat i zmieniają szatę falami. Dobra lornetka wystarczy, ale w porcie i na plaży mewy podchodzą tak blisko, że często nie trzeba nawet jej.
+Przyda się [B7 Wielkość i kształt](../wielkosc-i-ksztalt/README.md), bo przy mewach kształt głowy i dzioba mówi więcej niż kolor, i [B10 Wiek dużych orłów](../wiek-orlow/README.md), bo mewy, jak orły, dojrzewają kilka lat i zmieniają szatę falami. Dobra lornetka wystarczy, ale w porcie i na plaży mewy podchodzą tak blisko, że często nie jest nawet potrzebna.
 
 ## Uwaga o faktach
 Systematyka dużych mew zmieniała się w ostatnich dekadach: mewa romańska i białogłowa były dawniej uznawane za podgatunki mewy srebrzystej, a część list dzieli dziś gatunki inaczej. Rozpoznawanie młodych dużych mew to dziedzina dla specjalistów; ten moduł mówi uczciwie, gdzie się kończy pewność.

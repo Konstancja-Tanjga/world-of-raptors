@@ -43,7 +43,7 @@ const OCENY: { ocena: Grade; etykieta: string; klawisz: string }[] = [
 
 type Talia = 'wszystkie' | Region;
 type Rodzaj = 'wszystkie' | 'zdjecia' | 'sylwetki' | 'nazwy' | 'glosy' | 'budowa';
-/** Raptors or the waders of B9: the two decks mix otherwise (parts of the bird belong to neither). */
+/** Raptors, B9's waders or B12's gulls (parts of the bird belong to none of them). */
 type Ptaki = 'wszystkie' | 'drapiezne' | 'siewkowce' | 'mewy';
 /** The groups of birds of marshes taught as full species, each a choice of the "Ptaki" filter. */
 const GRUPA_PTAKOW: Partial<Record<Ptaki, string>> = { siewkowce: 'siewkowe', mewy: 'mewy-i-rybitwy' };

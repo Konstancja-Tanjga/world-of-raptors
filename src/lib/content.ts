@@ -616,7 +616,7 @@ export function gatunkiQuizuNaCzas(ids: string, media = 'zdjecia', grupa = 'siew
   const ma = (id: string) => (m === 'glos' ? NAGRANIA_FISZEK.has(id) : m === 'lot' ? Boolean(zdjecia[id]?.lot) : true);
   const lista = wszystkie ? pelneMokradla.filter((p) => p.grupa === grupa).map((p) => p.id).filter(ma) : listaId(ids);
   if (new Set(lista).size !== lista.length) throw new Error(`<quiz-na-czas>: gatunek powtarza się w „${ids}”`);
-  if (lista.length < 4) throw new Error(`<quiz-na-czas>: potrzeba co najmniej czterech siewkowców, a jest ${lista.length}`);
+  if (lista.length < 4) throw new Error(`<quiz-na-czas>: potrzeba co najmniej czterech ptaków, a jest ${lista.length}`);
   return lista.map((id) => {
     const p = pelneMokradla.find((x) => x.id === id);
     if (!p) throw new Error(`<quiz-na-czas>: „${id}” nie jest ptakiem z „rozpoznawanie”`);

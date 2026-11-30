@@ -14,8 +14,8 @@ Mewy pierzą się w pełni raz w roku, zwykle latem i jesienią, a wiosną wymie
 
 | Ile cykli | Gatunki |
 |---|---|
-| **Dwa** (dorosła w drugim roku życia) | śmieszka, mewa cienkodzioba, mewa trójpalczasta |
-| **Trzy** | mewa siwa, mewa czarnogłowa, mewa mała |
+| **Dwa** (dorosła w drugim roku życia) | śmieszka, mewa cienkodzioba |
+| **Trzy** | mewa siwa, mewa czarnogłowa, mewa mała, mewa trójpalczasta (część źródeł podaje dwa: w drugim roku jest już prawie dorosła) |
 | **Cztery** | duże mewy: srebrzysta, romańska, białogłowa, żółtonoga, siodłata, blada, polarna, a także mewa śródziemnomorska |
 
 Wiek zapisuje się w latach kalendarzowych, tak jak przy orłach w [module B10](../wiek-orlow/01-po-co-wiek.md): ptak wykluty w 2026 r. jest do końca grudnia w pierwszym roku kalendarzowym (1K), od stycznia w drugim (2K) i tak dalej.
