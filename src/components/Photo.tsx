@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react';
 import { danePodgladu, odczytajPodglad } from '@/lib/podglad';
 import type { Zdjecie } from '@/lib/types';
 import { polozenie, srcSetCommons } from '@/lib/zdjecia';
@@ -58,6 +59,7 @@ export function Photo({
         <button
           type="button"
           className="photo__powieksz"
+          style={{ '--proporcja': zdjecie.width / zdjecie.height } as CSSProperties}
           data-podglad={podglad}
           aria-label={`Powiększ zdjęcie${alt ? `: ${alt}` : ''}`}
           aria-haspopup="dialog"

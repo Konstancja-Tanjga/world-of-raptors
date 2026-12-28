@@ -151,7 +151,9 @@ Kształt zdradza go nawet w półmroku: duża okrągła głowa, krótki, gruby d
 
 ### Żwirowiec łąkowy — *Glareola pratincola* (ang. Collared Pratincole)
 
-<margines>
+Żwirowiec to siewkowiec, który poluje w powietrzu. Łapie owady w locie, jak jaskółka, często w luźnych stadach nad mokradłami i polami; na ziemi biega krótko jak sieweczka. Gniazduje w koloniach, w płytkich dołkach na otwartym terenie, zwykle blisko wody, a zimuje w tropikalnej Afryce. W Marismas del Barbate żwirowce polują nad rozlewiskami wiosną i latem, a na zimę odlatują do Afryki.
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Collared_Pratincole_in_the_Ebro_Delta.jpg/960px-Collared_Pratincole_in_the_Ebro_Delta.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="640" oryginal="4896x3264" alt="Żwirowiec łąkowy stoi na suchej, piaszczystej ziemi; płowe gardło obrzeżone czarną linią, długie skrzydła i wcięty ogon" podpis="Żwirowiec łąkowy w delcie Ebro: krótkie nogi, długie skrzydła sięgające za ogon i krótki dziób z czerwoną nasadą" autor="BirdingInSpain" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:Collared_Pratincole_in_the_Ebro_Delta.jpg">
 </zdjecie>
@@ -159,9 +161,7 @@ Kształt zdradza go nawet w półmroku: duża okrągła głowa, krótki, gruby d
 <zdjecie src="https://upload.wikimedia.org/wikipedia/commons/3/31/Glareola_pratincola02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" width="960" height="720" oryginal="600x450" alt="Żwirowiec łąkowy leci na tle błękitnego nieba, ze spiczastymi skrzydłami uniesionymi w górę" podpis="Żwirowiec w locie: długie, spiczaste skrzydła i wcięty ogon, sylwetka rybitwy" autor="Daniel Pettersson" licencja="CC BY-SA 2.5" licencja-url="https://creativecommons.org/licenses/by-sa/2.5" strona="https://commons.wikimedia.org/wiki/File:Glareola_pratincola02.jpg">
 </zdjecie>
 
-</margines>
-
-Żwirowiec to siewkowiec, który poluje w powietrzu. Łapie owady w locie, jak jaskółka, często w luźnych stadach nad mokradłami i polami; na ziemi biega krótko jak sieweczka. Gniazduje w koloniach, w płytkich dołkach na otwartym terenie, zwykle blisko wody, a zimuje w tropikalnej Afryce. W Marismas del Barbate żwirowce polują nad rozlewiskami wiosną i latem, a na zimę odlatują do Afryki.
+</galeria>
 
 Systematycznie żwirowiec jest bliżej mew i rybitw niż biegusów: należy do mewowców. Kiedy patrzysz na niego w locie, to widać: długie, spiczaste skrzydła, głęboko wcięty ogon i lot rybitwy. Na ziemi wygląda jak krótkonoga sieweczka z dziobem jaskółki.
 

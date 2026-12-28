@@ -40,12 +40,6 @@ Kształt stopy zdradza specjalizację.
 
 <margines>
 
-<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Accipiter_nisus_kill.jpg/960px-Accipiter_nisus_kill.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="746" oryginal="1802x1401" alt="Mały szary jastrzębiowaty ptak z pomarańczowym okiem stoi na żwirze na zdobyczy, wokół leżą wyskubane pióra" podpis="Samiec krogulca skubie upolowanego ptaka: widać bardzo długie, cienkie nogi i palce" autor="Eddy Van 3000" licencja="CC BY-SA 2.0" licencja-url="https://creativecommons.org/licenses/by-sa/2.0" strona="https://commons.wikimedia.org/wiki/File:Accipiter_nisus_kill.jpg">
-</zdjecie>
-
-<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Booted_Eagle_%28Hieraaetus_pennatus%29_%2849815252166%29.jpg/960px-Booted_Eagle_%28Hieraaetus_pennatus%29_%2849815252166%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="677" oryginal="1994x1406" alt="Jasny orzeł z brązowymi skrzydłami siedzi na gałęzi, jego nogi są pokryte białymi piórami aż do żółtych palców" podpis="Orzełek włochaty (jasna odmiana): skoki opierzone aż do palców, czyli orzeł „w spodniach”" autor="Imran Shah from Islamabad, Pakistan" licencja="CC BY-SA 2.0" licencja-url="https://creativecommons.org/licenses/by-sa/2.0" strona="https://commons.wikimedia.org/wiki/File:Booted_Eagle_(Hieraaetus_pennatus)_(49815252166).jpg">
-</zdjecie>
-
 > Sowy też mają odwracalny palec zewnętrzny, jak rybołów. Przypomnienie w [module o sowach](../sowy/01-kim-sa-sowy.md).
 
 </margines>
@@ -59,6 +53,16 @@ Kształt stopy zdradza specjalizację.
 | **Gadożer** (*Circaetus gallicus*, ang. Short-toed Snake Eagle) | **krótkie, grube palce**, skok pokryty twardymi łuskami | mocne przytrzymanie węża; łuski utrudniają ukąszenie |
 | **Sępy**, np. sęp płowy (*Gyps fulvus*, ang. Griffon Vulture) | stosunkowo **słabe stopy, tępe szpony**, płaska stopa | chodzenie po ziemi i przytrzymywanie padliny, nie zabijanie |
 | **Orzełek włochaty** (*Aquila pennata*, na części list *Hieraaetus pennatus*, ang. Booted Eagle), **orzeł przedni** (*Aquila chrysaetos*, ang. Golden Eagle) | **skok opierzony aż do palców** („w spodniach”) | to cecha wspólna całej grupy orłów „w spodniach” (podrodzina *Aquilinae*); pióra mogą chronić przed zimnem i ugryzieniem, ale to raczej przypuszczenie niż wynik badań |
+
+<galeria>
+
+<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Accipiter_nisus_kill.jpg/960px-Accipiter_nisus_kill.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="746" oryginal="1802x1401" alt="Mały szary jastrzębiowaty ptak z pomarańczowym okiem stoi na żwirze na zdobyczy, wokół leżą wyskubane pióra" podpis="Samiec krogulca skubie upolowanego ptaka: widać bardzo długie, cienkie nogi i palce" autor="Eddy Van 3000" licencja="CC BY-SA 2.0" licencja-url="https://creativecommons.org/licenses/by-sa/2.0" strona="https://commons.wikimedia.org/wiki/File:Accipiter_nisus_kill.jpg">
+</zdjecie>
+
+<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Booted_Eagle_%28Hieraaetus_pennatus%29_%2849815252166%29.jpg/960px-Booted_Eagle_%28Hieraaetus_pennatus%29_%2849815252166%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="677" oryginal="1994x1406" alt="Jasny orzeł z brązowymi skrzydłami siedzi na gałęzi, jego nogi są pokryte białymi piórami aż do żółtych palców" podpis="Orzełek włochaty (jasna odmiana): skoki opierzone aż do palców, czyli orzeł „w spodniach”" autor="Imran Shah from Islamabad, Pakistan" licencja="CC BY-SA 2.0" licencja-url="https://creativecommons.org/licenses/by-sa/2.0" strona="https://commons.wikimedia.org/wiki/File:Booted_Eagle_(Hieraaetus_pennatus)_(49815252166).jpg">
+</zdjecie>
+
+</galeria>
 
 ## Dziób
 Dziób ptaka drapieżnego jest **haczykowaty**: górna szczęka zakrzywia się w ostry hak, którym ptak odrywa kawałki mięsa. Dziób to kość pokryta rogową pochewką, która stale rośnie i się ściera (w niewoli czasem trzeba ją przycinać).

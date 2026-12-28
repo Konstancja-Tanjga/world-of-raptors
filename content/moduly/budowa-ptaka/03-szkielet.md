@@ -73,7 +73,9 @@ Ptak chodzi więc na palcach, z piętą wysoko nad ziemią, tak jak pies czy kot
 
 ## Szyja, czaszka i oczy
 
-<margines>
+Ssaki mają prawie zawsze siedem kręgów szyjnych, a żyrafa tyle samo co mysz. Ptaki mają ich od kilkunastu do ponad dwudziestu; sowy czternaście. **Kręgi szyjne** ułożone w literę S pozwalają obrócić głowę daleko do tyłu, schować ją w ramionach w locie i wysunąć błyskawicznie do przodu.
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Aquila_audax_%28Wedge-tailed_Eagle%29_%2848719294161%29.jpg/960px-Aquila_audax_%28Wedge-tailed_Eagle%29_%2848719294161%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="640" oryginal="8688x5792" alt="Jasna czaszka ptaka z profilu, z wielkim okrągłym oczodołem i długim zakrzywionym dziobem, na czarnym tle" podpis="Czaszka orła klinosternego (zbiory Auckland Museum): oczodoły zajmują ogromną część głowy" autor="Auckland Museum Collections from Auckland, Aotearoa New Zealand" licencja="CC BY 2.0" licencja-url="https://creativecommons.org/licenses/by/2.0" strona="https://commons.wikimedia.org/wiki/File:Aquila_audax_(Wedge-tailed_Eagle)_(48719294161).jpg">
 </zdjecie>
@@ -81,9 +83,7 @@ Ptak chodzi więc na palcach, z piętą wysoko nad ziemią, tak jak pies czy kot
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bubo_virginianus_8zz.jpg/960px-Bubo_virginianus_8zz.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="730" oryginal="1000x760" alt="Czaszka sowy z boku: w oczodole tkwi szeroki kostny pierścień w kształcie krótkiej rury, przed nim zakrzywiony dziób" podpis="Czaszka amerykańskiego puchacza wirginijskiego: w oczodole tkwi kostna rura, czyli pierścień twardówkowy, który trzyma oko jak tubus lunety" autor="Photo by David J. Stang" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:Bubo_virginianus_8zz.jpg">
 </zdjecie>
 
-</margines>
-
-Ssaki mają prawie zawsze siedem kręgów szyjnych, a żyrafa tyle samo co mysz. Ptaki mają ich od kilkunastu do ponad dwudziestu; sowy czternaście. **Kręgi szyjne** ułożone w literę S pozwalają obrócić głowę daleko do tyłu, schować ją w ramionach w locie i wysunąć błyskawicznie do przodu.
+</galeria>
 
 **Czaszka** jest zbudowana z cienkich, zrośniętych kości, a największą jej część zajmują **oczodoły**. Oko ptaka drapieżnego jest tak duże, że ledwie się w nich mieści, i usztywnia je **pierścień twardówkowy**: kilkanaście cienkich kostnych płytek w ścianie oka, ułożonych jak dachówki. U sów pierścień jest wydłużony w rurkę, dlatego ich oczy w ogóle się nie obracają (zobacz [A8 · Oczy, szpony i dziób](../swiat-sow/03-oczy-szpony-i-dziob.md)).
 

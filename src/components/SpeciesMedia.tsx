@@ -8,7 +8,7 @@ import { NazwaPtaka } from './NazwaPtaka';
 
 /** A plate is as wide as a lesson's gallery: the main photo takes two thirds of it, each other photo one third. */
 const rozmiaryPlanszy = (i: number, ile: number) =>
-  ile === 1 ? '(min-width: 76rem) 57rem, 100vw' : i === 0 ? '(min-width: 76rem) 38rem, (min-width: 38rem) 66vw, 100vw' : '(min-width: 76rem) 19rem, (min-width: 38rem) 33vw, 100vw';
+  ile === 1 ? '(min-width: 84rem) 65rem, 100vw' : i === 0 ? '(min-width: 84rem) 43rem, (min-width: 38rem) 66vw, 100vw' : '(min-width: 84rem) 22rem, (min-width: 38rem) 33vw, 100vw';
 
 /**
  * A field-guide plate for one species: the reference photos (in flight first

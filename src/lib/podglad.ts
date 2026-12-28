@@ -89,18 +89,18 @@ export function kierunekKlawisza(klawisz: string): -1 | 0 | 1 {
 }
 
 /**
- * `sizes` for a lesson photo, approximate: the margin is 20rem from about
- * 76rem of window (70rem of article with the page's gutters) and 13 to 20rem
+ * `sizes` for a lesson photo, approximate: the margin is 28rem from about
+ * 84rem of window (78rem of article with the page's gutters) and 13 to 28rem
  * below that (it narrows again when the contents column appears, see
- * globals.css); a gallery spans the text and the margin, 57.5rem at most,
+ * globals.css); a gallery spans the text and the margin, 65.5rem at most,
  * and each photo asks for its column's share (the main one of three, two
  * thirds). The smallest Commons step is 960 px anyway, so this only decides
  * when a sharper one is worth fetching. A photo outside a gallery is taken
  * to be in the margin, where every lesson photo outside one stands.
  */
 export function rozmiaryZdjecia(miejsce: 'margines' | { galeria: number }): string {
-  if (miejsce === 'margines') return '(min-width: 76rem) 20rem, (min-width: 56rem) 13rem, 100vw';
+  if (miejsce === 'margines') return '(min-width: 84rem) 28rem, (min-width: 56rem) 20rem, 100vw';
   const ile = miejsce.galeria;
   const kolumny = ile <= 1 ? 1 : ile === 3 ? 1.5 : ile <= 4 ? 2 : 3;
-  return `(min-width: 76rem) ${Math.round(57 / kolumny)}rem, (min-width: 56rem) ${Math.round(50 / kolumny)}rem, 100vw`;
+  return `(min-width: 84rem) ${Math.round(65 / kolumny)}rem, (min-width: 56rem) ${Math.round(57 / kolumny)}rem, 100vw`;
 }

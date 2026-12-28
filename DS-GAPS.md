@@ -104,10 +104,10 @@ Rzeczy, których design system nie pokrywa, a których ten projekt potrzebował.
 
 - **Po co sięgnęłam:** zdjęcia w lekcjach (pióra, szpony, cechy do rozpoznania) stały w marginesie `ArticleMargin`, który ma stałe 13rem (208 px). Na takim zdjęciu nie widać krawędzi lotki ani plamki na skrzydle. Do tego cała siatka Article ma stałą szerokość (36 + 13 + 11rem) i stoi przy lewej krawędzi.
 - **Co zbudowałam lokalnie:**
-  - `.lekcja .bh-article__grid` dostaje `--bh-article-margin` od 13 do 20rem, zależnie od miejsca, które artykuł ma poza pełną miarą tekstu (`clamp()` z `cqi`, `globals.css`). Tekst nigdy się nie zwęża. Strona lekcji jest tak szeroka jak artykuł, więc stoi na środku.
-  - Znacznik `<galeria>` i plansze gatunków sięgają przez tekst i margines (`margin-right` liczony z `--bh-article-margin` i `--bh-article-gutter`), tak jak robi to sam `ArticleMargin`.
+  - `.lekcja .bh-article__grid` dostaje `--bh-article-margin` od 13 do 28rem, zależnie od miejsca, które artykuł ma poza pełną miarą tekstu (`clamp()` z `cqi`, `globals.css`). Tekst nigdy się nie zwęża. Strona lekcji jest tak szeroka jak artykuł, więc stoi na środku.
+  - Znacznik `<galeria>`, plansze gatunków, modele 3D, sceny, ćwiczenia i tabele (poza tabelą, przed którą stoi notatka z marginesu) sięgają przez tekst i margines (`margin-right` liczony z `--bh-article-margin` i `--bh-article-gutter`), tak jak robi to sam `ArticleMargin`.
 - **Co robi gorzej:**
-  - `--bh-article-margin` to wewnętrzna zmienna komponentu, a nie wersjonowane API. To jedyne miejsce, w którym produkt ustawia coś na klasie `bh-*`. Jeśli Big Hat zmieni jej nazwę, kolumna marginesu wróci do 13rem bez żadnego błędu, a galerie i plansze, które czytają naszą wartość, sięgną do 7rem za daleko. Po każdej aktualizacji Big Hat trzeba sprawdzić tę regułę w `globals.css`.
+  - `--bh-article-margin` to wewnętrzna zmienna komponentu, a nie wersjonowane API. To jedyne miejsce, w którym produkt ustawia coś na klasie `bh-*`. Jeśli Big Hat zmieni jej nazwę, kolumna marginesu wróci do 13rem bez żadnego błędu, a galerie i plansze, które czytają naszą wartość, sięgną do 15rem za daleko. Po każdej aktualizacji Big Hat trzeba sprawdzić tę regułę w `globals.css`.
   - Article nie wie o rycinach szerszych niż tekst, więc odstęp przed nimi (`clear: right`) zależy od notatek w marginesie nad nimi.
 - **Pytanie do design systemu:** czy Article nie powinien mieć propu szerokości marginesu (albo wariantu „ilustrowany”) i slotu na rycinę na całą szerokość treści (`ArticleFigure` z `span="text" | "text+margin"`)?
 

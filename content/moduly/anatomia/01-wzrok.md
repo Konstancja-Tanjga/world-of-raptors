@@ -4,7 +4,13 @@ Dla dziennego ptaka drapieżnego wzrok jest najważniejszym zmysłem. Myszołów
 
 ## Duże oczy w małej głowie
 
-<margines>
+- Oczy ptaków drapieżnych są **bardzo duże w stosunku do głowy**. U dużych orłów gałka oczna jest w wartościach bezwzględnych podobnej wielkości jak ludzka, choć cały ptak waży kilkanaście razy mniej od człowieka.
+- Oko nie jest kuliste, tylko spłaszczone lub (u sów) wydłużone jak rurka. Utrzymuje je w kształcie **pierścień twardówkowy**, czyli pierścień drobnych kostek w ścianie oka.
+- Ptaki drapieżne **słabo ruszają oczami** w oczodołach. Zamiast tego ruszają głową: stąd charakterystyczne kiwanie i przekrzywianie głowy przed atakiem. Ruch głowy pomaga też ocenić odległość.
+- Nad okiem wystaje **wał nadoczodołowy** (kostny „daszek”). Daje ptakowi „groźne spojrzenie” i prawdopodobnie osłania oko przed słońcem i uszkodzeniem.
+- Jak wszystkie ptaki, drapieżne mają **migotkę**, półprzezroczystą trzecią powiekę, która przesuwa się poziomo, nawilża i chroni oko, np. w chwili uderzenia w zdobycz albo przy karmieniu młodych.
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Aquila_audax_%28Wedge-tailed_Eagle%29_%2848719294161%29.jpg/960px-Aquila_audax_%28Wedge-tailed_Eagle%29_%2848719294161%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="640" oryginal="8688x5792" alt="Jasna czaszka ptaka z profilu, z wielkim okrągłym oczodołem i długim zakrzywionym dziobem, na czarnym tle" podpis="Czaszka orła klinosternego (zbiory Auckland Museum): oczodoły zajmują ogromną część głowy" autor="Auckland Museum Collections from Auckland, Aotearoa New Zealand" licencja="CC BY 2.0" licencja-url="https://creativecommons.org/licenses/by/2.0" strona="https://commons.wikimedia.org/wiki/File:Aquila_audax_(Wedge-tailed_Eagle)_(48719294161).jpg">
 </zdjecie>
@@ -15,13 +21,7 @@ Dla dziennego ptaka drapieżnego wzrok jest najważniejszym zmysłem. Myszołów
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Golden_eagle_capture-_mid_blink_nictitating_membrane_%2855082010211%29.jpg/960px-Golden_eagle_capture-_mid_blink_nictitating_membrane_%2855082010211%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="640" oryginal="8030x5356" alt="Głowa orła przedniego z bliska, oko przykryte mlecznobiałą, półprzezroczystą błoną" podpis="Orzeł przedni w trakcie mrugnięcia: półprzezroczysta migotka zasłania oko od przodu ku tyłowi" autor="YellowstoneNPS" licencja="Public domain" licencja-url="" strona="https://commons.wikimedia.org/wiki/File:Golden_eagle_capture-_mid_blink_nictitating_membrane_(55082010211).jpg">
 </zdjecie>
 
-</margines>
-
-- Oczy ptaków drapieżnych są **bardzo duże w stosunku do głowy**. U dużych orłów gałka oczna jest w wartościach bezwzględnych podobnej wielkości jak ludzka, choć cały ptak waży kilkanaście razy mniej od człowieka.
-- Oko nie jest kuliste, tylko spłaszczone lub (u sów) wydłużone jak rurka. Utrzymuje je w kształcie **pierścień twardówkowy**, czyli pierścień drobnych kostek w ścianie oka.
-- Ptaki drapieżne **słabo ruszają oczami** w oczodołach. Zamiast tego ruszają głową: stąd charakterystyczne kiwanie i przekrzywianie głowy przed atakiem. Ruch głowy pomaga też ocenić odległość.
-- Nad okiem wystaje **wał nadoczodołowy** (kostny „daszek”). Daje ptakowi „groźne spojrzenie” i prawdopodobnie osłania oko przed słońcem i uszkodzeniem.
-- Jak wszystkie ptaki, drapieżne mają **migotkę**, półprzezroczystą trzecią powiekę, która przesuwa się poziomo, nawilża i chroni oko, np. w chwili uderzenia w zdobycz albo przy karmieniu młodych.
+</galeria>
 
 ## Dlaczego obraz jest tak ostry?
 

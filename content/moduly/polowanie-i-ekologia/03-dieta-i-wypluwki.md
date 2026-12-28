@@ -39,7 +39,13 @@ Dlatego klasyczny rozbiór wypluwek dotyczy przede wszystkim **sów**: płomykó
 
 ### Co widać w wypluwce
 
-<margines>
+- **Czaszki i żuchwy gryzoni**: po zębach da się odróżnić norniki, myszy, nornice, ryjówki (u ryjówek czubki zębów są czerwonobrązowe).
+- **Pióra i kości ptaków**: rozpoznanie gatunku jest trudniejsze.
+- **Pancerzyki chrząszczy, szczęki szarańczaków**: typowe dla pustułki, pustułeczki, kobuza.
+- **Łuski ryb i kości ryb**: rybołów, bielik.
+- Czasem **obrączki** ptaków, które pozwalają dokładnie określić ofiarę.
+
+<galeria>
 
 <zdjecie src="https://upload.wikimedia.org/wikipedia/commons/6/68/Craneo-Microtus_arvalis_asturianus-Lateralis.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" width="960" height="605" oryginal="640x403" alt="Jasna czaszka małego gryzonia z profilu z długimi pomarańczowawymi siekaczami" podpis="Czaszka nornika zwyczajnego z boku: duże, zakrzywione siekacze i płaskie zęby trzonowe, po których rozpoznaje się go w wypluwce" autor="José-Manuel Benito" licencja="CC BY-SA 2.5" licencja-url="https://creativecommons.org/licenses/by-sa/2.5" strona="https://commons.wikimedia.org/wiki/File:Craneo-Microtus_arvalis_asturianus-Lateralis.jpg">
 </zdjecie>
@@ -47,13 +53,7 @@ Dlatego klasyczny rozbiór wypluwek dotyczy przede wszystkim **sów**: płomykó
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Owl_Pellet_-_Flickr_-_gailhampshire.jpg/960px-Owl_Pellet_-_Flickr_-_gailhampshire.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="778" oryginal="1140x924" alt="Okrągła grudka szarej sierści z wystającymi drobnymi białymi kośćmi leży na ściętym pniu" podpis="Wypluwka sowy na pniu: spomiędzy szarej sierści wystają białe kości drobnych ssaków" autor="gailhampshire from Cradley, Malvern, U.K" licencja="CC BY 2.0" licencja-url="https://creativecommons.org/licenses/by/2.0" strona="https://commons.wikimedia.org/wiki/File:Owl_Pellet_-_Flickr_-_gailhampshire.jpg">
 </zdjecie>
 
-</margines>
-
-- **Czaszki i żuchwy gryzoni**: po zębach da się odróżnić norniki, myszy, nornice, ryjówki (u ryjówek czubki zębów są czerwonobrązowe).
-- **Pióra i kości ptaków**: rozpoznanie gatunku jest trudniejsze.
-- **Pancerzyki chrząszczy, szczęki szarańczaków**: typowe dla pustułki, pustułeczki, kobuza.
-- **Łuski ryb i kości ryb**: rybołów, bielik.
-- Czasem **obrączki** ptaków, które pozwalają dokładnie określić ofiarę.
+</galeria>
 
 ## 3. Inne metody
 

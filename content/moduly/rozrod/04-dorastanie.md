@@ -15,16 +15,6 @@ Pisklęta ptaków drapieżnych to **gniazdowniki**: przez tygodnie zostają w gn
 
 Rozwój przebiega podobnie u wszystkich gatunków, różni się tylko tempem:
 
-<margines>
-
-<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Haliaeetus-albicilla.jpg/960px-Haliaeetus-albicilla.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="805" oryginal="1625x1362" alt="Szare, puchate pisklę bielika siedzi w płaskim gnieździe z patyków na tle stepu" podpis="Pisklę bielika w drugim, szarym puchu (Ukraina, Rezerwat Czarnomorski)" autor="Yu Moskalenko" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:Haliaeetus-albicilla.jpg">
-</zdjecie>
-
-<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Buteo_nestling_juedischer_Friedhof.JPG/960px-Buteo_nestling_juedischer_Friedhof.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="724" oryginal="3030x2286" alt="Dwa młode myszołowy z białym puchem na głowie i brązowymi piórami na skrzydłach" podpis="Młode myszołowy w etapie „łaciatym”: spod puchu wyrastają pióra (Berlin)" autor="J. Dietrich" licencja="CC BY-SA 3.0" licencja-url="https://creativecommons.org/licenses/by-sa/3.0" strona="https://commons.wikimedia.org/wiki/File:Buteo_nestling_juedischer_Friedhof.JPG">
-</zdjecie>
-
-</margines>
-
 | Etap | Co widać (np. na kamerze) |
 |---|---|
 | **Pierwsze dni** | pierwszy, cienki, zwykle biały puch; samica prawie cały czas **ogrzewa** pisklęta; karmi je drobnymi kawałkami mięsa z dzioba |
@@ -33,17 +23,21 @@ Rozwój przebiega podobnie u wszystkich gatunków, różni się tylko tempem:
 | **Trening** | machanie skrzydłami, podskoki na brzegu gniazda; u orłów i sów młode wychodzą na gałęzie obok gniazda |
 | **Wylot** | pierwszy lot; młode często wraca do gniazda na nocleg i po pokarm |
 
+<galeria>
+
+<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Haliaeetus-albicilla.jpg/960px-Haliaeetus-albicilla.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="805" oryginal="1625x1362" alt="Szare, puchate pisklę bielika siedzi w płaskim gnieździe z patyków na tle stepu" podpis="Pisklę bielika w drugim, szarym puchu (Ukraina, Rezerwat Czarnomorski)" autor="Yu Moskalenko" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:Haliaeetus-albicilla.jpg">
+</zdjecie>
+
+<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Buteo_nestling_juedischer_Friedhof.JPG/960px-Buteo_nestling_juedischer_Friedhof.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="724" oryginal="3030x2286" alt="Dwa młode myszołowy z białym puchem na głowie i brązowymi piórami na skrzydłach" podpis="Młode myszołowy w etapie „łaciatym”: spod puchu wyrastają pióra (Berlin)" autor="J. Dietrich" licencja="CC BY-SA 3.0" licencja-url="https://creativecommons.org/licenses/by-sa/3.0" strona="https://commons.wikimedia.org/wiki/File:Buteo_nestling_juedischer_Friedhof.JPG">
+</zdjecie>
+
+</galeria>
+
 Czas od wyklucia do wylotu jest mniej więcej tym dłuższy, im większy ptak:
 
 <margines>
 
-<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Haliaeetus_albicilla_-Littleisland%2C_Norway_-juvenile-8a_%282%29.jpg/960px-Haliaeetus_albicilla_-Littleisland%2C_Norway_-juvenile-8a_%282%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="751" oryginal="1024x801" alt="Młody, ciemnobrązowy bielik z szeroko rozłożonymi skrzydłami na gnieździe przy skale" podpis="Młody bielik ćwiczy machanie skrzydłami na gnieździe przed wylotem (Norwegia)" autor="Littleisland lighthouse" licencja="CC BY-SA 2.0" licencja-url="https://creativecommons.org/licenses/by-sa/2.0" strona="https://commons.wikimedia.org/wiki/File:Haliaeetus_albicilla_-Littleisland,_Norway_-juvenile-8a_(2).jpg">
-</zdjecie>
-
 > Sokolnicy i badacze często płeć piskląt sokoła wędrownego poznają po **grubości nóg**: samice, które urosną większe, mają wyraźnie grubsze skoki już w gnieździe. To dlatego przy obrączkowaniu dobiera się dla nich większe obrączki.
-
-<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Peregrine_hatchling_%283575868738%29.jpg/960px-Peregrine_hatchling_%283575868738%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="480" oryginal="2940x1470" alt="Puchate białe pisklę sokoła trzymane w dłoni w rękawicy" podpis="Pisklę sokoła wędrownego w dłoni badacza podczas obrączkowania na wieżowcu w Toronto" autor="Matt MacGillivray from Toronto, Canada" licencja="CC BY 2.0" licencja-url="https://creativecommons.org/licenses/by/2.0" strona="https://commons.wikimedia.org/wiki/File:Peregrine_hatchling_(3575868738).jpg">
-</zdjecie>
 
 </margines>
 
@@ -55,6 +49,16 @@ Czas od wyklucia do wylotu jest mniej więcej tym dłuższy, im większy ptak:
 | **Orlik krzykliwy** | ok. 8 tygodni |
 | **Bielik**, **orzeł przedni** | ok. 10–12 tygodni |
 | **Sęp płowy**, **sęp kasztanowaty** | ok. 3,5–4 miesięcy |
+
+<galeria>
+
+<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Haliaeetus_albicilla_-Littleisland%2C_Norway_-juvenile-8a_%282%29.jpg/960px-Haliaeetus_albicilla_-Littleisland%2C_Norway_-juvenile-8a_%282%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="751" oryginal="1024x801" alt="Młody, ciemnobrązowy bielik z szeroko rozłożonymi skrzydłami na gnieździe przy skale" podpis="Młody bielik ćwiczy machanie skrzydłami na gnieździe przed wylotem (Norwegia)" autor="Littleisland lighthouse" licencja="CC BY-SA 2.0" licencja-url="https://creativecommons.org/licenses/by-sa/2.0" strona="https://commons.wikimedia.org/wiki/File:Haliaeetus_albicilla_-Littleisland,_Norway_-juvenile-8a_(2).jpg">
+</zdjecie>
+
+<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Peregrine_hatchling_%283575868738%29.jpg/960px-Peregrine_hatchling_%283575868738%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="480" oryginal="2940x1470" alt="Puchate białe pisklę sokoła trzymane w dłoni w rękawicy" podpis="Pisklę sokoła wędrownego w dłoni badacza podczas obrączkowania na wieżowcu w Toronto" autor="Matt MacGillivray from Toronto, Canada" licencja="CC BY 2.0" licencja-url="https://creativecommons.org/licenses/by/2.0" strona="https://commons.wikimedia.org/wiki/File:Peregrine_hatchling_(3575868738).jpg">
+</zdjecie>
+
+</galeria>
 
 ## Po wylocie: szkoła latania i polowania
 Wylot nie oznacza samodzielności. Przez kolejne tygodnie młode zostają w terytorium rodziców i **nadal są karmione**. To **okres zależności po wylocie**.

@@ -119,7 +119,14 @@ Status: wędrowny.
 
 ### Jasny orzełek czy ścierwnik?
 
-<margines>
+| Cecha | Orzełek włochaty | Ścierwnik |
+|---|---|---|
+| Ogon | prosto ścięty, szarawy | klinowaty, biały |
+| Wielkość | jak myszołów | wyraźnie większy |
+| Głowa | brązowawa, pierzasta | naga, żółta twarz |
+| Od przodu | białe „światła do lądowania” | — |
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Booted_Eagle_%28Hieraaetus_pennatus%29_%2853435153609%29.jpg/960px-Booted_Eagle_%28Hieraaetus_pennatus%29_%2853435153609%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="720" oryginal="2000x1500" alt="Orzełek w locie od spodu: biały tułów i przód skrzydeł, czarne lotki na tylnej krawędzi i końcach skrzydeł" podpis="Jasny orzełek włochaty: kremowobiały spód, czarne lotki i prosto ścięty, jaśniejszy ogon" autor="Birds of Gilgit-Baltistan from Aliabad, Hunza, Pakistan" licencja="CC BY-SA 2.0" licencja-url="https://creativecommons.org/licenses/by-sa/2.0" strona="https://commons.wikimedia.org/wiki/File:Booted_Eagle_(Hieraaetus_pennatus)_(53435153609).jpg">
 </zdjecie>
@@ -127,14 +134,7 @@ Status: wędrowny.
 <zdjecie src="https://upload.wikimedia.org/wikipedia/commons/2/22/Egyptian_Vulture_%28Neophron_percnopterus%29_-_Flickr_-_Lip_Kee_%282%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" width="960" height="768" oryginal="800x640" alt="Biało-czarny ścierwnik w locie od spodu, z klinowatym ogonem i żółtą głową" podpis="Dorosły ścierwnik: biało-czarny jak jasny orzełek, ale z klinowatym białym ogonem i żółtą twarzą" autor="Lip Kee from Singapore, Republic of Singapore" licencja="CC BY-SA 2.0" licencja-url="https://creativecommons.org/licenses/by-sa/2.0" strona="https://commons.wikimedia.org/wiki/File:Egyptian_Vulture_(Neophron_percnopterus)_-_Flickr_-_Lip_Kee_(2).jpg">
 </zdjecie>
 
-</margines>
-
-| Cecha | Orzełek włochaty | Ścierwnik |
-|---|---|---|
-| Ogon | prosto ścięty, szarawy | klinowaty, biały |
-| Wielkość | jak myszołów | wyraźnie większy |
-| Głowa | brązowawa, pierzasta | naga, żółta twarz |
-| Od przodu | białe „światła do lądowania” | — |
+</galeria>
 
 ### Jasny orzełek czy gadożer?
 Gadożer jest dużo większy, nie ma kontrastu „biały spód / czarne lotki” (lotki jasne z prążkami), ma ciemną głowę i zawisa. Orzełek: czarne lotki, kompaktowy, nie zawisa długo.

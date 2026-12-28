@@ -22,7 +22,9 @@ Zanim zapytasz „jaki to gatunek?”, zapytaj **„z jakiej to grupy?”**. Gru
 | **Sokoły** | **spiczaste**, bez „palców” | średni do długiego | krótka | pustułka, kobuz, sokół wędrowny |
 | **Rybołów** | długie, wąskie, wygięte w **„M”** | krótki | mała | rybołów |
 
-<margines>
+\* Trzmielojad ma podobną sylwetkę do myszołowa, ale dłuższy ogon i małą, wysuniętą głowę. Szczegóły w [module o Polsce](../polska/02-gatunki-i-pary.md).
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Buitre_leonado_en_los_Montes_de_Oca_de_Burgos.jpg/960px-Buitre_leonado_en_los_Montes_de_Oca_de_Burgos.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="640" oryginal="3203x2135" alt="Sęp płowy szybujący, widziany od spodu, na tle jasnego nieba" podpis="Sęp płowy od spodu: ogromne, szerokie skrzydła z głębokimi „palcami”, bardzo krótki ogon i mała głowa" autor="Luis Martín Martín" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:Buitre_leonado_en_los_Montes_de_Oca_de_Burgos.jpg">
 </zdjecie>
@@ -36,9 +38,7 @@ Zanim zapytasz „jaki to gatunek?”, zapytaj **„z jakiej to grupy?”**. Gru
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Falco_peregrinus_-England_-flying-8_%282%29.jpg/960px-Falco_peregrinus_-England_-flying-8_%282%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="640" oryginal="3655x2436" alt="Sokół wędrowny w locie od spodu na tle błękitnego nieba" podpis="Sokół wędrowny: spiczaste skrzydła bez „palców”, typowe dla sokołów" autor="Steve Childs" licencja="CC BY 2.0" licencja-url="https://creativecommons.org/licenses/by/2.0" strona="https://commons.wikimedia.org/wiki/File:Falco_peregrinus_-England_-flying-8_(2).jpg">
 </zdjecie>
 
-</margines>
-
-\* Trzmielojad ma podobną sylwetkę do myszołowa, ale dłuższy ogon i małą, wysuniętą głowę. Szczegóły w [module o Polsce](../polska/02-gatunki-i-pary.md).
+</galeria>
 
 ## Proporcje zamiast rozmiaru
 Rozmiar na niebie jest bardzo zwodniczy: bez punktu odniesienia duży ptak daleko wygląda jak mały ptak blisko. Dlatego zapamiętuj **proporcje**, np.:
