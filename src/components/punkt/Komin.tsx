@@ -62,7 +62,7 @@ export function Komin({ ptak, ile: wzor }: { ptak: PtakPunktu; ile: number }) {
         const kat = b.faza + b.omega * t;
         const h = (b.wysokosc + t * 0.01) % 1;
         const x = szer * (0.5 + (h - 0.5) * 0.12) + Math.cos(kat) * b.promien * szer;
-        const y = wys * (0.9 - h * 0.8) + Math.sin(kat) * b.promien * szer * 0.22;
+        const y = wys * (0.9 - h * 0.8) + Math.sin(kat) * b.promien * wys * 0.29;
         const { poza, przechyl } = pozaPtaka(ptak.id, 'szybuje', t + b.pora);
         ctx.fillStyle = sprawdzony && i < 10 ? akcent : kolor;
         rysujPtaka(ctx, dpr, ptak.id, poza, x, y, kat + Math.PI / 2, rozp * b.skala * (0.8 + h * 0.4), przechyl + 0.35);
