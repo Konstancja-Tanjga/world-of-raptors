@@ -115,6 +115,8 @@ src/
    ```
    Na szerokim ekranie notatka stoi obok akapitu, na wąskim nad nim. Nagłówki `##` tworzą spis treści lekcji, więc pisz je zwykłym tekstem, bez pogrubień i linków.
 
+   Na marginesie stawiaj jedno zdjęcie: kilka pod sobą jest dłuższych niż tekst obok i zostawia pustą plamę przed następną sekcją. Dwa i więcej wstaw w `<galeria>`.
+
    Zdjęcia, które trzeba zobaczyć duże albo obok siebie (pióro sowy przy piórze myszołowa, czaszka, kolejne etapy), wstaw w `<galeria>`: od jednego do sześciu znaczników `<zdjecie>` i nic poza nimi. Galeria sięga przez tekst i margines i zaczyna się pod notatkami z marginesu, więc wstaw ją po akapicie, do którego należy notatka, albo na początku sekcji:
    ```
    <galeria>

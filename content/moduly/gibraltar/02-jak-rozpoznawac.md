@@ -14,7 +14,12 @@ Nad cieśniną ptaki są zwykle **wysoko, pod światło i w ruchu**. Kolory czę
 
 ### 1. Sylwetka (proporcje)
 
-<margines>
+- **Skrzydła:** długie i wąskie (kanie, błotniaki), szerokie jak „deska” (sępy, orły), krótkie i zaokrąglone (krogulec), ostre i sierpowate (sokoły).
+- **„Palce”:** ile wyraźnie rozcapierzonych lotek na końcu skrzydła? Sępy i orły — dużo, głębokie; sokoły — brak (ostry koniec).
+- **Ogon:** wcięty (kanie), klinowaty (ścierwnik), prosto ścięty (orzełek), długi (trzmielojad, błotniaki), krótki (sępy).
+- **Głowa:** wysunięta i mała (trzmielojad), duża i „sowia” (gadożer), prawie niewidoczna (sępy — krótka szyja wciągnięta).
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Circaetus_gallicus_01.jpg/960px-Circaetus_gallicus_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="638" oryginal="3008x2000" alt="Zbliżenie głowy gadożera z dużymi żółtymi oczami i jasnym, prążkowanym upierzeniem" podpis="Głowa gadożera: duża, okrągła, „sowia”, z jaskrawożółtymi oczami" autor="MarioM" licencja="CC BY-SA 3.0" licencja-url="https://creativecommons.org/licenses/by-sa/3.0" strona="https://commons.wikimedia.org/wiki/File:Circaetus_gallicus_01.jpg">
 </zdjecie>
@@ -22,12 +27,7 @@ Nad cieśniną ptaki są zwykle **wysoko, pod światło i w ruchu**. Kolory czę
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Egyptian_Vulture_%2849643401142%29.jpg/960px-Egyptian_Vulture_%2849643401142%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="720" oryginal="2048x1536" alt="Ciemnobrązowy ptak drapieżny w locie z rozcapierzonymi lotkami i klinowatym ogonem" podpis="Młody ścierwnik: cały ciemnobrązowy, ale już z klinowatym ogonem, cechą na każdy wiek" autor="Mike Prince from Bangalore, India" licencja="CC BY 2.0" licencja-url="https://creativecommons.org/licenses/by/2.0" strona="https://commons.wikimedia.org/wiki/File:Egyptian_Vulture_(49643401142).jpg">
 </zdjecie>
 
-</margines>
-
-- **Skrzydła:** długie i wąskie (kanie, błotniaki), szerokie jak „deska” (sępy, orły), krótkie i zaokrąglone (krogulec), ostre i sierpowate (sokoły).
-- **„Palce”:** ile wyraźnie rozcapierzonych lotek na końcu skrzydła? Sępy i orły — dużo, głębokie; sokoły — brak (ostry koniec).
-- **Ogon:** wcięty (kanie), klinowaty (ścierwnik), prosto ścięty (orzełek), długi (trzmielojad, błotniaki), krótki (sępy).
-- **Głowa:** wysunięta i mała (trzmielojad), duża i „sowia” (gadożer), prawie niewidoczna (sępy — krótka szyja wciągnięta).
+</galeria>
 
 ### 2. Sposób lotu
 

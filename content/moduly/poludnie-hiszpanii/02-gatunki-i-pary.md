@@ -91,7 +91,10 @@ Status: osiadły, rzadki.
 
 ## C. Sęp kasztanowaty w Sierra Morena
 
-<margines>
+Pełna karta: [moduł o cieśninie, sekcja D](../gibraltar/03-gatunki-i-pary.md). W cieśninie jest rzadkością, ale w **Sierra Morena** (Andújar, Hornachuelos) gniazduje w koloniach **na drzewach**, nie na skałach jak sęp płowy.
+- **Klucz:** jednolicie ciemny, skrzydła **płasko jak deska**, lekko klinowaty ogon.
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/6_Aegypius_monachus%2C_2_Gyps_fulvus.jpg/960px-6_Aegypius_monachus%2C_2_Gyps_fulvus.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="720" oryginal="1024x768" alt="Kilka dużych, ciemnych sępów stoi na zielonym pastwisku we mgle, między nimi dwa jaśniejsze" podpis="Sześć ciemnych sępów kasztanowatych i dwa jaśniejsze sępy płowe na pastwisku na północ od Madrytu" autor="antlewis" licencja="CC BY 2.0" licencja-url="https://creativecommons.org/licenses/by/2.0" strona="https://commons.wikimedia.org/wiki/File:6_Aegypius_monachus,_2_Gyps_fulvus.jpg">
 </zdjecie>
@@ -99,10 +102,7 @@ Status: osiadły, rzadki.
 <zdjecie src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Aegypius_monachus_%28RPS_27-08-2023%29_buitre_negro.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" width="960" height="1559" oryginal="718x1166" alt="Ciemna sylwetka sępa w locie od spodu na tle jasnego nieba, z długimi, prostymi skrzydłami" podpis="Sęp kasztanowaty od spodu: jednolicie ciemny, skrzydła szerokie jak deska" autor="Raimundo Pastor" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:Aegypius_monachus_(RPS_27-08-2023)_buitre_negro.png">
 </zdjecie>
 
-</margines>
-
-Pełna karta: [moduł o cieśninie, sekcja D](../gibraltar/03-gatunki-i-pary.md). W cieśninie jest rzadkością, ale w **Sierra Morena** (Andújar, Hornachuelos) gniazduje w koloniach **na drzewach**, nie na skałach jak sęp płowy.
-- **Klucz:** jednolicie ciemny, skrzydła **płasko jak deska**, lekko klinowaty ogon.
+</galeria>
 
 ---
 

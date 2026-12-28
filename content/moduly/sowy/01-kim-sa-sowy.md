@@ -12,7 +12,12 @@ Sowy nie są blisko spokrewnione z dziennymi ptakami drapieżnymi. Podobne szpon
 
 ### 1. Słuch
 
-<margines>
+- **Szlara**, czyli okrągła lub sercowata „twarz”, działa jak antena satelitarna: kieruje dźwięk do uszu.
+- U wielu sów (np. płomykówki, uszatki, włochatki) **otwory uszne leżą niesymetrycznie**, jeden wyżej, drugi niżej. Dźwięk dociera do każdego ucha w nieco innym czasie, dzięki czemu sowa określa położenie źródła w pionie i w poziomie.
+- Płomykówka potrafi upolować mysz w **zupełnej ciemności**, wyłącznie słuchem.
+- „Uszy” puchacza czy uszatki to **pióra**, nie uszy. Służą do komunikacji i maskowania.
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Schleiereule_-_Flickr_-_Konrads_Bilderwerkstatt.jpg/960px-Schleiereule_-_Flickr_-_Konrads_Bilderwerkstatt.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="640" oryginal="4396x2931" alt="Płomykówka patrząca w obiektyw: biała, sercowata twarz obrzeżona brązową obwódką, ciemne oczy" podpis="Szlara płomykówki: sercowata „antena” z piór, która kieruje dźwięk do ukrytych uszu" autor="Konrads Bilderwerkstatt" licencja="CC BY 2.0" licencja-url="https://creativecommons.org/licenses/by/2.0" strona="https://commons.wikimedia.org/wiki/File:Schleiereule_-_Flickr_-_Konrads_Bilderwerkstatt.jpg">
 </zdjecie>
@@ -20,12 +25,7 @@ Sowy nie są blisko spokrewnione z dziennymi ptakami drapieżnymi. Podobne szpon
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Waldohreule_%28Asio_otus%29_Gesichtsschleier.jpg/960px-Waldohreule_%28Asio_otus%29_Gesichtsschleier.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="1050" oryginal="1541x1685" alt="Zbliżenie głowy uszatki z dwoma długimi pęczkami piór na czubku głowy i jaskrawopomarańczowymi oczami" podpis="Uszatka: sterczące „uszy” to tylko pęczki piór; widać też szlarę i pomarańczowe oczy" autor="BS Thurner Hof" licencja="CC BY-SA 3.0" licencja-url="http://creativecommons.org/licenses/by-sa/3.0/" strona="https://commons.wikimedia.org/wiki/File:Waldohreule_(Asio_otus)_Gesichtsschleier.jpg">
 </zdjecie>
 
-</margines>
-
-- **Szlara**, czyli okrągła lub sercowata „twarz”, działa jak antena satelitarna: kieruje dźwięk do uszu.
-- U wielu sów (np. płomykówki, uszatki, włochatki) **otwory uszne leżą niesymetrycznie**, jeden wyżej, drugi niżej. Dźwięk dociera do każdego ucha w nieco innym czasie, dzięki czemu sowa określa położenie źródła w pionie i w poziomie.
-- Płomykówka potrafi upolować mysz w **zupełnej ciemności**, wyłącznie słuchem.
-- „Uszy” puchacza czy uszatki to **pióra**, nie uszy. Służą do komunikacji i maskowania.
+</galeria>
 
 ### 2. Wzrok
 - Oczy są ogromne i mają kształt rurek, więc **nie mogą się obracać** w oczodołach.

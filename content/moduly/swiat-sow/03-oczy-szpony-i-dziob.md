@@ -83,7 +83,9 @@ Sowa ma **trzy powieki**. Górna i dolna zamykają oko jak u nas: według Owl Pa
 
 ## Sowy, które polują za dnia
 
-<margines>
+Nie każda sowa jest nocna. Sóweczka jest aktywna głównie o zmierzchu i o świcie, ale poluje też za dnia, na drobne ptaki i gryzonie, które jesienią chowa w dziuplach-spiżarniach. Uszatka błotna przeczesuje łąki i mokradła w biały dzień, lotem podobnym do błotniaka. Sowa śnieżna *Bubo scandiacus* (ang. Snowy Owl) w czasie arktycznego lata nie ma zresztą wyboru: słońce tam nie zachodzi.
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Eurasian_pygmy_owl_%28Glaucidium_passerinum%29.jpg/960px-Eurasian_pygmy_owl_%28Glaucidium_passerinum%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="765" oryginal="2884x2297" alt="Mała brązowa sowa w białe kropki siedzi na cienkiej gałęzi wśród gałązek, patrzy żółtymi oczami, ogon zadarty" podpis="Sóweczka w Puszczy Białowieskiej: mała głowa, żółte oczy i długi ogon, którym kręci" autor="Bouke ten Cate" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:Eurasian_pygmy_owl_(Glaucidium_passerinum).jpg">
 </zdjecie>
@@ -91,9 +93,7 @@ Sowa ma **trzy powieki**. Górna i dolna zamykają oko jak u nas: według Owl Pa
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Flickr_-_Rainbirder_-_Short-eared_Owl_%28Asio_flammeus%29.jpg/960px-Flickr_-_Rainbirder_-_Short-eared_Owl_%28Asio_flammeus%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="652" oryginal="964x655" alt="Brązowa sowa leci prosto na fotografa nad suchą trawą, długie skrzydła rozpostarte, żółte oczy w ciemnej obwódce" podpis="Uszatka błotna poluje w świetle dnia nisko nad łąką w Szkocji: długie skrzydła, oczy w ciemnej „obwódce”" autor="Steve Garvie from Dunfermline, Fife, Scotland" licencja="CC BY-SA 2.0" licencja-url="https://creativecommons.org/licenses/by-sa/2.0" strona="https://commons.wikimedia.org/wiki/File:Flickr_-_Rainbirder_-_Short-eared_Owl_(Asio_flammeus).jpg">
 </zdjecie>
 
-</margines>
-
-Nie każda sowa jest nocna. Sóweczka jest aktywna głównie o zmierzchu i o świcie, ale poluje też za dnia, na drobne ptaki i gryzonie, które jesienią chowa w dziuplach-spiżarniach. Uszatka błotna przeczesuje łąki i mokradła w biały dzień, lotem podobnym do błotniaka. Sowa śnieżna *Bubo scandiacus* (ang. Snowy Owl) w czasie arktycznego lata nie ma zresztą wyboru: słońce tam nie zachodzi.
+</galeria>
 
 Wszystkie trzy mają żółte oczy, co pasuje do uproszczonej reguły z poprzedniej części. Ale uwaga: nie znalazłam solidnych badań, które pokazywałyby, czy oczy sów dziennych różnią się budową od oczu sów nocnych. Wiemy na pewno, że te sowy polują przy dobrym świetle i dużo więcej wypatrują niż nasłuchują.
 

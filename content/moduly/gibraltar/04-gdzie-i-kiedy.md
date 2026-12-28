@@ -26,7 +26,15 @@ Wszystkie punkty z dojazdem, kalendarzem i porą dnia, ułożone od miejsca, z k
 
 ## Miejsca na gatunki lokalne
 
-<margines>
+| Miejsce | Gatunki | Uwagi |
+|---|---|---|
+| **La Janda** (równina między Tarifą, Vejer a Benalup) | kaniuk, błotniak łąkowy (lato), błotniak zbożowy i uszatka błotna (zima), orzeł iberyjski, pustułka | rozległe pola i kanały; obserwuj z dróg polnych |
+| **Sierra de la Plata / Bolonia** | kolonia sępów płowych, ścierwnik, puchacz | klify nad plażą, blisko ruin Baelo Claudia |
+| **Park Naturalny Los Alcornocales** | orzełek włochaty, gadożer, orzeł południowy, puchacz | lasy dębu korkowego i góry — lęgowiska |
+| **Miasteczka „pueblos blancos”** (np. Arcos de la Frontera) | pustułeczka | kolonie w murach i kościołach, wiosna–lato |
+| **Sierra de Grazalema** (dalej na północ) | sęp płowy, ścierwnik, orzeł południowy | górskie wąwozy |
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ensenada_de_Bolonia_001.jpg/960px-Ensenada_de_Bolonia_001.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="643" oryginal="3872x2592" alt="Szeroka, jasna wydma schodząca do turkusowej zatoki, w tle zalesione wzgórza" podpis="Zatoka Bolonia z wydmą: w okolicy klify Sierra de la Plata z kolonią sępów płowych" autor="Anual" licencja="CC BY 3.0" licencja-url="https://creativecommons.org/licenses/by/3.0" strona="https://commons.wikimedia.org/wiki/File:Ensenada_de_Bolonia_001.jpg">
 </zdjecie>
@@ -37,15 +45,7 @@ Wszystkie punkty z dojazdem, kalendarzem i porą dnia, ułożone od miejsca, z k
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/La_Pe%C3%B1a_Vieja_de_Arcos_de_la_Frontera.JPG/960px-La_Pe%C3%B1a_Vieja_de_Arcos_de_la_Frontera.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="324" oryginal="6400x2160" alt="Panorama białego miasteczka na szczycie stromego klifu nad doliną rzeki" podpis="Arcos de la Frontera na klifie nad Guadalete: w murach takich „białych miasteczek” gniazdują pustułeczki" autor="Quim Gil" licencja="CC0" licencja-url="http://creativecommons.org/publicdomain/zero/1.0/deed.en" strona="https://commons.wikimedia.org/wiki/File:La_Pe%C3%B1a_Vieja_de_Arcos_de_la_Frontera.JPG">
 </zdjecie>
 
-</margines>
-
-| Miejsce | Gatunki | Uwagi |
-|---|---|---|
-| **La Janda** (równina między Tarifą, Vejer a Benalup) | kaniuk, błotniak łąkowy (lato), błotniak zbożowy i uszatka błotna (zima), orzeł iberyjski, pustułka | rozległe pola i kanały; obserwuj z dróg polnych |
-| **Sierra de la Plata / Bolonia** | kolonia sępów płowych, ścierwnik, puchacz | klify nad plażą, blisko ruin Baelo Claudia |
-| **Park Naturalny Los Alcornocales** | orzełek włochaty, gadożer, orzeł południowy, puchacz | lasy dębu korkowego i góry — lęgowiska |
-| **Miasteczka „pueblos blancos”** (np. Arcos de la Frontera) | pustułeczka | kolonie w murach i kościołach, wiosna–lato |
-| **Sierra de Grazalema** (dalej na północ) | sęp płowy, ścierwnik, orzeł południowy | górskie wąwozy |
+</galeria>
 
 ## Kalendarz na wyjazd — co wybrać?
 

@@ -49,7 +49,13 @@ Pewniejsze jest to, co działo się później:
 
 **Fryderyk II Hohenstauf** (1194–1250), cesarz rzymsko-niemiecki i król Sycylii, był zapalonym sokolnikiem. Około połowy XIII w. napisał po łacinie traktat ***De arte venandi cum avibus*** („O sztuce polowania z ptakami”).
 
-<margines>
+Co w nim niezwykłego:
+- To nie tylko poradnik łowów, ale też **opis budowy i zachowania ptaków** oparty na własnych obserwacjach.
+- Fryderyk w kilku miejscach **poprawiał Arystotelesa**, pisząc, że sprawdził coś sam. Jak na średniowiecze to bardzo „naukowe” podejście.
+- Czerpał z doświadczeń sokolników arabskich. Często przypisuje mu się spopularyzowanie w Europie **kaptura**, który zakrywa ptakowi oczy i go uspokaja.
+- Najsłynniejszy ilustrowany rękopis, z setkami rysunków ptaków, przechowuje **Biblioteka Watykańska**.
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Falcon%27s_Hood%2C_early_17th_century_%28CH_18386309%29.jpg/960px-Falcon%27s_Hood%2C_early_17th_century_%28CH_18386309%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="792" oryginal="4096x3381" alt="Skórzany kaptur z haftowanymi bokami, piórkowym pomponem na czubku i rzemieniami do zaciągania" podpis="Kaptur sokolniczy z początku XVII w.: zakrywa ptakowi oczy i go uspokaja" autor="autor nieznany" licencja="Public domain" licencja-url="" strona="https://commons.wikimedia.org/wiki/File:Falcon%27s_Hood,_early_17th_century_(CH_18386309).jpg">
 </zdjecie>
@@ -57,13 +63,7 @@ Pewniejsze jest to, co działo się później:
 <zdjecie src="https://upload.wikimedia.org/wikipedia/commons/5/5e/De_arte_venandi_cum_avibus%2C_025r%2C_Sperber.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" width="960" height="1263" oryginal="602x792" alt="Średniowieczny rysunek krogulca siedzącego na kamieniu, obok podpis accipiter" podpis="Krogulec (łac. accipiter) w rękopisie traktatu Fryderyka II, XIII w." autor="Kaiser Friedrich II." licencja="Public domain" licencja-url="" strona="https://commons.wikimedia.org/wiki/File:De_arte_venandi_cum_avibus,_025r,_Sperber.jpg">
 </zdjecie>
 
-</margines>
-
-Co w nim niezwykłego:
-- To nie tylko poradnik łowów, ale też **opis budowy i zachowania ptaków** oparty na własnych obserwacjach.
-- Fryderyk w kilku miejscach **poprawiał Arystotelesa**, pisząc, że sprawdził coś sam. Jak na średniowiecze to bardzo „naukowe” podejście.
-- Czerpał z doświadczeń sokolników arabskich. Często przypisuje mu się spopularyzowanie w Europie **kaptura**, który zakrywa ptakowi oczy i go uspokaja.
-- Najsłynniejszy ilustrowany rękopis, z setkami rysunków ptaków, przechowuje **Biblioteka Watykańska**.
+</galeria>
 
 ## Hierarchia ptaków według rangi
 W późnym średniowieczu krążyły listy, które przypisywały gatunki do stanów. Najbardziej znana pochodzi z angielskiej ***Boke of St Albans*** (1486):

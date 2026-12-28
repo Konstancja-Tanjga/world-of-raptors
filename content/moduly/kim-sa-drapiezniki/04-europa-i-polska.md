@@ -68,7 +68,9 @@ Na południu Hiszpanii i w [Cieśninie Gibraltarskiej](../gibraltar/README.md) p
 - **kaniuk**, drobny, jasny drapieżnik zawisający jak pustułka,
 - **pustułeczka**, kolonijna krewna pustułki.
 
-<margines>
+Szczegóły w module [B4 · Południe Hiszpanii](../poludnie-hiszpanii/README.md).
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Lesser_Kestrel_%28Falco_naumanni%29_female_on_a_roof_%2814065736214%29.jpg/960px-Lesser_Kestrel_%28Falco_naumanni%29_female_on_a_roof_%2814065736214%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="691" oryginal="3256x2342" alt="Mały rdzawy sokół siedzi na krawędzi dachu przy rynnie" podpis="Samica pustułeczki na rynnie dachu we Francji: ten sokół gnieździ się koloniami pod dachówkami starych budynków" autor="Bernard DUPONT from FRANCE" licencja="CC BY-SA 2.0" licencja-url="https://creativecommons.org/licenses/by-sa/2.0" strona="https://commons.wikimedia.org/wiki/File:Lesser_Kestrel_(Falco_naumanni)_female_on_a_roof_(14065736214).jpg">
 </zdjecie>
@@ -76,9 +78,7 @@ Na południu Hiszpanii i w [Cieśninie Gibraltarskiej](../gibraltar/README.md) p
 <zdjecie src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Black-shouldered_Kite_%28Elanus_caerculeus%29-_Hovering_near_Hodal_I_Picture_2187.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" width="960" height="881" oryginal="654x600" alt="Jasnoszary ptak z czarnym barkiem wisi w powietrzu z uniesionymi skrzydłami i opuszczoną głową" podpis="Kaniuk zawisa w powietrzu jak pustułka, wypatrując gryzoni (zdjęcie z Indii)" autor="J.M.Garg" licencja="CC BY-SA 3.0" licencja-url="https://creativecommons.org/licenses/by-sa/3.0" strona="https://commons.wikimedia.org/wiki/File:Black-shouldered_Kite_(Elanus_caerculeus)-_Hovering_near_Hodal_I_Picture_2187.jpg">
 </zdjecie>
 
-</margines>
-
-Szczegóły w module [B4 · Południe Hiszpanii](../poludnie-hiszpanii/README.md).
+</galeria>
 
 ## Jak się uczyć tej tabeli
 Nie musisz uczyć się wszystkich łacińskich nazw rodzin. Wystarczą trzy pytania, które zadajesz przy każdym nowym gatunku:

@@ -13,7 +13,11 @@ To **legenda**, a nie opis prawdziwych wydarzeń. Motyw trzech braci pojawia si�
 
 ### Historia godła
 
-<margines>
+- Orzeł jako znak książęcy pojawia się na **pieczęciach Piastów w XIII w.**
+- **Przemysł II**, koronowany w 1295 r., używał pieczęci z **orłem w koronie**, co uważa się za początek orła jako znaku całego królestwa.
+- Od tej pory orzeł zmieniał kształt (korona, jej brak w PRL, przywrócenie w 1990 r.), ale zawsze był **biały na czerwonym polu**.
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Przemysl_II_seal_1295_%2816839933%29.png/960px-Przemysl_II_seal_1295_%2816839933%29.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="947" oryginal="1137x1122" alt="Okrągła pieczęć z tarczą, na której widnieje orzeł z rozpostartymi skrzydłami, wokół napis" podpis="Pieczęć Przemysła II z 1295 r. z orłem w koronie (rycina z XIX-wiecznego wydawnictwa)" autor="Franciszek Piekosiński" licencja="Public domain" licencja-url="" strona="https://commons.wikimedia.org/wiki/File:Przemysl_II_seal_1295_(16839933).png">
 </zdjecie>
@@ -21,11 +25,7 @@ To **legenda**, a nie opis prawdziwych wydarzeń. Motyw trzech braci pojawia si�
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Coat_of_arms_of_Poland-official.png/960px-Coat_of_arms_of_Poland-official.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="1135" oryginal="1938x2292" alt="Biały orzeł ze złotą koroną, dziobem i szponami, z rozpostartymi skrzydłami, na czerwonej tarczy" podpis="Godło Rzeczypospolitej Polskiej: biały orzeł w koronie na czerwonym polu" autor="Rząd RP, opracowanie cyfrowe: Aotearoa, DeJotPe" licencja="Public domain" licencja-url="" strona="https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Poland-official.png">
 </zdjecie>
 
-</margines>
-
-- Orzeł jako znak książęcy pojawia się na **pieczęciach Piastów w XIII w.**
-- **Przemysł II**, koronowany w 1295 r., używał pieczęci z **orłem w koronie**, co uważa się za początek orła jako znaku całego królestwa.
-- Od tej pory orzeł zmieniał kształt (korona, jej brak w PRL, przywrócenie w 1990 r.), ale zawsze był **biały na czerwonym polu**.
+</galeria>
 
 ### Który to gatunek?
 

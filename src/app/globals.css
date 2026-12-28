@@ -2138,35 +2138,48 @@ li {
    to show a feather's edge or a field mark. Here the margin takes whatever
    room the article has beyond the text's full measure (36rem), the contents
    (11rem, from 63rem of article) and the gutters (1.5rem each), between 13rem
-   and 20rem: so the text never narrows. It reaches 20rem at 57.5rem of
-   article, falls back to 13rem at 63rem, when the contents column appears,
-   and is 20rem again from 70rem. Setting Article's own custom property is the one exception to
+   and 28rem: so the text never narrows. It grows to 25.5rem just below 63rem of
+   article, falls back to 13rem there, when the contents column appears,
+   and is 28rem from 78rem. Setting Article's own custom property is the one exception to
    leaving bh-* classes alone (DS-GAPS.md, "Article: szerokość marginesu").
    The page is as wide as the widest article, so the lesson sits in the middle
    of the window. */
 .page.lekcja {
-  max-width: calc(70rem + 2 * var(--wor-gutter));
+  max-width: calc(78rem + 2 * var(--wor-gutter));
 }
 @container (width >= 50rem) {
   .lekcja .bh-article__grid {
-    --bh-article-margin: clamp(13rem, 100cqi - 37.5rem, 20rem);
+    --bh-article-margin: clamp(13rem, 100cqi - 37.5rem, 28rem);
   }
 }
 @container (width >= 63rem) {
   .lekcja .bh-article__grid {
-    --bh-article-margin: clamp(13rem, 100cqi - 50rem, 20rem);
+    --bh-article-margin: clamp(13rem, 100cqi - 50rem, 28rem);
   }
 }
-/* A gallery and a species plate span the text and the margin, reaching the
-   margin column the way Article's own margin notes do (they read its widths,
-   never set them), below any margin note before them. */
-.lekcja .galeria,
-.lekcja .plate {
+/* A tall photo in the wide margin would push the next section down a screen:
+   it is at most 22rem high there, uncropped (its width follows from the
+   proportions Photo sets, so nothing moves when it loads). */
+@container (width >= 50rem) {
+  .lekcja .margines .photo__powieksz {
+    max-width: calc(22rem * var(--proporcja));
+  }
+}
+/* What is looked at or worked with (a gallery, a species plate, a scene, an
+   exercise, a 3D model) spans the text and the margin, reaching the margin
+   column the way Article's own margin notes do (they read its widths, never
+   set them), below any margin note before them. */
+.lekcja :is(.galeria, .plate, .lekcja-model, .lekcja-cwiczenie, .lekcja-scena) {
   clear: right;
 }
 @container (width >= 50rem) {
-  .lekcja .galeria,
-  .lekcja .plate {
+  .lekcja :is(.galeria, .plate, .lekcja-model, .lekcja-cwiczenie, .lekcja-scena) {
+    margin-right: calc(-1 * (var(--bh-article-margin) + var(--bh-article-gutter)));
+  }
+  /* A table takes the margin's room too, unless a note belongs to it (written
+     right before it): then the note stands beside it, as beside a paragraph. */
+  .lekcja .prose__table:not(.bh-article__margin + *) {
+    clear: right;
     margin-right: calc(-1 * (var(--bh-article-margin) + var(--bh-article-gutter)));
   }
 }
@@ -2213,7 +2226,7 @@ li {
 }
 /* A module's overview reads at 40rem; its galleries widen symmetrically. */
 .modul-strona__opis .galeria {
-  width: min(57.5rem, 100vw - 2 * var(--wor-gutter));
+  width: min(65.5rem, 100vw - 2 * var(--wor-gutter));
   margin-left: 50%;
   transform: translateX(-50%);
 }
@@ -3017,9 +3030,15 @@ html:has(.podglad[open]) {
   background: var(--wor-niebo-dzien);
   color: var(--wor-scena-tekst);
 }
-/* The reading column is too narrow for the morph's two columns. */
+/* The reading column alone is too narrow for the morph's two columns; with
+   the margin there is room for them. */
 .lekcja-scena .morf {
   grid-template-columns: minmax(0, 1fr);
+}
+@container (width >= 50rem) {
+  .lekcja-scena .morf {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  }
 }
 .prose .lekcja-scena dl,
 .prose .lekcja-scena p {
@@ -3054,6 +3073,12 @@ html:has(.podglad[open]) {
 }
 .punkt__niebo--komin {
   aspect-ratio: 4 / 3;
+}
+/* Across the margin too, a 4:3 sky would push its slider off a laptop's screen. */
+@container (width >= 50rem) {
+  .punkt__niebo--komin {
+    aspect-ratio: 16 / 9;
+  }
 }
 @media (max-width: 600px) {
   .punkt__niebo {
@@ -3216,13 +3241,7 @@ html:has(.podglad[open]) {
 /* A dark light-table: the model floats over it, its controls sit below. It
    spans the text and the margin like a gallery, because a body needs room. */
 .lekcja-model {
-  clear: right;
   margin-block: var(--wor-space-block);
-}
-@container (width >= 50rem) {
-  .lekcja .lekcja-model {
-    margin-right: calc(-1 * (var(--bh-article-margin) + var(--bh-article-gutter)));
-  }
 }
 .model3d {
   container-type: inline-size;

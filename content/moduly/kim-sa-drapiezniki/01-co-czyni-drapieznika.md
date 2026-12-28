@@ -18,17 +18,21 @@ W ornitologii „ptaki drapieżne” (ang. *raptors* albo *birds of prey*) to um
 
 <margines>
 
+> U podstawy dzioba większości drapieżników jest **woskówka**: miękka, bezpióra skórka, w której leżą nozdrza. Ma ją także… papuga. To jeden z drobnych tropów, do których wrócisz w lekcji 2.
+
+</margines>
+
+Kluczowe jest to, że **stopy są narzędziem polowania**. Czapla też ma świetny wzrok i ostry dziób, ale łowi dziobem, a stopy służą jej do chodzenia. Drapieżnik chwyta stopami.
+
+<galeria>
+
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Golden_Eagle_at_Grayson_Highlands_State_Park_%286917491073%29.jpg/960px-Golden_Eagle_at_Grayson_Highlands_State_Park_%286917491073%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="720" oryginal="4608x3456" alt="Badacz trzyma w dłoni stopy orła przedniego z żółtymi palcami i długimi czarnymi pazurami" podpis="Stopy orła przedniego: grube palce i długie, zakrzywione szpony to główna broń drapieżnika" autor="Virginia State Parks staff" licencja="CC BY 2.0" licencja-url="https://creativecommons.org/licenses/by/2.0" strona="https://commons.wikimedia.org/wiki/File:Golden_Eagle_at_Grayson_Highlands_State_Park_(6917491073).jpg">
 </zdjecie>
 
 <zdjecie src="https://upload.wikimedia.org/wikipedia/commons/a/af/Catching_fish_on_the_Camowen_River%2C_Omagh_-_geograph.org.uk_-_127294.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" width="960" height="707" oryginal="622x458" alt="Głowa czapli siwej z dużą rybą trzymaną w długim, prostym dziobie" podpis="Czapla siwa łowi dziobem, nie stopami: tu z pstrągiem w dziobie" autor="Kenneth Allen" licencja="CC BY-SA 2.0" licencja-url="https://creativecommons.org/licenses/by-sa/2.0" strona="https://commons.wikimedia.org/wiki/File:Catching_fish_on_the_Camowen_River,_Omagh_-_geograph.org.uk_-_127294.jpg">
 </zdjecie>
 
-> U podstawy dzioba większości drapieżników jest **woskówka**: miękka, bezpióra skórka, w której leżą nozdrza. Ma ją także… papuga. To jeden z drobnych tropów, do których wrócisz w lekcji 2.
-
-</margines>
-
-Kluczowe jest to, że **stopy są narzędziem polowania**. Czapla też ma świetny wzrok i ostry dziób, ale łowi dziobem, a stopy służą jej do chodzenia. Drapieżnik chwyta stopami.
+</galeria>
 
 ## Cechy „dodatkowe”, częste, ale nie obowiązkowe
 - **Samica większa od samca.** U wielu drapieżników samica jest wyraźnie większa (tzw. odwrócony dymorfizm płciowy). Różnica jest największa u gatunków polujących na ptaki, np. u krogulca, a najmniejsza u sępów. Więcej w module [A4 · Rozród](../rozrod/README.md).
@@ -44,15 +48,6 @@ Widać tu ważną rzecz: „ptak drapieżny” to po części **pojęcie ekologi
 
 <margines>
 
-<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Neunt%C3%B6ter_mit_erbeutetem_Heupferd_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald_%28cropped%29.jpg/960px-Neunt%C3%B6ter_mit_erbeutetem_Heupferd_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="961" oryginal="3600x3602" alt="Mały ptak z szarą głową, czarną maską i rudym grzbietem siedzi na kolczastej gałęzi, w dziobie trzyma zielonego pasikonika" podpis="Samiec gąsiorka z pasikonikiem w dziobie: haczykowaty dziób, ale słabe stopy ptaka wróblowego" autor="Hwbund" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:Neunt%C3%B6ter_mit_erbeutetem_Heupferd_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald_(cropped).jpg">
-</zdjecie>
-
-<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Arctic_Skua_%28Stercorarius_parasiticus%29%2C_Ham_of_Muness_-_geograph.org.uk_-_4492949.jpg/960px-Arctic_Skua_%28Stercorarius_parasiticus%29%2C_Ham_of_Muness_-_geograph.org.uk_-_4492949.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="638" oryginal="1024x681" alt="Ciemnobrązowy ptak morski stoi na kamienistej plaży" podpis="Wydrzyk ostrosterny: haczykowaty dziób, ale stopy z błonami pławnymi zamiast szponów" autor="Mike Pennington" licencja="CC BY-SA 2.0" licencja-url="https://creativecommons.org/licenses/by-sa/2.0" strona="https://commons.wikimedia.org/wiki/File:Arctic_Skua_(Stercorarius_parasiticus),_Ham_of_Muness_-_geograph.org.uk_-_4492949.jpg">
-</zdjecie>
-
-<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/174_Red-legged_seriema_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/960px-174_Red-legged_seriema_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="640" oryginal="8519x5679" alt="Szarobrązowy ptak na długich czerwonych nogach kroczy po suchej trawie, na czole ma sterczący czub" podpis="Kariama czerwononoga (seriema): długie nogi do biegania zamiast szponów, a mimo to bliska krewna sokołów" autor="Giles Laurent" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:174_Red-legged_seriema_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg">
-</zdjecie>
-
 > Srokosza czasem nazywa się „małym drapieżnikiem wśród wróblowych”. Nabite na cierń myszy i chrząszcze to jego „spiżarnia”. Jeśli widziałaś kiedyś chrząszcza nabitego na kolec głogu, był to prawdopodobnie ślad dzierzby.
 
 </margines>
@@ -63,6 +58,19 @@ Widać tu ważną rzecz: „ptak drapieżny” to po części **pojęcie ekologi
 | **Wydrzyki**, np. wydrzyk ostrosterny (*Stercorarius parasiticus*, ang. Parasitic Jaeger) | haczykowaty dziób, ściga inne ptaki, zabija pisklęta | krewni mew; mają **błony pławne** zamiast szponów, zdobycz chwytają dziobem |
 | **Kruk** (*Corvus corax*, ang. Northern Raven) | zjada padlinę, bywa, że zabija małe zwierzęta | ptak wróblowy, wszystkożerny; brak szponów i haczykowatego dzioba |
 | **Kariamy** (seriemy) z Ameryki Południowej | polują na węże i jaszczurki | stopy do biegania, zdobycz zabijają uderzając nią o ziemię; ale są **bliskimi krewnymi sokołów** (lekcja 2) |
+
+<galeria>
+
+<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Neunt%C3%B6ter_mit_erbeutetem_Heupferd_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald_%28cropped%29.jpg/960px-Neunt%C3%B6ter_mit_erbeutetem_Heupferd_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="961" oryginal="3600x3602" alt="Mały ptak z szarą głową, czarną maską i rudym grzbietem siedzi na kolczastej gałęzi, w dziobie trzyma zielonego pasikonika" podpis="Samiec gąsiorka z pasikonikiem w dziobie: haczykowaty dziób, ale słabe stopy ptaka wróblowego" autor="Hwbund" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:Neunt%C3%B6ter_mit_erbeutetem_Heupferd_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald_(cropped).jpg">
+</zdjecie>
+
+<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Arctic_Skua_%28Stercorarius_parasiticus%29%2C_Ham_of_Muness_-_geograph.org.uk_-_4492949.jpg/960px-Arctic_Skua_%28Stercorarius_parasiticus%29%2C_Ham_of_Muness_-_geograph.org.uk_-_4492949.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="638" oryginal="1024x681" alt="Ciemnobrązowy ptak morski stoi na kamienistej plaży" podpis="Wydrzyk ostrosterny: haczykowaty dziób, ale stopy z błonami pławnymi zamiast szponów" autor="Mike Pennington" licencja="CC BY-SA 2.0" licencja-url="https://creativecommons.org/licenses/by-sa/2.0" strona="https://commons.wikimedia.org/wiki/File:Arctic_Skua_(Stercorarius_parasiticus),_Ham_of_Muness_-_geograph.org.uk_-_4492949.jpg">
+</zdjecie>
+
+<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/174_Red-legged_seriema_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/960px-174_Red-legged_seriema_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="640" oryginal="8519x5679" alt="Szarobrązowy ptak na długich czerwonych nogach kroczy po suchej trawie, na czole ma sterczący czub" podpis="Kariama czerwononoga (seriema): długie nogi do biegania zamiast szponów, a mimo to bliska krewna sokołów" autor="Giles Laurent" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:174_Red-legged_seriema_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg">
+</zdjecie>
+
+</galeria>
 
 ## Dzienne i nocne
 Zwykle dzieli się ptaki drapieżne na:

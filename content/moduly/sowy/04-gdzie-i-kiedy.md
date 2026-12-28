@@ -21,16 +21,6 @@ Nie każda sowa odzywa się w środku nocy: sóweczka woła o zmierzchu i świci
 
 ### Polska
 
-<margines>
-
-<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Uszatka_na_zimowisku.jpg/960px-Uszatka_na_zimowisku.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="1344" oryginal="2778x3889" alt="Uszatka z uniesionymi pęczkami piór i pomarańczowymi oczami siedzi wśród gałęzi świerka" podpis="Uszatka na zimowym noclegowisku w Polsce: w gęstym świerku za dnia trudno ją wypatrzyć" autor="Aneta p" licencja="CC BY 4.0" licencja-url="https://creativecommons.org/licenses/by/4.0" strona="https://commons.wikimedia.org/wiki/File:Uszatka_na_zimowisku.jpg">
-</zdjecie>
-
-<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Strix_aluco%2C_Neuss_%28DE%29_--_2022_--_0132.jpg/960px-Strix_aluco%2C_Neuss_%28DE%29_--_2022_--_0132.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="640" oryginal="4832x3221" alt="Rdzawy puszczyk wygląda zza pnia drzewa wśród zielonych liści" podpis="Puszczyk za dnia w miejskim lesie w Neuss: najpospolitsza sowa parków i starych alei" autor="Anil Öztas" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:Strix_aluco,_Neuss_(DE)_--_2022_--_0132.jpg">
-</zdjecie>
-
-</margines>
-
 | Miejsce | Gatunki |
 |---|---|
 | Parki miejskie, cmentarze, stare aleje | puszczyk, uszatka (zimowe noclegowiska) |
@@ -39,6 +29,16 @@ Nie każda sowa odzywa się w środku nocy: sóweczka woła o zmierzchu i świci
 | Doliny rzek z łąkami (np. Biebrza, Narew) | uszatka błotna |
 | Stare wierzby i wsie (np. Mazowsze, Kujawy) | pójdźka |
 | Kamieniołomy, skaliste doliny | puchacz |
+
+<galeria>
+
+<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Uszatka_na_zimowisku.jpg/960px-Uszatka_na_zimowisku.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="1344" oryginal="2778x3889" alt="Uszatka z uniesionymi pęczkami piór i pomarańczowymi oczami siedzi wśród gałęzi świerka" podpis="Uszatka na zimowym noclegowisku w Polsce: w gęstym świerku za dnia trudno ją wypatrzyć" autor="Aneta p" licencja="CC BY 4.0" licencja-url="https://creativecommons.org/licenses/by/4.0" strona="https://commons.wikimedia.org/wiki/File:Uszatka_na_zimowisku.jpg">
+</zdjecie>
+
+<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Strix_aluco%2C_Neuss_%28DE%29_--_2022_--_0132.jpg/960px-Strix_aluco%2C_Neuss_%28DE%29_--_2022_--_0132.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="640" oryginal="4832x3221" alt="Rdzawy puszczyk wygląda zza pnia drzewa wśród zielonych liści" podpis="Puszczyk za dnia w miejskim lesie w Neuss: najpospolitsza sowa parków i starych alei" autor="Anil Öztas" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:Strix_aluco,_Neuss_(DE)_--_2022_--_0132.jpg">
+</zdjecie>
+
+</galeria>
 
 ### Rzadkie sowy północy
 

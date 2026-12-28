@@ -47,11 +47,11 @@ test('only the arrow keys step', () => {
 });
 
 test('a gallery photo asks for its share of the gallery', () => {
-  assert.match(rozmiaryZdjecia('margines'), /20rem/);
-  assert.match(rozmiaryZdjecia({ galeria: 1 }), /^\(min-width: 76rem\) 57rem/);
-  assert.match(rozmiaryZdjecia({ galeria: 2 }), /^\(min-width: 76rem\) 29rem/);
-  assert.match(rozmiaryZdjecia({ galeria: 3 }), /^\(min-width: 76rem\) 38rem/);
-  assert.match(rozmiaryZdjecia({ galeria: 6 }), /^\(min-width: 76rem\) 19rem/);
+  assert.match(rozmiaryZdjecia('margines'), /^\(min-width: 84rem\) 28rem/);
+  assert.match(rozmiaryZdjecia({ galeria: 1 }), /^\(min-width: 84rem\) 65rem/);
+  assert.match(rozmiaryZdjecia({ galeria: 2 }), /^\(min-width: 84rem\) 33rem/);
+  assert.match(rozmiaryZdjecia({ galeria: 3 }), /^\(min-width: 84rem\) 43rem/);
+  assert.match(rozmiaryZdjecia({ galeria: 6 }), /^\(min-width: 84rem\) 22rem/);
 });
 
 test('what Photo writes, the viewer reads back', () => {

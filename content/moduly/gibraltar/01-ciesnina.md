@@ -13,7 +13,9 @@ Według Fundación Migres nad Cieśniną Gibraltarską przelatuje co roku ponad 
 
 Duże ptaki drapieżne — orły, sępy, kanie, trzmielojady — wędrują **szybując**. Wznoszą się w kominach ciepłego powietrza (termikach), a potem ślizgają się w dół do następnego komina. To niemal darmowa podróż energetycznie.
 
-<margines>
+Problem: **nad morzem termik prawie nie ma.** Długi przelot nad wodą oznacza wiosłowanie skrzydłami, a na to duży ptak nie ma siły. Dlatego ptaki z zachodniej Europy „lejkiem” zbiegają się tam, gdzie woda jest najwęższa — nad Cieśniną Gibraltarską (ok. 14 km między Punta de Tarifa a Marokiem).
+
+<galeria>
 
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/From_Tarifa_to_Morocco-3415.jpg/960px-From_Tarifa_to_Morocco-3415.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="640" oryginal="5568x3712" alt="Dachy i kopuła kościoła w Tarifie, za nimi morze ze statkiem i na horyzoncie góry afrykańskiego wybrzeża" podpis="Widok z Tarify przez Cieśninę Gibraltarską na góry Maroka: tylko ok. 14 km wody" autor="Isiwal" licencja="CC BY-SA 4.0" licencja-url="https://creativecommons.org/licenses/by-sa/4.0" strona="https://commons.wikimedia.org/wiki/File:From_Tarifa_to_Morocco-3415.jpg">
 </zdjecie>
@@ -21,9 +23,7 @@ Duże ptaki drapieżne — orły, sępy, kanie, trzmielojady — wędrują **szy
 <zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/ISS049-E-34454_-_View_of_Earth.jpg/960px-ISS049-E-34454_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="639" oryginal="4928x3280" alt="Zdjęcie z orbity: dwa brzegi lądu rozdzielone wąskim pasem niebieskiego morza" podpis="Cieśnina Gibraltarska z Międzynarodowej Stacji Kosmicznej: wąskie gardło między Europą a Afryką" autor="Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center" licencja="Public domain" licencja-url="" strona="https://commons.wikimedia.org/wiki/File:ISS049-E-34454_-_View_of_Earth.jpg">
 </zdjecie>
 
-</margines>
-
-Problem: **nad morzem termik prawie nie ma.** Długi przelot nad wodą oznacza wiosłowanie skrzydłami, a na to duży ptak nie ma siły. Dlatego ptaki z zachodniej Europy „lejkiem” zbiegają się tam, gdzie woda jest najwęższa — nad Cieśniną Gibraltarską (ok. 14 km między Punta de Tarifa a Marokiem).
+</galeria>
 
 <margines>
 

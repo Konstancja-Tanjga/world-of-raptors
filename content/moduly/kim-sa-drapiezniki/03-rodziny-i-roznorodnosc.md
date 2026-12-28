@@ -26,17 +26,21 @@ Na świecie żyje około **11 tysięcy** gatunków ptaków. Drapieżników (dzie
 
 <margines>
 
-<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Fauconnet_moineau_%28microhierax_fringillarius%29.jpg/960px-Fauconnet_moineau_%28microhierax_fringillarius%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="768" oryginal="2473x1979" alt="Maleńki sokół z czarnym grzbietem, białą piersią i rudym brzuchem siedzi na cienkiej gałązce" podpis="Sokolik czarnouchy (Microhierax fringillarius) z Tajlandii: jeden z najmniejszych dziennych drapieżników świata, wielkości wróbla" autor="Jason Thompson" licencja="CC BY 2.0" licencja-url="https://creativecommons.org/licenses/by/2.0" strona="https://commons.wikimedia.org/wiki/File:Fauconnet_moineau_(microhierax_fringillarius).jpg">
-</zdjecie>
-
 > Harpia poluje w koronach lasu deszczowego głównie na leniwce i małpy. Ma skrzydła stosunkowo krótkie i szerokie, bo musi manewrować między gałęziami, a nie szybować nad otwartym terenem.
-
-<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Harpia_chega_ao_ninho_com_um_macaco-prego.jpg/960px-Harpia_chega_ao_ninho_com_um_macaco-prego.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="614" oryginal="1769x1131" alt="Duży szaro-biały orzeł z rozpostartymi szerokimi skrzydłami niesie w szponach brązową małpę" podpis="Harpia wielka przylatuje do gniazda z upolowaną małpą (kapucynką); widać szerokie, stosunkowo krótkie skrzydła" autor="Jiang Chunsheng" licencja="CC BY 4.0" licencja-url="https://creativecommons.org/licenses/by/4.0" strona="https://commons.wikimedia.org/wiki/File:Harpia_chega_ao_ninho_com_um_macaco-prego.jpg">
-</zdjecie>
 
 </margines>
 
 Między sokolikiem a kondorem różnica masy jest więc kilkusetkrotna.
+
+<galeria>
+
+<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Fauconnet_moineau_%28microhierax_fringillarius%29.jpg/960px-Fauconnet_moineau_%28microhierax_fringillarius%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="768" oryginal="2473x1979" alt="Maleńki sokół z czarnym grzbietem, białą piersią i rudym brzuchem siedzi na cienkiej gałązce" podpis="Sokolik czarnouchy (Microhierax fringillarius) z Tajlandii: jeden z najmniejszych dziennych drapieżników świata, wielkości wróbla" autor="Jason Thompson" licencja="CC BY 2.0" licencja-url="https://creativecommons.org/licenses/by/2.0" strona="https://commons.wikimedia.org/wiki/File:Fauconnet_moineau_(microhierax_fringillarius).jpg">
+</zdjecie>
+
+<zdjecie src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Harpia_chega_ao_ninho_com_um_macaco-prego.jpg/960px-Harpia_chega_ao_ninho_com_um_macaco-prego.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="960" height="614" oryginal="1769x1131" alt="Duży szaro-biały orzeł z rozpostartymi szerokimi skrzydłami niesie w szponach brązową małpę" podpis="Harpia wielka przylatuje do gniazda z upolowaną małpą (kapucynką); widać szerokie, stosunkowo krótkie skrzydła" autor="Jiang Chunsheng" licencja="CC BY 4.0" licencja-url="https://creativecommons.org/licenses/by/4.0" strona="https://commons.wikimedia.org/wiki/File:Harpia_chega_ao_ninho_com_um_macaco-prego.jpg">
+</zdjecie>
+
+</galeria>
 
 ## Jastrzębiowate: największa i najbardziej zróżnicowana rodzina
 Jastrzębiowate to „wielki worek”, w którym mieści się większość znanych Ci ptaków dziennych. Główne grupy:
